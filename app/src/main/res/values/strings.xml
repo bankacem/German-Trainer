@@ -1,4 +1,4 @@
 <resources>
     <string name="app_name">German Trainer</string>
-    <string name="github_release_assets_base_url" translatable="false"></string>
+    <string name="github_release_assets_base_url" translatable="false">https://github.com/bankacem/German-Trainer/releases/download/offline-packs-v1/</string>
 </resources>

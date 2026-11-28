@@ -27,7 +27,11 @@ class OfflineAssetPackManagerTest {
             ?: error("Could not locate strings.xml")
         val content = stringsFile.readText()
         assertTrue(content.contains("""name="app_name">German Trainer</string>"""))
-        assertTrue(content.contains("""name="github_release_assets_base_url""""))
+        assertTrue(
+            content.contains(
+                """name="github_release_assets_base_url" translatable="false">https://github.com/bankacem/German-Trainer/releases/download/offline-packs-v1/</string>"""
+            )
+        )
     }
 
     @Test

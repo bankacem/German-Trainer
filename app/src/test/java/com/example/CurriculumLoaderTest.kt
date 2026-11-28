@@ -193,22 +193,44 @@ class CurriculumLoaderTest {
             ?: error("Could not locate assets directory")
     }
 
-    @Test
-    fun `verify bundled Vosk German offline speech model assets are present`() {
-        val modelDir = File(resolveAssetsDir(), "model-de")
-        assertTrue("Missing model-de directory", modelDir.isDirectory)
-        assertTrue("Missing uuid file", File(modelDir, "uuid").isFile)
-        assertTrue("Missing am dir", File(modelDir, "am").isDirectory)
-        assertTrue("Missing conf dir", File(modelDir, "conf").isDirectory)
-        assertTrue("Missing graph dir", File(modelDir, "graph").isDirectory)
-        assertTrue("Missing ivector dir", File(modelDir, "ivector").isDirectory)
+    private fun readStringsXml(): String {
+        val candidates = listOf(File("src/main/res/values/strings.xml"), File("app/src/main/res/values/strings.xml"))
+        return candidates.firstOrNull { it.isFile }?.readText()
+            ?: error("Could not locate strings.xml")
     }
 
     @Test
-    fun `verify all curriculum words, sentences, and dialogues have pre-recorded studio audio`() {
+    fun `verify Vosk German offline speech model is either bundled or configured via GitHub Release`() {
+        val modelDir = File(resolveAssetsDir(), "model-de")
+        if (modelDir.isDirectory) {
+            assertTrue("Missing uuid file", File(modelDir, "uuid").isFile)
+            assertTrue("Missing am dir", File(modelDir, "am").isDirectory)
+            assertTrue("Missing conf dir", File(modelDir, "conf").isDirectory)
+            assertTrue("Missing graph dir", File(modelDir, "graph").isDirectory)
+            assertTrue("Missing ivector dir", File(modelDir, "ivector").isDirectory)
+        } else {
+            val stringsXml = readStringsXml()
+            assertTrue(
+                "Vosk model-de removed from assets without configuring github_release_assets_base_url",
+                stringsXml.contains("https://github.com/") && stringsXml.contains("/releases/download/")
+            )
+        }
+    }
+
+    @Test
+    fun `verify pre-recorded studio audio is bundled or configured via GitHub Release`() {
         val assetsDir = resolveAssetsDir()
         val pakFile = File(assetsDir, "german_audio.pak")
         val idxFile = File(assetsDir, "german_audio.idx")
+        if (!pakFile.isFile && !idxFile.isFile) {
+            val stringsXml = readStringsXml()
+            assertTrue(
+                "Audio pack removed from assets without configuring github_release_assets_base_url",
+                stringsXml.contains("https://github.com/") && stringsXml.contains("/releases/download/")
+            )
+            return
+        }
+
         assertTrue("Missing bundled audio pack file german_audio.pak", pakFile.isFile && pakFile.length() > 100_000L)
         assertTrue("Missing bundled audio index file german_audio.idx", idxFile.isFile && idxFile.length() > 10_000L)
 
