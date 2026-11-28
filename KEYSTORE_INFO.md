@@ -1,0 +1,41 @@
+# German Trainer — Production Keystore Backup & Details
+
+> ⚠️ **IMPORTANT: DO NOT DELETE THIS FILE**
+> This file contains the permanent cryptographic credentials and backup for publishing and updating **German Trainer** on Google Play Store.
+
+---
+
+## 🔑 Keystore Credentials
+
+| Property | Value |
+| :--- | :--- |
+| **Keystore File** | `my-upload-key.jks` |
+| **Keystore Password** | `germantrainer2026` |
+| **Key Alias** | `upload` |
+| **Key Password** | `germantrainer2026` |
+| **Algorithm / Key Size** | RSA 2048-bit |
+| **Validity** | 10,000 days (Valid until March 27, 2054) |
+| **Distinguished Name (DName)** | `CN=German Trainer, OU=Mobile, O=GermanTrainer, L=Rabat, ST=Rabat, C=MA` |
+
+---
+
+## 🛡️ Certificate Fingerprints
+
+* **SHA-1:**
+  `FA:98:67:2E:0B:EC:BB:A2:06:C4:95:1B:32:36:07:73:A2:9B:73:46`
+* **SHA-256:**
+  `0D:C0:D8:89:7A:47:4D:52:18:8B:B1:93:9E:27:AD:DF:1F:6D:6F:83:82:AD:26:3E:E8:85:35:E2:47:FB:C2:74`
+
+---
+
+## 📦 Keystore Base64 Full String (Emergency Recovery)
+
+If you ever need to recreate the `my-upload-key.jks` file from scratch, copy the exact Base64 string below and run:
+```bash
+echo "<BASE64_STRING>" | base64 -d > my-upload-key.jks
+```
+
+### Base64 String:
+```text
+MIIKtAIBAzCCCl4GCSqGSIb3DQEHAaCCCk8EggpLMIIKRzCCBa4GCSqGSIb3DQEHAaCCBZ8EggWbMIIFlzCCBZMGCyqGSIb3DQEMCgECoIIFQDCCBTwwZgYJKoZIhvcNAQUNMFkwOAYJKoZIhvcNAQUMMCsEFC+EcFTEFo22/ga9DUH6h7E5jk72AgInEAIBIDAMBggqhkiG9w0CCQUAMB0GCWCGSAFlAwQBKgQQFgRvUByVmNeJ9KJgQDgRYgSCBNBrVN2ihrDZbYxjA6oAmGB1ug07bGRRfWmDt1FoDGySWb8rp2TZsLg5psS6aO9JK4/Me4jezKzfRawPi6Ao5l/7Mtz6U8N5evi3s/HnPMWrt3ANAirEJBWpYzLMfzflynswQSfa4hn8O9hLKMlS5netAfkrd9Fzrt9wuw7tzp0u4MqKTZfnDEDDd7sHi05IlRRCcFoPA6aFm4evcJKJ8kILTuS0uOGBhCUHtrUGGkJeeAs07G5Fkl7SdNGlAMFmr6cbMIlCoWtu6SwnGIrjmujzzvuGM1LSvYiRYnBwoMmopwyqybMaPYHtmHySNSOf/HMJsaB59JtuUWNXeybeyR38G1wj1hLcYQRYBmq/andNF6PP7iso031p5CWJ2RiAp5ADE2og7DRFORO8i2nT4yAcZGgC2t+O/eOIiwBaDcp4l34fV/QkxMVThDN/aeBXIdYpBx3o9/bZg298gnIjgOHzfpQBiZA3dciNVH3biJJBhir5CLpOqC0T5vKpc5r1OFR2Sw4rq59KiOeZHw0XTLdLW8ejFi5en1qOzMc1D3G+EswIR+fJPTugHEQmsm42mDxPH3ZeBv7xolNkP9GQGRDlbx7twPQ1nhEf+OBP9dzA4WgkxHX2H7vCF1L9+wdet6mAAVlKU90SxoAPSVk9hAPPRmBauF33GEWc4SqoxsBPfN/kGw3VxEgzNFe0hTX2B+sv6zPm3F5BiNCTzyKPBL7zx+CxjqnnQZAKmKoX3Gyu8Cj537EQnnI3ZoWlORSF7s15K+DsoQj3zYr9T+4bNvO3MEYjbB2/9xZVrhf/bj6g6WmM0TbcMvvHIyyeCnDjXSObbB+F9DtKfS7N2LXer+qmLSg6nuOUtE5LqQHuUuNuSkLVuM16IPqLBR+FtOmsrv67aoeS/fTY79b6jPQQ2PRA2srDjcFxdrO+F+E9/sFDnUJNTITb7T+DfRh2BnwrOz3Hz7YyMchwgp7TRas5axY6Of1UcnPMJd1k3LJHHM9g2MRRHySIPu7bflCopRpSZvIiC57sgOO65lAD9B4y7JCWF1/sjhPmU6r5LBUbHIxXTUwjFXYgJNnyvEcEhqXSoTGCyi9b3qUD12ndHgMsjiKrJ9sLeKLPifm8n/XXBkp47Si2uQoG6JC6urgPjBTYroYiiQhxJVQWAVy3mY/z/HQBvo0scPKPd5YHQx9E80o8PLEHH2jpstFIibFmhyEP+e4EIOfFdbdb5Ht26mQichkP68pqH/IHYyv0ZjWfutbhj9CJAzQ1aCsx9l1wz3xSDFwEReFW7l9OpZSAuNMxy2AJEkzwx+Yq8Cgdx2uTcYlOyA6RJIxhzWc1cqDDMw/xj1662awy9uwId+l4SiWgume/acfKeFG1lsD8ahTHM7p8GTJ+NoEHUY7a2mZQg1fi5/j6M8+iyP6GNFubi0cU8sjTg0UXz1d+Z6E/2fENkMEM723peFnIyzB6jEleza3gEqNRoCLI92dXeJZLxbJb9+3o848aiL/bFVTmD1bdDkD1hSzJmTeFBVkWaaYlCSJC6VrAI9Mb9vW/9Cjf2Z+bQuiyo8W4B/i7Z3YzdM7q3ORc+DWu8bM4QqRbYhGIGkLJGu11b0gfIIhrrfmPrKloVTjKxmWbJHToI1tYPWYr51UTjDFAMBsGCSqGSIb3DQEJFDEOHgwAdQBwAGwAbwBhAGQwIQYJKoZIhvcNAQkVMRQEElRpbWUgMTc5NDI0NjM5NTUyNDCCBJEGCSqGSIb3DQEHBqCCBIIwggR+AgEAMIIEdwYJKoZIhvcNAQcBMGYGCSqGSIb3DQEFDTBZMDgGCSqGSIb3DQEFDDArBBQ9qqjrbrz6G/fsK6ZGi0NalA7OZAICJxACASAwDAYIKoZIhvcNAgkFADAdBglghkgBZQMEASoEEM3uhCG3hXVcQGu2//zRgbSAggQA5DipJYT4geZOE1CTvNb6TTONHK6f+k2Ooap9z3BWiDQ/FGHlK7eRx43UE0N8GWI+OM75LgPvlGcRFHO7071vgTzK5bN8ihHEP3gMyOfoi+26OyGCPx6kqz+RNZaQud/NcudMy+OuQRrnFqTauTf2OuY18avROJYWbduNKFJdjU9B5xVmMlU+MdjmomzvzSsFxqea1k7cK/MSgCzLmnv69I5yQktK7PCdlx4TBKomEsYYuTWNfAaQ71wnKaqn1+qlwyIWa4jEPbZzxPGEn83Rakuq/+H+4z+HJzrYCCE7jJ40oZV68b5PYObUgF7VDqi7SL/dYYGVlOzQKdAtTH4jSKrJoTDG9GMxOI9UIhkABNXnO0U/ox9Jap+KVCZwGsVAWbB4mSFSVhTSLaFLZ5p4a+D4aYLqx9/Fa9yW/1Sxanq6BIRyGNW4r96DAIHBBEPL48a7EHO+iTWj3+XkANt3xxsR8QM5oY5oxHaxITOSYIBHDCWr+pe9HZvsL6vp3pE9+Valfx9toCC6HDrqDIERz6Hdo+XjOMpWsqsVoBD9nJYgH8D1dw5qGTmS1QpSX8ruRKvog6522A0Lva8k7RzgZ4c9tnnmQjoxnZUprMpApztso310JJsMA/h5Pv6lfrm757hlPxaTorlxrQz0WHONp2J9y6PrnIBg/HwrOuPxX+4mg5eImuHqUP4+H4pb+2hQYA5OpmzqDMwO+1j26SujUz2srooFp8cp5E1t77P719qOZzjyWkdUcsFtAUgZcLbU7iNkscOexZSjBc+E88DZ3kvD98BILeaOKYsI4VAWR6+lyUJLmsBfoVEPqXozPVO4FkrVdwh8ft5KpKa8OI4cUvip9IA5gcJTZp8NJMlbvGX7iI1AHT5Y4LmcxDAdTuchjRCrqsuXRUSjHB2sAbQ1A/RCQvbGhbjovMxxpgEX0kCrpQDj9KCQKzMvVxPnRJXuaNM4qcX4JT9XSnxVynMSFgedRY7ZgZffOV1GkIC3K881J5675kgkHTqR38/piLPvcz+rB0c8dCmg/W3uFxzyFSNWwqogghBVk7yH6dRKy8UVxEPl5nigmrvJuu4/U7AXhzYv9y1/4CfmaO6x+dWdqXe9nE5gDcLNxBHYlc0SGETIR/4oqceHLnHRQqWG8xep6P5S2EPqW2thDxAZKG/pZLQPCWFOp9/beLGgC9rxlGwq/JRKAHgkgKrXOXM/O9u0XkvBMan84+BlQCcMGHI6rxKSkvkW6rYrvpXsWU7pfEtpxzO3fTSoeS92Mc/6Wg3HSNUYfOtF0X4kQ8FgvT9tM8OYvJ+v/6iEt/1vT0+J8fypCMtuSmovYNlYoaiUMeowBPV3T94ONjk3EL+1nUUTBNMDEwDQYJYIZIAWUDBAIBBQAEIJ6DPBMNICsZkvwqqdYCTstlqTNYNEX5mx6Y4V1FUX73BBTZUA2etAybp2s9Ek2Kw8s0qDX8oAICJxA=
+```

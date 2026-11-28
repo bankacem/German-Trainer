@@ -1,0 +1,46 @@
+{
+  "id": "/",
+  "name": "German Trainer - Learn Deutsch",
+  "short_name": "GermanTrainer",
+  "description": "Learn German A1-A2 with interactive listen-type-speak lessons, AI tutor Lukas, community grammar corrections, speaking rooms, and YouTube shadowing.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2563EB",
+  "lang": "de",
+  "dir": "ltr",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Learn A1 Path",
+      "short_name": "Learn",
+      "url": "/?tab=learn"
+    },
+    {
+      "name": "Practice with Lukas AI",
+      "short_name": "Lukas AI",
+      "url": "/?tab=practice"
+    },
+    {
+      "name": "YouTube Shadowing",
+      "short_name": "Shadowing",
+      "url": "/?tab=shadowing"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "German Trainer",
+  "description": "German language learning app for Moroccan Arabic speakers, focusing on A1 to B1 progression with spaced repetition flashcards, Listen-Type-Say exercises, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

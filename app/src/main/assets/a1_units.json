@@ -1,0 +1,2182 @@
+{
+  "level": "A1",
+  "totalTargetWords": 160,
+  "units": [
+    {
+      "unitNumber": 1,
+      "titleGerman": "Wichtige Wörter",
+      "titleEnglish": "Essential Words",
+      "titleArabic": "كلمات أساسية",
+      "dailySpeechPercent": 18,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 101,
+          "word": "der Bus",
+          "article": "der",
+          "targetWord": "Bus",
+          "arabicTranslation": "الحافلة",
+          "germanDefinition": "Ein großes Fahrzeug für viele Menschen in der Stadt.",
+          "arabicDefinition": "وسيلة نقل كبيرة للركاب داخل المدينة",
+          "exampleSentence": "Der Bus kommt um acht Uhr.",
+          "exampleArabic": "الحافلة تأتي في الساعة الثامنة."
+        },
+        {
+          "id": 102,
+          "word": "das Haus",
+          "article": "das",
+          "targetWord": "Haus",
+          "arabicTranslation": "المنزل",
+          "germanDefinition": "Ein Gebäude, in dem Menschen wohnen.",
+          "arabicDefinition": "مبنى يعيش ويسكن فيه الناس",
+          "exampleSentence": "Das Haus ist groß und hell.",
+          "exampleArabic": "المنزل كبير ومضيء."
+        },
+        {
+          "id": 103,
+          "word": "das Wasser",
+          "article": "das",
+          "targetWord": "Wasser",
+          "arabicTranslation": "الماء",
+          "germanDefinition": "Eine klare Flüssigkeit, die wir jeden Tag trinken.",
+          "arabicDefinition": "سائل نقي نشربه كل يوم للحياة",
+          "exampleSentence": "Ich trinke gern kaltes Wasser.",
+          "exampleArabic": "أحب شرب الماء البارد."
+        },
+        {
+          "id": 104,
+          "word": "die Schule",
+          "article": "die",
+          "targetWord": "Schule",
+          "arabicTranslation": "المدرسة",
+          "germanDefinition": "Ein Ort, an dem Kinder und Jugendliche lernen.",
+          "arabicDefinition": "مكان يتعلم فيه التلاميذ والطلاب",
+          "exampleSentence": "Das ist die Schule in meiner Straße.",
+          "exampleArabic": "هذه هي المدرسة في شارعي."
+        },
+        {
+          "id": 105,
+          "word": "der Fahrer",
+          "article": "der",
+          "targetWord": "Fahrer",
+          "arabicTranslation": "السائق",
+          "germanDefinition": "Eine Person, die ein Auto oder einen Bus lenkt.",
+          "arabicDefinition": "شخص يقود السيارة أو الحافلة",
+          "exampleSentence": "Ich bin Fahrer von Beruf.",
+          "exampleArabic": "أنا سائق بمهنتي."
+        },
+        {
+          "id": 106,
+          "word": "das Buch",
+          "article": "das",
+          "targetWord": "Buch",
+          "arabicTranslation": "الكتاب",
+          "germanDefinition": "Viele Seiten mit Text, die man liest.",
+          "arabicDefinition": "صفحات مطبوعة ومجموعة للقراءة والتعلم",
+          "exampleSentence": "Ich lese heute ein neues Buch.",
+          "exampleArabic": "أقرأ اليوم كتاباً جديداً."
+        },
+        {
+          "id": 107,
+          "word": "der Tisch",
+          "article": "der",
+          "targetWord": "Tisch",
+          "arabicTranslation": "الطاولة",
+          "germanDefinition": "Ein Möbelstück mit Beinen, an dem man isst oder arbeitet.",
+          "arabicDefinition": "قطعة أثاث للأكل أو العمل عليها",
+          "exampleSentence": "Das Buch liegt auf dem Tisch.",
+          "exampleArabic": "الكتاب موجود على الطاولة."
+        },
+        {
+          "id": 108,
+          "word": "die Stadt",
+          "article": "die",
+          "targetWord": "Stadt",
+          "arabicTranslation": "المدينة",
+          "germanDefinition": "Ein großer Ort mit vielen Häusern, Straßen und Menschen.",
+          "arabicDefinition": "مكان كبير يضم الكثير من المنازل والشوارع والسكان",
+          "exampleSentence": "Die Stadt ist am Abend sehr ruhig.",
+          "exampleArabic": "المدينة هادئة جداً في المساء."
+        },
+        {
+          "id": 109,
+          "word": "der Zug",
+          "article": "der",
+          "targetWord": "Zug",
+          "arabicTranslation": "القطار",
+          "germanDefinition": "Ein langes Fahrzeug auf Schienen für Reisen.",
+          "arabicDefinition": "وسيلة نقل طويلة تسير على السكة الحديدية",
+          "exampleSentence": "Der Zug nach Berlin fährt pünktlich ab.",
+          "exampleArabic": "القطار المتجه إلى برلين ينطلق في موعده."
+        },
+        {
+          "id": 110,
+          "word": "das Geld",
+          "article": "das",
+          "targetWord": "Geld",
+          "arabicTranslation": "المال",
+          "germanDefinition": "Münzen und Scheine, mit denen man etwas kauft.",
+          "arabicDefinition": "نقود وأوراق مالية نشتري بها الأشياء",
+          "exampleSentence": "Hast du genug Geld dabei?",
+          "exampleArabic": "هل معك ما يكفي من المال؟"
+        },
+        {
+          "id": 111,
+          "word": "die Tür",
+          "article": "die",
+          "targetWord": "Tür",
+          "arabicTranslation": "الباب",
+          "germanDefinition": "Damit macht man einen Raum auf und zu.",
+          "arabicDefinition": "مدخل الغرفة أو المنزل الذي يُفتح ويُغلق",
+          "exampleSentence": "Bitte mach die Tür zu.",
+          "exampleArabic": "من فضلك أغلق الباب."
+        },
+        {
+          "id": 112,
+          "word": "das Fenster",
+          "article": "das",
+          "targetWord": "Fenster",
+          "arabicTranslation": "النافذة",
+          "germanDefinition": "Eine Öffnung aus Glas in der Wand für Licht und Luft.",
+          "arabicDefinition": "فتحة زجاجية في الجدار لدخول الضوء والهواء",
+          "exampleSentence": "Ich öffne das Fenster am Morgen.",
+          "exampleArabic": "أفتح النافذة في الصباح."
+        },
+        {
+          "id": 113,
+          "word": "der Schlüssel",
+          "article": "der",
+          "targetWord": "Schlüssel",
+          "arabicTranslation": "المفتاح",
+          "germanDefinition": "Ein kleines Stück Metall, um eine Tür zu öffnen.",
+          "arabicDefinition": "أداة معدنية لفتح وقفل الأبواب",
+          "exampleSentence": "Wo ist mein Schlüssel?",
+          "exampleArabic": "أين مفتاحي؟"
+        },
+        {
+          "id": 114,
+          "word": "die Tasche",
+          "article": "die",
+          "targetWord": "Tasche",
+          "arabicTranslation": "الحقيبة",
+          "germanDefinition": "Ein Behälter zum Tragen von Dingen.",
+          "arabicDefinition": "حقيبة لحمل الأغراض الشخصية والكتب",
+          "exampleSentence": "Meine Tasche ist heute sehr schwer.",
+          "exampleArabic": "حقيبتي ثقيلة جداً اليوم."
+        },
+        {
+          "id": 115,
+          "word": "das Handy",
+          "article": "das",
+          "targetWord": "Handy",
+          "arabicTranslation": "الهاتف المحمول",
+          "germanDefinition": "Ein kleines Telefon für unterwegs.",
+          "arabicDefinition": "جهاز اتصال محمول نستخدمه في كل مكان",
+          "exampleSentence": "Mein Handy liegt auf dem Tisch.",
+          "exampleArabic": "هاتفي موضوع على الطاولة."
+        },
+        {
+          "id": 116,
+          "word": "die Straße",
+          "article": "die",
+          "targetWord": "Straße",
+          "arabicTranslation": "الشارع",
+          "germanDefinition": "Ein Weg in der Stadt für Autos und Menschen.",
+          "arabicDefinition": "طريق في المدينة تمر منه السيارات والمشاة",
+          "exampleSentence": "Diese Straße führt zum Bahnhof.",
+          "exampleArabic": "هذا الشارع يؤدي إلى محطة القطار."
+        },
+        {
+          "id": 117,
+          "word": "der Weg",
+          "article": "der",
+          "targetWord": "Weg",
+          "arabicTranslation": "الطريق",
+          "germanDefinition": "Eine Strecke, auf der man geht oder fährt.",
+          "arabicDefinition": "المسار الذي يسلكه الشخص للوصول لمكان",
+          "exampleSentence": "Der Weg zur Arbeit ist kurz.",
+          "exampleArabic": "الطريق إلى العمل قصير."
+        },
+        {
+          "id": 118,
+          "word": "das Auto",
+          "article": "das",
+          "targetWord": "Auto",
+          "arabicTranslation": "السيارة",
+          "germanDefinition": "Ein Fahrzeug mit vier Rädern für Familien und Reisen.",
+          "arabicDefinition": "مركبة بأربع عجلات للتنقل والسفر",
+          "exampleSentence": "Mein Auto steht vor dem Haus.",
+          "exampleArabic": "سيارتي متوقفة أمام المنزل."
+        },
+        {
+          "id": 119,
+          "word": "der Stuhl",
+          "article": "der",
+          "targetWord": "Stuhl",
+          "arabicTranslation": "الكرسي",
+          "germanDefinition": "Ein Möbelstück, auf dem eine Person sitzt.",
+          "arabicDefinition": "قطعة أثاث للجلوس عليها",
+          "exampleSentence": "Der Stuhl steht neben dem Tisch.",
+          "exampleArabic": "الكرسي موضوع بجانب الطاولة."
+        },
+        {
+          "id": 120,
+          "word": "der Stift",
+          "article": "der",
+          "targetWord": "Stift",
+          "arabicTranslation": "القلم",
+          "germanDefinition": "Ein Gegenstand zum Schreiben oder Zeichnen.",
+          "arabicDefinition": "أداة للكتابة أو الرسم على الورق",
+          "exampleSentence": "Hast du einen Stift für mich?",
+          "exampleArabic": "هل لديك قلم من أجلي؟"
+        }
+      ],
+      "dialogue": {
+        "title": "Auf dem Weg zur Schule",
+        "titleArabic": "في الطريق إلى المدرسة",
+        "turns": [
+          {
+            "speaker": "Amina",
+            "german": "Entschuldigung, kommt der Bus bald?",
+            "arabic": "عفواً، هل الحافلة قادمة قريباً؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, der Bus kommt um acht Uhr.",
+            "arabic": "نعم، الحافلة تأتي في الساعة الثامنة.",
+            "isUserTurn": true,
+            "options": [
+              "Ja, der Bus kommt um acht Uhr.",
+              "Das Buch ist auf dem Tisch.",
+              "Ich öffne das Fenster."
+            ]
+          },
+          {
+            "speaker": "Amina",
+            "german": "Super! Fährt er bis zur Schule?",
+            "arabic": "رائع! هل يذهب إلى المدرسة؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, diese Straße führt direkt zur Schule.",
+            "arabic": "نعم، هذا الشارع يؤدي مباشرة إلى المدرسة.",
+            "isUserTurn": true,
+            "options": [
+              "Ja, diese Straße führt direkt zur Schule.",
+              "Wo ist mein Schlüssel?",
+              "Der Zug ist heute rot."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 2,
+      "titleGerman": "Begrüßung & Verben",
+      "titleEnglish": "Greetings & Verbs",
+      "titleArabic": "التحية والأفعال",
+      "dailySpeechPercent": 15,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 201,
+          "word": "hallo",
+          "article": "",
+          "targetWord": "hallo",
+          "arabicTranslation": "مرحباً",
+          "germanDefinition": "Ein freundliches Wort, wenn man jemanden trifft.",
+          "arabicDefinition": "كلمة ودودة تُقال عند لقاء شخص ما",
+          "exampleSentence": "Hallo, wie geht es dir heute?",
+          "exampleArabic": "مرحباً، كيف حالك اليوم؟"
+        },
+        {
+          "id": 202,
+          "word": "danke",
+          "article": "",
+          "targetWord": "danke",
+          "arabicTranslation": "شكراً",
+          "germanDefinition": "Das sagt man, wenn jemand freundlich hilft.",
+          "arabicDefinition": "كلمة نعبّر بها عن الامتنان لشخص ساعدنا",
+          "exampleSentence": "Danke für deine Hilfe!",
+          "exampleArabic": "شكراً لك على مساعدتك!"
+        },
+        {
+          "id": 203,
+          "word": "bitte",
+          "article": "",
+          "targetWord": "bitte",
+          "arabicTranslation": "من فضلك / عفواً",
+          "germanDefinition": "Ein höfliches Wort bei einer Frage oder Antwort.",
+          "arabicDefinition": "كلمة مهذبة تُستخدم عند الطلب أو الرد على الشكر",
+          "exampleSentence": "Ein Glas Wasser, bitte.",
+          "exampleArabic": "كوب ماء، من فضلك."
+        },
+        {
+          "id": 204,
+          "word": "tschüss",
+          "article": "",
+          "targetWord": "tschüss",
+          "arabicTranslation": "مع السلامة",
+          "germanDefinition": "Ein lockeres Wort beim Abschied.",
+          "arabicDefinition": "كلمة وداع بسيطة بين الأصدقاء",
+          "exampleSentence": "Tschüss, bis morgen!",
+          "exampleArabic": "مع السلامة، أراك غداً!"
+        },
+        {
+          "id": 205,
+          "word": "sprechen",
+          "article": "",
+          "targetWord": "sprechen",
+          "arabicTranslation": "يتكلم / يتحدث",
+          "germanDefinition": "Worte mit der Stimme sagen.",
+          "arabicDefinition": "نطق الكلمات والتواصل بالصوت",
+          "exampleSentence": "Ich möchte gut Deutsch sprechen.",
+          "exampleArabic": "أريد أن أتحدث الألمانية بشكل جيد."
+        },
+        {
+          "id": 206,
+          "word": "verstehen",
+          "article": "",
+          "targetWord": "verstehen",
+          "arabicTranslation": "يفهم",
+          "germanDefinition": "Wissen, was ein Wort oder Satz bedeutet.",
+          "arabicDefinition": "إدراك معنى الكلام أو الفكرة",
+          "exampleSentence": "Ich verstehe das Wort sehr gut.",
+          "exampleArabic": "أنا أفهم هذه الكلمة جيداً جداً."
+        },
+        {
+          "id": 207,
+          "word": "lernen",
+          "article": "",
+          "targetWord": "lernen",
+          "arabicTranslation": "يتعلم",
+          "germanDefinition": "Neues Wissen durch Übung bekommen.",
+          "arabicDefinition": "اكتساب معرفة ومهارات جديدة بالتدريب",
+          "exampleSentence": "Wir lernen jeden Tag neue Wörter.",
+          "exampleArabic": "نتعلم كل يوم كلمات جديدة."
+        },
+        {
+          "id": 208,
+          "word": "gehen",
+          "article": "",
+          "targetWord": "gehen",
+          "arabicTranslation": "يذهب / يمشي",
+          "germanDefinition": "Sich zu Fuß von einem Ort zu einem anderen bewegen.",
+          "arabicDefinition": "الانتقال مشياً على الأقدام من مكان لآخر",
+          "exampleSentence": "Ich gehe jetzt nach Hause.",
+          "exampleArabic": "أنا ذاهب إلى المنزل الآن."
+        },
+        {
+          "id": 209,
+          "word": "kommen",
+          "article": "",
+          "targetWord": "kommen",
+          "arabicTranslation": "يأتي",
+          "germanDefinition": "Sich zu dem Ort bewegen, wo jemand ist.",
+          "arabicDefinition": "القدوم والوصول إلى مكان معين",
+          "exampleSentence": "Woher kommen Sie?",
+          "exampleArabic": "من أين تأتي حضرتك؟"
+        },
+        {
+          "id": 210,
+          "word": "machen",
+          "article": "",
+          "targetWord": "machen",
+          "arabicTranslation": "يفعل / يصنع",
+          "germanDefinition": "Etwas tun oder herstellen.",
+          "arabicDefinition": "القيام بعمل أو صنع شيء ما",
+          "exampleSentence": "Was machst du am Wochenende?",
+          "exampleArabic": "ماذا تفعل في عطلة نهاية الأسبوع؟"
+        },
+        {
+          "id": 211,
+          "word": "arbeiten",
+          "article": "",
+          "targetWord": "arbeiten",
+          "arabicTranslation": "يعمل",
+          "germanDefinition": "Eine Aufgabe oder einen Beruf ausüben.",
+          "arabicDefinition": "أداء وظيفة أو مهمة يومية لكسب العيش",
+          "exampleSentence": "Mein Bruder arbeitet in einem Büro.",
+          "exampleArabic": "أخي يعمل في مكتب."
+        },
+        {
+          "id": 212,
+          "word": "wohnen",
+          "article": "",
+          "targetWord": "wohnen",
+          "arabicTranslation": "يسكن",
+          "germanDefinition": "Sein Zuhause an einem Ort haben.",
+          "arabicDefinition": "العيش والإقامة في منزل أو مدينة",
+          "exampleSentence": "Ich wohne in Casablanca.",
+          "exampleArabic": "أسكن في الدار البيضاء."
+        },
+        {
+          "id": 213,
+          "word": "lesen",
+          "article": "",
+          "targetWord": "lesen",
+          "arabicTranslation": "يقرأ",
+          "germanDefinition": "Wörter in einem Buch oder Text anschauen und verstehen.",
+          "arabicDefinition": "النظر إلى الكلمات المكتوبة وفهمها",
+          "exampleSentence": "Sie liest am Morgen die Zeitung.",
+          "exampleArabic": "هي تقرأ الجريدة في الصباح."
+        },
+        {
+          "id": 214,
+          "word": "schreiben",
+          "article": "",
+          "targetWord": "schreiben",
+          "arabicTranslation": "يكتب",
+          "germanDefinition": "Buchstaben auf Papier oder am Handy tippen.",
+          "arabicDefinition": "تدوين الحروف والكلمات على الورق أو الهاتف",
+          "exampleSentence": "Ich schreibe eine kurze Nachricht.",
+          "exampleArabic": "أكتب رسالة قصيرة."
+        },
+        {
+          "id": 215,
+          "word": "hören",
+          "article": "",
+          "targetWord": "hören",
+          "arabicTranslation": "يسمع",
+          "germanDefinition": "Töne oder Sprache mit den Ohren wahrnehmen.",
+          "arabicDefinition": "استقبال الأصوات والكلمات بالأذن",
+          "exampleSentence": "Wir hören die neue Lektion auf Deutsch.",
+          "exampleArabic": "نستمع إلى الدرس الجديد بالألمانية."
+        },
+        {
+          "id": 216,
+          "word": "fragen",
+          "article": "",
+          "targetWord": "fragen",
+          "arabicTranslation": "يسأل",
+          "germanDefinition": "Jemanden um eine Information bitten.",
+          "arabicDefinition": "طلب معلومة أو توضيح من شخص آخر",
+          "exampleSentence": "Darf ich dich etwas fragen?",
+          "exampleArabic": "هل يمكنني أن أسألك شيئاً؟"
+        },
+        {
+          "id": 217,
+          "word": "antworten",
+          "article": "",
+          "targetWord": "antworten",
+          "arabicTranslation": "يجيب",
+          "germanDefinition": "Auf eine Frage oder Nachricht reagieren.",
+          "arabicDefinition": "الرد على سؤال أو رسالة",
+          "exampleSentence": "Bitte antworte mir heute Abend.",
+          "exampleArabic": "من فضلك أجبني هذا المساء."
+        },
+        {
+          "id": 218,
+          "word": "helfen",
+          "article": "",
+          "targetWord": "helfen",
+          "arabicTranslation": "يساعد",
+          "germanDefinition": "Etwas für jemanden tun, damit es leichter wird.",
+          "arabicDefinition": "تقديم العون والمساعدة لشخص آخر",
+          "exampleSentence": "Kannst du mir beim Lernen helfen?",
+          "exampleArabic": "هل يمكنك مساعدتي في التعلم؟"
+        },
+        {
+          "id": 219,
+          "word": "schlafen",
+          "article": "",
+          "targetWord": "schlafen",
+          "arabicTranslation": "ينام",
+          "germanDefinition": "Die Augen schließen und sich in der Nacht ausruhen.",
+          "arabicDefinition": "الراحة والنوم ليلاً لاستعادة النشاط",
+          "exampleSentence": "Ich schlafe jede Nacht acht Stunden.",
+          "exampleArabic": "أنام كل ليلة ثماني ساعات."
+        },
+        {
+          "id": 220,
+          "word": "kaufen",
+          "article": "",
+          "targetWord": "kaufen",
+          "arabicTranslation": "يشتري",
+          "germanDefinition": "Geld geben und dafür eine Sache bekommen.",
+          "arabicDefinition": "دفع المال للحصول على غرض أو منتج",
+          "exampleSentence": "Wir kaufen frisches Obst auf dem Markt.",
+          "exampleArabic": "نشتري فواكه طازجة من السوق."
+        }
+      ],
+      "dialogue": {
+        "title": "Erstes Treffen",
+        "titleArabic": "أول لقاء",
+        "turns": [
+          {
+            "speaker": "Lukas",
+            "german": "Hallo! Wie geht es dir? Sprichst du schon Deutsch?",
+            "arabic": "مرحباً! كيف حالك؟ هل تتحدث الألمانية بالفعل؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Hallo! Ja, ich lerne jeden Tag und spreche ein bisschen.",
+            "arabic": "مرحباً! نعم، أتعلم كل يوم وأتحدث قليلاً.",
+            "isUserTurn": true,
+            "options": [
+              "Hallo! Ja, ich lerne jeden Tag und spreche ein bisschen.",
+              "Tschüss, bis morgen!",
+              "Ein Glas Wasser, bitte."
+            ]
+          },
+          {
+            "speaker": "Lukas",
+            "german": "Das ist toll! Wo wohnst du?",
+            "arabic": "هذا رائع! أين تسكن؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ich wohne in Marokko und arbeite hier.",
+            "arabic": "أسكن في المغرب وأعمل هنا.",
+            "isUserTurn": true,
+            "options": [
+              "Ich wohne in Marokko und arbeite hier.",
+              "Danke für das Buch.",
+              "Ich lese die Zeitung."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 3,
+      "titleGerman": "Familie & Leute",
+      "titleEnglish": "Family & People",
+      "titleArabic": "العائلة والناس",
+      "dailySpeechPercent": 12,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 301,
+          "word": "die Familie",
+          "article": "die",
+          "targetWord": "Familie",
+          "arabicTranslation": "العائلة",
+          "germanDefinition": "Eltern, Kinder und Verwandte zusammen.",
+          "arabicDefinition": "الوالدان والأبناء والأقارب معاً",
+          "exampleSentence": "Meine Familie ist sehr groß.",
+          "exampleArabic": "عائلتي كبيرة جداً."
+        },
+        {
+          "id": 302,
+          "word": "die Mutter",
+          "article": "die",
+          "targetWord": "Mutter",
+          "arabicTranslation": "الأم",
+          "germanDefinition": "Die Frau, die ein Kind geboren hat oder erzieht.",
+          "arabicDefinition": "الوالدة التي ترعى وتربي الأبناء",
+          "exampleSentence": "Meine Mutter kocht heute sehr gut.",
+          "exampleArabic": "أمي تطبخ اليوم بشكل رائع."
+        },
+        {
+          "id": 303,
+          "word": "der Vater",
+          "article": "der",
+          "targetWord": "Vater",
+          "arabicTranslation": "الأب",
+          "germanDefinition": "Der Mann, der ein Kind hat und für es sorgt.",
+          "arabicDefinition": "الوالد الذي يرعى الأسرة",
+          "exampleSentence": "Mein Vater arbeitet als Fahrer.",
+          "exampleArabic": "والدي يعمل كسائق."
+        },
+        {
+          "id": 304,
+          "word": "der Bruder",
+          "article": "der",
+          "targetWord": "Bruder",
+          "arabicTranslation": "الأخ",
+          "germanDefinition": "Ein männliches Kind derselben Eltern.",
+          "arabicDefinition": "الشقيق من نفس الأب والأم",
+          "exampleSentence": "Mein Bruder lernt auch Deutsch.",
+          "exampleArabic": "أخي يتعلم الألمانية أيضاً."
+        },
+        {
+          "id": 305,
+          "word": "die Schwester",
+          "article": "die",
+          "targetWord": "Schwester",
+          "arabicTranslation": "الأخت",
+          "germanDefinition": "Ein weibliches Kind derselben Eltern.",
+          "arabicDefinition": "الشقيقة من نفس الأب والأم",
+          "exampleSentence": "Meine Schwester geht noch zur Schule.",
+          "exampleArabic": "أختي لا تزال تذهب إلى المدرسة."
+        },
+        {
+          "id": 306,
+          "word": "das Kind",
+          "article": "das",
+          "targetWord": "Kind",
+          "arabicTranslation": "الطفل",
+          "germanDefinition": "Ein sehr junger Mensch.",
+          "arabicDefinition": "إنسان صغير في السن",
+          "exampleSentence": "Das Kind spielt im Garten.",
+          "exampleArabic": "الطفل يلعب في الحديقة."
+        },
+        {
+          "id": 307,
+          "word": "der Freund",
+          "article": "der",
+          "targetWord": "Freund",
+          "arabicTranslation": "الصديق",
+          "germanDefinition": "Ein Mensch, den man sehr mag und dem man vertraut.",
+          "arabicDefinition": "شخص مقرب نثق به ونقضي معه وقتاً ممتعاً",
+          "exampleSentence": "Mein Freund besucht mich am Samstag.",
+          "exampleArabic": "صديقي يزورني يوم السبت."
+        },
+        {
+          "id": 308,
+          "word": "die Freundin",
+          "article": "die",
+          "targetWord": "Freundin",
+          "arabicTranslation": "الصديقة",
+          "germanDefinition": "Eine weibliche Person, mit der man befreundet ist.",
+          "arabicDefinition": "صديقة مقربة ومحبوبة",
+          "exampleSentence": "Meine Freundin wohnt in Rabat.",
+          "exampleArabic": "صديقتي تسكن في الرباط."
+        },
+        {
+          "id": 309,
+          "word": "der Mann",
+          "article": "der",
+          "targetWord": "Mann",
+          "arabicTranslation": "الرجل",
+          "germanDefinition": "Ein erwachsener männlicher Mensch.",
+          "arabicDefinition": "شخص بالغ من الذكور",
+          "exampleSentence": "Der Mann liest ein Buch im Zug.",
+          "exampleArabic": "الرجل يقرأ كتاباً في القطار."
+        },
+        {
+          "id": 310,
+          "word": "die Frau",
+          "article": "die",
+          "targetWord": "Frau",
+          "arabicTranslation": "المرأة / السيدة",
+          "germanDefinition": "Ein erwachsener weiblicher Mensch.",
+          "arabicDefinition": "شخص بالغ من الإناث",
+          "exampleSentence": "Die Frau spricht sehr deutlich.",
+          "exampleArabic": "السيدة تتحدث بوضوح شديد."
+        },
+        {
+          "id": 311,
+          "word": "die Eltern",
+          "article": "die",
+          "targetWord": "Eltern",
+          "arabicTranslation": "الوالدان",
+          "germanDefinition": "Mutter und Vater zusammen.",
+          "arabicDefinition": "الأم والأب معاً",
+          "exampleSentence": "Meine Eltern wohnen in Fès.",
+          "exampleArabic": "والداي يسكنان في فاس."
+        },
+        {
+          "id": 312,
+          "word": "der Name",
+          "article": "der",
+          "targetWord": "Name",
+          "arabicTranslation": "الاسم",
+          "germanDefinition": "Das Wort, mit dem man eine Person ruft.",
+          "arabicDefinition": "الاسم الذي يُعرف به الشخص",
+          "exampleSentence": "Mein Name ist Karim.",
+          "exampleArabic": "اسمي كريم."
+        },
+        {
+          "id": 313,
+          "word": "der Nachbar",
+          "article": "der",
+          "targetWord": "Nachbar",
+          "arabicTranslation": "الجار",
+          "germanDefinition": "Eine Person, die nebenan wohnt.",
+          "arabicDefinition": "شخص يسكن بجوار منزلك",
+          "exampleSentence": "Unser Nachbar ist sehr hilfsbereit.",
+          "exampleArabic": "جارنا متعاون جداً."
+        },
+        {
+          "id": 314,
+          "word": "der Lehrer",
+          "article": "der",
+          "targetWord": "Lehrer",
+          "arabicTranslation": "المعلم / الأستاذ",
+          "germanDefinition": "Ein Mensch, der in der Schule unterrichtet.",
+          "arabicDefinition": "شخص يدرّس الطلاب في المدرسة",
+          "exampleSentence": "Der Lehrer erklärt die Grammatik einfach.",
+          "exampleArabic": "الأستاذ يشرح القواعد ببساطة."
+        },
+        {
+          "id": 315,
+          "word": "die Ärztin",
+          "article": "die",
+          "targetWord": "Ärztin",
+          "arabicTranslation": "الطبيبة",
+          "germanDefinition": "Eine Frau, die kranken Menschen hilft.",
+          "arabicDefinition": "امرأة تعالج المرضى وتعتني بصحتهم",
+          "exampleSentence": "Meine Tante arbeitet als Ärztin.",
+          "exampleArabic": "خالتي تعمل كطبيبة."
+        },
+        {
+          "id": 316,
+          "word": "die Leute",
+          "article": "die",
+          "targetWord": "Leute",
+          "arabicTranslation": "الناس",
+          "germanDefinition": "Viele Menschen zusammen.",
+          "arabicDefinition": "مجموعة من الأشخاص",
+          "exampleSentence": "Die Leute hier sind sehr freundlich.",
+          "exampleArabic": "الناس هنا ودودون جداً."
+        },
+        {
+          "id": 317,
+          "word": "die Oma",
+          "article": "die",
+          "targetWord": "Oma",
+          "arabicTranslation": "الجدة",
+          "germanDefinition": "Die Mutter von deiner Mutter oder deinem Vater.",
+          "arabicDefinition": "والدة الأم أو الأب",
+          "exampleSentence": "Meine Oma backt am Sonntag Kuchen.",
+          "exampleArabic": "جدتي تخبز الكعك يوم الأحد."
+        },
+        {
+          "id": 318,
+          "word": "der Opa",
+          "article": "der",
+          "targetWord": "Opa",
+          "arabicTranslation": "الجد",
+          "germanDefinition": "Der Vater von deiner Mutter oder deinem Vater.",
+          "arabicDefinition": "والد الأم أو الأب",
+          "exampleSentence": "Mein Opa erzählt gern alte Geschichten.",
+          "exampleArabic": "جدي يحب أن يحكي قصصاً قديمة."
+        },
+        {
+          "id": 319,
+          "word": "der Sohn",
+          "article": "der",
+          "targetWord": "Sohn",
+          "arabicTranslation": "الابن",
+          "germanDefinition": "Ein Junge in Bezug auf seine Eltern.",
+          "arabicDefinition": "الولد الذكر بالنسبة لوالديه",
+          "exampleSentence": "Unser Sohn lernt jetzt schwimmen.",
+          "exampleArabic": "ابننا يتعلم السباحة الآن."
+        },
+        {
+          "id": 320,
+          "word": "die Tochter",
+          "article": "die",
+          "targetWord": "Tochter",
+          "arabicTranslation": "الابنة",
+          "germanDefinition": "Ein Mädchen in Bezug auf seine Eltern.",
+          "arabicDefinition": "الفتاة بالنسبة لوالديها",
+          "exampleSentence": "Ihre Tochter studiert Medizin.",
+          "exampleArabic": "ابنتها تدرس الطب."
+        }
+      ],
+      "dialogue": {
+        "title": "Über die Familie sprechen",
+        "titleArabic": "الحديث عن العائلة",
+        "turns": [
+          {
+            "speaker": "Sara",
+            "german": "Hast du Geschwister?",
+            "arabic": "هل لديك إخوة أو أخوات؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, ich habe einen Bruder und eine Schwester.",
+            "arabic": "نعم، لدي أخ وأخت.",
+            "isUserTurn": true,
+            "options": [
+              "Ja, ich habe einen Bruder und eine Schwester.",
+              "Mein Name ist Bus.",
+              "Der Tisch ist groß."
+            ]
+          },
+          {
+            "speaker": "Sara",
+            "german": "Schön! Und was macht dein Vater?",
+            "arabic": "جميل! وماذا يعمل والدك؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Mein Vater arbeitet als Fahrer und meine Mutter ist Ärztin.",
+            "arabic": "والدي يعمل كسائق وأمي طبيبة.",
+            "isUserTurn": true,
+            "options": [
+              "Mein Vater arbeitet als Fahrer und meine Mutter ist Ärztin.",
+              "Die Schule kommt heute.",
+              "Ich trinke meine Familie."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 4,
+      "titleGerman": "Zahlen & Zeit",
+      "titleEnglish": "Numbers & Time",
+      "titleArabic": "الأرقام والوقت",
+      "dailySpeechPercent": 14,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 401,
+          "word": "die Zeit",
+          "article": "die",
+          "targetWord": "Zeit",
+          "arabicTranslation": "الوقت",
+          "germanDefinition": "Stunden, Tage und Jahre, die vergehen.",
+          "arabicDefinition": "الساعات والأيام التي تمر",
+          "exampleSentence": "Ich habe heute leider keine Zeit.",
+          "exampleArabic": "للأسف ليس لدي وقت اليوم."
+        },
+        {
+          "id": 402,
+          "word": "die Uhr",
+          "article": "die",
+          "targetWord": "Uhr",
+          "arabicTranslation": "الساعة",
+          "germanDefinition": "Ein Gerät, das uns sagt, wie spät es ist.",
+          "arabicDefinition": "جهاز يوضح لنا الوقت والتوقيت",
+          "exampleSentence": "Es ist jetzt genau neun Uhr.",
+          "exampleArabic": "الساعة الآن التاسعة تماماً."
+        },
+        {
+          "id": 403,
+          "word": "die Stunde",
+          "article": "die",
+          "targetWord": "Stunde",
+          "arabicTranslation": "الساعة (مدة زمنية)",
+          "germanDefinition": "Ein Zeitraum von sechzig Minuten.",
+          "arabicDefinition": "مدة زمنية تساوي ستين دقيقة",
+          "exampleSentence": "Der Kurs dauert eine Stunde.",
+          "exampleArabic": "الدرس يستغرق ساعة واحدة."
+        },
+        {
+          "id": 404,
+          "word": "die Minute",
+          "article": "die",
+          "targetWord": "Minute",
+          "arabicTranslation": "الدقيقة",
+          "germanDefinition": "Ein kurzer Zeitraum von sechzig Sekunden.",
+          "arabicDefinition": "وحدة زمنية قصيرة من ستين ثانية",
+          "exampleSentence": "Warte bitte fünf Minuten.",
+          "exampleArabic": "انتظر من فضلك خمس دقائق."
+        },
+        {
+          "id": 405,
+          "word": "der Tag",
+          "article": "der",
+          "targetWord": "Tag",
+          "arabicTranslation": "اليوم",
+          "germanDefinition": "Die Zeit von vierundzwanzig Stunden.",
+          "arabicDefinition": "فترة أربع وعشرين ساعة",
+          "exampleSentence": "Heute ist ein schöner Tag.",
+          "exampleArabic": "اليوم يوم جميل."
+        },
+        {
+          "id": 406,
+          "word": "der Morgen",
+          "article": "der",
+          "targetWord": "Morgen",
+          "arabicTranslation": "الصباح",
+          "germanDefinition": "Die frühe Zeit des Tages, wenn die Sonne aufgeht.",
+          "arabicDefinition": "بداية اليوم عند شروق الشمس",
+          "exampleSentence": "Am Morgen trinke ich Tee.",
+          "exampleArabic": "في الصباح أشرب الشاي."
+        },
+        {
+          "id": 407,
+          "word": "der Abend",
+          "article": "der",
+          "targetWord": "Abend",
+          "arabicTranslation": "المساء",
+          "germanDefinition": "Die Zeit am Ende des Tages vor der Nacht.",
+          "arabicDefinition": "نهاية النهار قبل حلول الليل",
+          "exampleSentence": "Am Abend lerne ich neue Sätze.",
+          "exampleArabic": "في المساء أتعلم جملاً جديدة."
+        },
+        {
+          "id": 408,
+          "word": "die Nacht",
+          "article": "die",
+          "targetWord": "Nacht",
+          "arabicTranslation": "الليل",
+          "germanDefinition": "Die dunkle Zeit, in der die meisten Menschen schlafen.",
+          "arabicDefinition": "الفترة المظلمة التي ينام فيها الناس",
+          "exampleSentence": "Gute Nacht und schlaf gut!",
+          "exampleArabic": "تصبح على خير ونوماً هنيئاً!"
+        },
+        {
+          "id": 409,
+          "word": "heute",
+          "article": "",
+          "targetWord": "heute",
+          "arabicTranslation": "اليوم (حالياً)",
+          "germanDefinition": "An diesem aktuellen Tag.",
+          "arabicDefinition": "في هذا اليوم الحاضر",
+          "exampleSentence": "Ich koche heute eine Suppe.",
+          "exampleArabic": "أنا أطبخ اليوم حساءً."
+        },
+        {
+          "id": 410,
+          "word": "morgen",
+          "article": "",
+          "targetWord": "morgen",
+          "arabicTranslation": "غداً",
+          "germanDefinition": "Der Tag nach heute.",
+          "arabicDefinition": "اليوم الذي يأتي بعد اليوم الحاضر",
+          "exampleSentence": "Morgen fahre ich mit dem Zug.",
+          "exampleArabic": "غداً سأسافر بالقطار."
+        },
+        {
+          "id": 411,
+          "word": "gestern",
+          "article": "",
+          "targetWord": "gestern",
+          "arabicTranslation": "أمس / البارحة",
+          "germanDefinition": "Der Tag vor heute.",
+          "arabicDefinition": "اليوم الذي سبق اليوم الحاضر",
+          "exampleSentence": "Gestern war ich in der Stadt.",
+          "exampleArabic": "أمس كنت في المدينة."
+        },
+        {
+          "id": 412,
+          "word": "die Woche",
+          "article": "die",
+          "targetWord": "Woche",
+          "arabicTranslation": "الأسبوع",
+          "germanDefinition": "Ein Zeitraum von sieben Tagen.",
+          "arabicDefinition": "فترة زمنية مكونة من سبعة أيام",
+          "exampleSentence": "Nächste Woche habe ich Urlaub.",
+          "exampleArabic": "الأسبوع القادم لدي عطلة."
+        },
+        {
+          "id": 413,
+          "word": "der Montag",
+          "article": "der",
+          "targetWord": "Montag",
+          "arabicTranslation": "الاثنين",
+          "germanDefinition": "Der erste Tag der Arbeitswoche in Deutschland.",
+          "arabicDefinition": "أول يوم في أسبوع العمل في ألمانيا",
+          "exampleSentence": "Am Montag habe ich Deutschkurs.",
+          "exampleArabic": "يوم الاثنين لدي درس ألمانية."
+        },
+        {
+          "id": 414,
+          "word": "der Monat",
+          "article": "der",
+          "targetWord": "Monat",
+          "arabicTranslation": "الشهر",
+          "germanDefinition": "Ein Zwölftel von einem Jahr, etwa dreißig Tage.",
+          "arabicDefinition": "جزء من السنة يتكون من حوالي ثلاثين يوماً",
+          "exampleSentence": "Dieser Monat hat dreißig Tage.",
+          "exampleArabic": "هذا الشهر فيه ثلاثون يوماً."
+        },
+        {
+          "id": 415,
+          "word": "das Jahr",
+          "article": "das",
+          "targetWord": "Jahr",
+          "arabicTranslation": "السنة / العام",
+          "germanDefinition": "Eine lange Zeit von zwölf Monaten.",
+          "arabicDefinition": "مدة اثني عشر شهراً",
+          "exampleSentence": "Ein Jahr hat vier Jahreszeiten.",
+          "exampleArabic": "السنة فيها أربعة فصول."
+        },
+        {
+          "id": 416,
+          "word": "eins",
+          "article": "",
+          "targetWord": "eins",
+          "arabicTranslation": "واحد (1)",
+          "germanDefinition": "Die allererste Zahl beim Zählen.",
+          "arabicDefinition": "العدد الأول عند العد",
+          "exampleSentence": "Ich nehme eins von den Büchern.",
+          "exampleArabic": "سآخذ واحداً من هذه الكتب."
+        },
+        {
+          "id": 417,
+          "word": "zehn",
+          "article": "",
+          "targetWord": "zehn",
+          "arabicTranslation": "عشرة (10)",
+          "germanDefinition": "Die Zahl nach neun, so viele Finger hat man.",
+          "arabicDefinition": "العدد بعد تسعة، مثل عدد أصابع اليدين",
+          "exampleSentence": "Der Bus fährt in zehn Minuten.",
+          "exampleArabic": "الحافلة تنطلق خلال عشر دقائق."
+        },
+        {
+          "id": 418,
+          "word": "der Freitag",
+          "article": "der",
+          "targetWord": "Freitag",
+          "arabicTranslation": "الجمعة",
+          "germanDefinition": "Der fünfte Tag der Woche vor dem Wochenende.",
+          "arabicDefinition": "اليوم الخامس من الأسبوع قبل العطلة",
+          "exampleSentence": "Am Freitag treffen wir unsere Freunde.",
+          "exampleArabic": "يوم الجمعة نلتقي بأصدقائنا."
+        },
+        {
+          "id": 419,
+          "word": "das Wochenende",
+          "article": "das",
+          "targetWord": "Wochenende",
+          "arabicTranslation": "عطلة نهاية الأسبوع",
+          "germanDefinition": "Samstag und Sonntag, wenn die meisten frei haben.",
+          "arabicDefinition": "يومي السبت والأحد للراحة والاستجمام",
+          "exampleSentence": "Am Wochenende schlafe ich länger.",
+          "exampleArabic": "في عطلة نهاية الأسبوع أنام لفترة أطول."
+        },
+        {
+          "id": 420,
+          "word": "pünktlich",
+          "article": "",
+          "targetWord": "pünktlich",
+          "arabicTranslation": "في الموعد تماماً",
+          "germanDefinition": "Genau zur richtigen Zeit, nicht zu spät.",
+          "arabicDefinition": "الوصول في الوقت المحدد دون تأخير",
+          "exampleSentence": "Der Zug kommt heute sehr pünktlich.",
+          "exampleArabic": "القطار يصل اليوم في موعده تماماً."
+        }
+      ],
+      "dialogue": {
+        "title": "Wie spät ist es?",
+        "titleArabic": "كم الساعة الآن؟",
+        "turns": [
+          {
+            "speaker": "Nadia",
+            "german": "Entschuldigung, wie spät ist es jetzt?",
+            "arabic": "عفواً، كم الساعة الآن؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Es ist neun Uhr. Der Bus kommt in zehn Minuten.",
+            "arabic": "إنها التاسعة. الحافلة تأتي خلال عشر دقائق.",
+            "isUserTurn": true,
+            "options": [
+              "Es ist neun Uhr. Der Bus kommt in zehn Minuten.",
+              "Gute Nacht!",
+              "Gestern war Montag."
+            ]
+          },
+          {
+            "speaker": "Nadia",
+            "german": "Danke! Wann beginnt unser Kurs heute?",
+            "arabic": "شكراً! متى يبدأ درسنا اليوم؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Unser Kurs dauert eine Stunde und beginnt um zehn.",
+            "arabic": "درسنا يستغرق ساعة ويبدأ في العاشرة.",
+            "isUserTurn": true,
+            "options": [
+              "Unser Kurs dauert eine Stunde und beginnt um zehn.",
+              "Ein Jahr hat zehn Tage.",
+              "Ich wohne am Abend."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 5,
+      "titleGerman": "Essen & Trinken",
+      "titleEnglish": "Food & Drinks",
+      "titleArabic": "الطعام والشراب",
+      "dailySpeechPercent": 13,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 501,
+          "word": "das Essen",
+          "article": "das",
+          "targetWord": "Essen",
+          "arabicTranslation": "الطعام / الأكل",
+          "germanDefinition": "Alles, was man isst, um satt zu werden.",
+          "arabicDefinition": "كل ما يتناوله الإنسان للغذاء والشبع",
+          "exampleSentence": "Das Essen schmeckt heute wunderbar!",
+          "exampleArabic": "الطعام طعمه رائع جداً اليوم!"
+        },
+        {
+          "id": 502,
+          "word": "das Brot",
+          "article": "das",
+          "targetWord": "Brot",
+          "arabicTranslation": "الخبز",
+          "germanDefinition": "Ein gebackenes Nahrungsmittel aus Mehl und Wasser.",
+          "arabicDefinition": "طعام مخبوز من الدقيق والماء",
+          "exampleSentence": "Ich kaufe frisches Brot beim Bäcker.",
+          "exampleArabic": "أشتري خبزاً طازجاً من المخبز."
+        },
+        {
+          "id": 503,
+          "word": "der Apfel",
+          "article": "der",
+          "targetWord": "Apfel",
+          "arabicTranslation": "التفاحة",
+          "germanDefinition": "Eine runde, süße Frucht, oft rot oder grün.",
+          "arabicDefinition": "فاكهة مستديرة وحلوة، غالباً حمراء أو خضراء",
+          "exampleSentence": "Ich esse jeden Tag einen Apfel.",
+          "exampleArabic": "آكل تفاحة واحدة كل يوم."
+        },
+        {
+          "id": 504,
+          "word": "der Kaffee",
+          "article": "der",
+          "targetWord": "Kaffee",
+          "arabicTranslation": "القهوة",
+          "germanDefinition": "Ein dunkles, warmes Getränk am Morgen.",
+          "arabicDefinition": "مشروب ساخن داكن يُشرب غالباً في الصباح",
+          "exampleSentence": "Trinkst du morgens Kaffee oder Tee?",
+          "exampleArabic": "هل تشرب القهوة أم الشاي في الصباح؟"
+        },
+        {
+          "id": 505,
+          "word": "der Tee",
+          "article": "der",
+          "targetWord": "Tee",
+          "arabicTranslation": "الشاي",
+          "germanDefinition": "Ein heißes Getränk aus Blättern oder Kräutern.",
+          "arabicDefinition": "مشروب ساخن يُحضّر من أوراق الشاي أو الأعشاب",
+          "exampleSentence": "In Marokko trinkt man viel Minztee.",
+          "exampleArabic": "في المغرب يشربون الكثير من الشاي بالنعناع."
+        },
+        {
+          "id": 506,
+          "word": "die Milch",
+          "article": "die",
+          "targetWord": "Milch",
+          "arabicTranslation": "الحليب",
+          "germanDefinition": "Ein weißes Getränk, das sehr gesund ist.",
+          "arabicDefinition": "مشروب أبيض مغذٍ ومفيد",
+          "exampleSentence": "Ich trinke Kaffee gern mit Milch.",
+          "exampleArabic": "أحب شرب القهوة مع الحليب."
+        },
+        {
+          "id": 507,
+          "word": "die Suppe",
+          "article": "die",
+          "targetWord": "Suppe",
+          "arabicTranslation": "الحساء / الشوربة",
+          "germanDefinition": "Ein warmes, flüssiges Essen aus Gemüse oder Fleisch.",
+          "arabicDefinition": "وجبة ساخنة وسائلة من الخضار أو اللحم",
+          "exampleSentence": "Die Suppe ist schön warm.",
+          "exampleArabic": "الشوربة دافئة ولذيذة."
+        },
+        {
+          "id": 508,
+          "word": "das Obst",
+          "article": "das",
+          "targetWord": "Obst",
+          "arabicTranslation": "الفواكه",
+          "germanDefinition": "Süße Früchte von Bäumen und Pflanzen.",
+          "arabicDefinition": "ثمار حلوة تنمو على الأشجار والنباتات",
+          "exampleSentence": "Frisches Obst ist sehr gesund.",
+          "exampleArabic": "الفواكه الطازجة صحية جداً."
+        },
+        {
+          "id": 509,
+          "word": "das Gemüse",
+          "article": "das",
+          "targetWord": "Gemüse",
+          "arabicTranslation": "الخضروات",
+          "germanDefinition": "Pflanzen wie Tomaten, Karotten oder Kartoffeln.",
+          "arabicDefinition": "نباتات غذائية مثل الطماطم والجزر والبطاطس",
+          "exampleSentence": "Wir kochen heute viel Gemüse.",
+          "exampleArabic": "نطبخ اليوم الكثير من الخضروات."
+        },
+        {
+          "id": 510,
+          "word": "der Käse",
+          "article": "der",
+          "targetWord": "Käse",
+          "arabicTranslation": "الجبن",
+          "germanDefinition": "Ein gelbes oder weißes Essen aus Milch.",
+          "arabicDefinition": "طعام يُصنع من الحليب ويؤكل مع الخبز",
+          "exampleSentence": "Zum Frühstück esse ich Brot mit Käse.",
+          "exampleArabic": "في الفطور آكل الخبز مع الجبن."
+        },
+        {
+          "id": 511,
+          "word": "das Ei",
+          "article": "das",
+          "targetWord": "Ei",
+          "arabicTranslation": "البيضة",
+          "germanDefinition": "Ein rundes Lebensmittel von Hühnern.",
+          "arabicDefinition": "طعام بيضاوي الشكل غني بالبروتين",
+          "exampleSentence": "Ich esse ein Ei zum Frühstück.",
+          "exampleArabic": "آكل بيضة في وجبة الإفطار."
+        },
+        {
+          "id": 512,
+          "word": "kochen",
+          "article": "",
+          "targetWord": "kochen",
+          "arabicTranslation": "يطبخ",
+          "germanDefinition": "Essen mit Hitze in der Küche zubereiten.",
+          "arabicDefinition": "تحضير الطعام وطهيه في المطبخ",
+          "exampleSentence": "Ich koche heute für meine Freunde.",
+          "exampleArabic": "أطبخ اليوم لأصدقائي."
+        },
+        {
+          "id": 513,
+          "word": "trinken",
+          "article": "",
+          "targetWord": "trinken",
+          "arabicTranslation": "يشرب",
+          "germanDefinition": "Flüssigkeit wie Wasser oder Tee zu sich nehmen.",
+          "arabicDefinition": "تناول السوائل مثل الماء أو الشاي",
+          "exampleSentence": "Möchtest du etwas trinken?",
+          "exampleArabic": "هل ترغب في شرب شيء ما؟"
+        },
+        {
+          "id": 514,
+          "word": "der Zucker",
+          "article": "der",
+          "targetWord": "Zucker",
+          "arabicTranslation": "السكر",
+          "germanDefinition": "Etwas Süßes für Tee, Kaffee oder Kuchen.",
+          "arabicDefinition": "مادة حلوة تُضاف إلى الشاي أو القهوة",
+          "exampleSentence": "Ich trinke meinen Tee ohne Zucker.",
+          "exampleArabic": "أشرب الشاي بدون سكر."
+        },
+        {
+          "id": 515,
+          "word": "das Salz",
+          "article": "das",
+          "targetWord": "Salz",
+          "arabicTranslation": "الملح",
+          "germanDefinition": "Ein weißes Gewürz für herzhaftes Essen.",
+          "arabicDefinition": "مادة بيضاء تُضاف لتحسين طعم الطعام",
+          "exampleSentence": "Kannst du mir bitte das Salz geben?",
+          "exampleArabic": "هل يمكنك إعطائي الملح من فضلك؟"
+        },
+        {
+          "id": 516,
+          "word": "die Gabel",
+          "article": "die",
+          "targetWord": "Gabel",
+          "arabicTranslation": "الشوكة",
+          "germanDefinition": "Ein Besteck mit Spitzen zum Essen.",
+          "arabicDefinition": "أداة مائدة لتناول الطعام",
+          "exampleSentence": "Die Gabel liegt neben dem Teller.",
+          "exampleArabic": "الشوكة موضوعة بجانب الطبق."
+        },
+        {
+          "id": 517,
+          "word": "das Restaurant",
+          "article": "das",
+          "targetWord": "Restaurant",
+          "arabicTranslation": "المطعم",
+          "germanDefinition": "Ein Ort, wo man bezahlt und warmes Essen bekommt.",
+          "arabicDefinition": "مكان نطلب فيه الطعام الجاهز ونأكله",
+          "exampleSentence": "Wir essen heute Abend im Restaurant.",
+          "exampleArabic": "سنتناول العشاء اليوم في المطعم."
+        },
+        {
+          "id": 518,
+          "word": "die Butter",
+          "article": "die",
+          "targetWord": "Butter",
+          "arabicTranslation": "الزبدة",
+          "germanDefinition": "Ein weiches gelbes Fett aus Milch für das Brot.",
+          "arabicDefinition": "منتج ألبان أصفر يُدهن على الخبز",
+          "exampleSentence": "Ich esse gern frisches Brot mit Butter.",
+          "exampleArabic": "أحب أكل الخبز الطازج مع الزبدة."
+        },
+        {
+          "id": 519,
+          "word": "der Fisch",
+          "article": "der",
+          "targetWord": "Fisch",
+          "arabicTranslation": "السمك",
+          "germanDefinition": "Ein Tier aus dem Meer oder Fluss, das man kocht.",
+          "arabicDefinition": "طعام بحري صحي ولذيذ",
+          "exampleSentence": "Am Freitag essen wir oft frischen Fisch.",
+          "exampleArabic": "يوم الجمعة نأكل غالباً سمكاً طازجاً."
+        },
+        {
+          "id": 520,
+          "word": "das Frühstück",
+          "article": "das",
+          "targetWord": "Frühstück",
+          "arabicTranslation": "وجبة الإفطار",
+          "germanDefinition": "Die erste Mahlzeit am Morgen.",
+          "arabicDefinition": "أول وجبة نتناولها في الصباح",
+          "exampleSentence": "Das Frühstück steht um acht Uhr bereit.",
+          "exampleArabic": "وجبة الإفطار جاهزة في الساعة الثامنة."
+        }
+      ],
+      "dialogue": {
+        "title": "Im Café bestellen",
+        "titleArabic": "الطلب في المقهى",
+        "turns": [
+          {
+            "speaker": "Kellner",
+            "german": "Guten Tag! Was möchten Sie essen oder trinken?",
+            "arabic": "نهاركم سعيد! ماذا تودون أن تأكلوا أو تشربوا؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ich möchte bitte einen Tee ohne Zucker und frisches Brot mit Käse.",
+            "arabic": "أريد من فضلك شاياً بدون سكر وخبزاً طازجاً مع الجبن.",
+            "isUserTurn": true,
+            "options": [
+              "Ich möchte bitte einen Tee ohne Zucker und frisches Brot mit Käse.",
+              "Die Gabel fährt mit dem Zug.",
+              "Der Bus schmeckt gut."
+            ]
+          },
+          {
+            "speaker": "Kellner",
+            "german": "Sehr gerne! Noch ein Glas Wasser dazu?",
+            "arabic": "بكل سرور! هل تريد كوب ماء مع ذلك أيضاً؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, bitte. Danke schön!",
+            "arabic": "نعم، من فضلك. شكراً جزيلاً!",
+            "isUserTurn": true,
+            "options": [
+              "Ja, bitte. Danke schön!",
+              "Gute Nacht!",
+              "Wo ist die Schule?"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 6,
+      "titleGerman": "Wohnen & Möbel",
+      "titleEnglish": "Home & Furniture",
+      "titleArabic": "السكن والأثاث",
+      "dailySpeechPercent": 10,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 1001,
+          "word": "die Wohnung",
+          "article": "die",
+          "targetWord": "Wohnung",
+          "arabicTranslation": "الشقة",
+          "germanDefinition": "Mehrere Zimmer in einem Haus, in denen man lebt.",
+          "arabicDefinition": "مجموعة غرف داخل مبنى للسكن",
+          "exampleSentence": "Unsere Wohnung hat drei helle Zimmer.",
+          "exampleArabic": "شقتنا تحتوي على ثلاث غرف مضيئة."
+        },
+        {
+          "id": 1002,
+          "word": "das Zimmer",
+          "article": "das",
+          "targetWord": "Zimmer",
+          "arabicTranslation": "الغرفة",
+          "germanDefinition": "Ein einzelner Raum mit Wänden und einer Tür.",
+          "arabicDefinition": "حجرة داخل المنزل أو الشقة",
+          "exampleSentence": "Mein Zimmer ist sehr ruhig.",
+          "exampleArabic": "غرفتي هادئة جداً."
+        },
+        {
+          "id": 1003,
+          "word": "die Küche",
+          "article": "die",
+          "targetWord": "Küche",
+          "arabicTranslation": "المطبخ",
+          "germanDefinition": "Der Raum, in dem man Essen kocht.",
+          "arabicDefinition": "المكان المخصص لإعداد وطهي الطعام",
+          "exampleSentence": "Wir trinken Kaffee in der Küche.",
+          "exampleArabic": "نشرب القهوة في المطبخ."
+        },
+        {
+          "id": 1004,
+          "word": "das Bad",
+          "article": "das",
+          "targetWord": "Bad",
+          "arabicTranslation": "الحمّام",
+          "germanDefinition": "Der Raum mit Dusche und Waschbecken.",
+          "arabicDefinition": "غرفة الاستحمام والنظافة الشخصية",
+          "exampleSentence": "Das Bad liegt rechts neben dem Flur.",
+          "exampleArabic": "الحمام يقع على اليمين بجانب الممر."
+        },
+        {
+          "id": 1005,
+          "word": "das Bett",
+          "article": "das",
+          "targetWord": "Bett",
+          "arabicTranslation": "السرير",
+          "germanDefinition": "Das Möbelstück, in dem man nachts schläft.",
+          "arabicDefinition": "قطعة أثاث للنوم والراحة",
+          "exampleSentence": "Das neue Bett ist sehr bequem.",
+          "exampleArabic": "السرير الجديد مريح جداً."
+        },
+        {
+          "id": 1006,
+          "word": "der Schrank",
+          "article": "der",
+          "targetWord": "Schrank",
+          "arabicTranslation": "الخزانة",
+          "germanDefinition": "Ein großes Möbel mit Türen für Kleidung oder Geschirr.",
+          "arabicDefinition": "خزانة لحفظ الملابس أو الأدوات",
+          "exampleSentence": "Meine Jacke hängt im Schrank.",
+          "exampleArabic": "سترتي معلقة داخل الخزانة."
+        },
+        {
+          "id": 1007,
+          "word": "das Sofa",
+          "article": "das",
+          "targetWord": "Sofa",
+          "arabicTranslation": "الأريكة",
+          "germanDefinition": "Ein weiches Sitzmöbel für zwei oder drei Personen.",
+          "arabicDefinition": "مقعد مريح وطويل في غرفة المعيشة",
+          "exampleSentence": "Am Abend sitzen wir auf dem Sofa.",
+          "exampleArabic": "في المساء نجلس على الأريكة."
+        },
+        {
+          "id": 1008,
+          "word": "die Lampe",
+          "article": "die",
+          "targetWord": "Lampe",
+          "arabicTranslation": "المصباح",
+          "germanDefinition": "Ein Gerät, das Licht in einem Raum macht.",
+          "arabicDefinition": "أداة كهربائية لإضاءة الغرفة",
+          "exampleSentence": "Mach bitte die Lampe an!",
+          "exampleArabic": "من فضلك شغّل المصباح!"
+        },
+        {
+          "id": 1009,
+          "word": "der Balkon",
+          "article": "der",
+          "targetWord": "Balkon",
+          "arabicTranslation": "الشرفة",
+          "germanDefinition": "Ein kleiner Platz draußen an der Wohnung.",
+          "arabicDefinition": "مساحة مفتوحة مطلة على الخارج في الشقة",
+          "exampleSentence": "Auf dem Balkon stehen viele Blumen.",
+          "exampleArabic": "توجد أزهار كثيرة على الشرفة."
+        },
+        {
+          "id": 1010,
+          "word": "der Garten",
+          "article": "der",
+          "targetWord": "Garten",
+          "arabicTranslation": "الحديقة",
+          "germanDefinition": "Ein Stück Land mit Gras, Bäumen und Blumen.",
+          "arabicDefinition": "مساحة خضراء بها أشجار وزهور",
+          "exampleSentence": "Die Kinder spielen gern im Garten.",
+          "exampleArabic": "الأطفال يحبون اللعب في الحديقة."
+        },
+        {
+          "id": 1011,
+          "word": "der Kühlschrank",
+          "article": "der",
+          "targetWord": "Kühlschrank",
+          "arabicTranslation": "الثلاجة",
+          "germanDefinition": "Ein Gerät in der Küche, das Essen kalt hält.",
+          "arabicDefinition": "جهاز كهربائي يحفظ الطعام والمشروبات باردة",
+          "exampleSentence": "Die Milch steht im Kühlschrank.",
+          "exampleArabic": "الحليب موجود في الثلاجة."
+        },
+        {
+          "id": 1012,
+          "word": "der Spiegel",
+          "article": "der",
+          "targetWord": "Spiegel",
+          "arabicTranslation": "المرآة",
+          "germanDefinition": "Eine glatte Glasfläche, in der man sich sieht.",
+          "arabicDefinition": "سطح زجاجي يعكس صورتنا",
+          "exampleSentence": "Der Spiegel hängt im Badezimmer.",
+          "exampleArabic": "المرآة معلقة في الحمام."
+        },
+        {
+          "id": 1013,
+          "word": "der Teppich",
+          "article": "der",
+          "targetWord": "Teppich",
+          "arabicTranslation": "السجادة",
+          "germanDefinition": "Ein weicher Stoff auf dem Boden im Zimmer.",
+          "arabicDefinition": "غطاء نسيجي يُفرش على أرضية الغرفة",
+          "exampleSentence": "Der Teppich im Wohnzimmer ist sehr weich.",
+          "exampleArabic": "السجادة في غرفة المعيشة ناعمة جداً."
+        },
+        {
+          "id": 1014,
+          "word": "die Miete",
+          "article": "die",
+          "targetWord": "Miete",
+          "arabicTranslation": "الإيجار",
+          "germanDefinition": "Das Geld, das man jeden Monat für eine Wohnung bezahlt.",
+          "arabicDefinition": "المبلغ الشهري المدفوع للسكن في شقة",
+          "exampleSentence": "Die Miete bezahle ich am ersten Tag im Monat.",
+          "exampleArabic": "أدفع الإيجار في أول يوم من الشهر."
+        },
+        {
+          "id": 1015,
+          "word": "putzen",
+          "article": "",
+          "targetWord": "putzen",
+          "arabicTranslation": "ينظف",
+          "germanDefinition": "Schmutz entfernen und etwas sauber machen.",
+          "arabicDefinition": "إزالة الأوساخ وتنظيف المكان",
+          "exampleSentence": "Am Samstag putzen wir die ganze Wohnung.",
+          "exampleArabic": "يوم السبت ننظف الشقة كلها."
+        },
+        {
+          "id": 1016,
+          "word": "hell",
+          "article": "",
+          "targetWord": "hell",
+          "arabicTranslation": "مضيء / فاتح",
+          "germanDefinition": "Mit viel Licht, nicht dunkel.",
+          "arabicDefinition": "مليء بالنور أو ذو لون فاتح",
+          "exampleSentence": "Das Zimmer ist am Vormittag schön hell.",
+          "exampleArabic": "الغرفة مضيئة وجميلة في الصباح."
+        },
+        {
+          "id": 1017,
+          "word": "klein",
+          "article": "",
+          "targetWord": "klein",
+          "arabicTranslation": "صغير",
+          "germanDefinition": "Nicht groß an Größe oder Länge.",
+          "arabicDefinition": "ذو مساحة أو حجم محدود",
+          "exampleSentence": "Die Küche ist klein, aber sehr modern.",
+          "exampleArabic": "المطبخ صغير لكنه حديث جداً."
+        },
+        {
+          "id": 1018,
+          "word": "groß",
+          "article": "",
+          "targetWord": "groß",
+          "arabicTranslation": "كبير",
+          "germanDefinition": "Mit viel Platz oder Höhe.",
+          "arabicDefinition": "ذو مساحة واسعة أو حجم مرتفع",
+          "exampleSentence": "Unser Wohnzimmer hat ein großes Fenster.",
+          "exampleArabic": "غرفة معيشتنا فيها نافذة كبيرة."
+        },
+        {
+          "id": 1019,
+          "word": "sauber",
+          "article": "",
+          "targetWord": "sauber",
+          "arabicTranslation": "نظيف",
+          "germanDefinition": "Frei von Schmutz und ordentlich.",
+          "arabicDefinition": "خالٍ من الأوساخ ومرتب",
+          "exampleSentence": "Nach dem Putzen ist alles wieder sauber.",
+          "exampleArabic": "بعد التنظيف أصبح كل شيء نظيفاً من جديد."
+        },
+        {
+          "id": 1020,
+          "word": "ruhig",
+          "article": "",
+          "targetWord": "ruhig",
+          "arabicTranslation": "هادئ",
+          "germanDefinition": "Ohne Lärm und sehr entspannt.",
+          "arabicDefinition": "بعيد عن الضوضاء ومريح للأعصاب",
+          "exampleSentence": "Wir wohnen in einer ruhigen Straße.",
+          "exampleArabic": "نحن نسكن في شارع هادئ."
+        }
+      ],
+      "dialogue": {
+        "title": "Die neue Wohnung",
+        "titleArabic": "الشقة الجديدة",
+        "turns": [
+          {
+            "speaker": "Jonas",
+            "german": "Wie gefällt dir deine neue Wohnung?",
+            "arabic": "كيف تجد شقتك الجديدة؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Sie ist sehr hell und ruhig, und der Balkon ist groß!",
+            "arabic": "إنها مضيئة وهادئة جداً، والشرفة كبيرة!",
+            "isUserTurn": true,
+            "options": [
+              "Sie ist sehr hell und ruhig, und der Balkon ist groß!",
+              "Die Miete kocht heute Fisch.",
+              "Mein Schrank fährt nach Berlin."
+            ]
+          },
+          {
+            "speaker": "Jonas",
+            "german": "Super! Hast du schon ein Sofa und einen Tisch?",
+            "arabic": "رائع! هل لديك أريكة وطاولة بالفعل؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, der Tisch steht in der Küche und das Sofa im Wohnzimmer.",
+            "arabic": "نعم، الطاولة في المطبخ والأريكة في غرفة المعيشة.",
+            "isUserTurn": true,
+            "options": [
+              "Ja, der Tisch steht in der Küche und das Sofa im Wohnzimmer.",
+              "Ich trinke das Bett am Morgen.",
+              "Gute Nacht, Herr Spiegel."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 7,
+      "titleGerman": "Kleidung & Farben",
+      "titleEnglish": "Clothes & Colors",
+      "titleArabic": "الملابس والألوان",
+      "dailySpeechPercent": 9,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 1101,
+          "word": "die Kleidung",
+          "article": "die",
+          "targetWord": "Kleidung",
+          "arabicTranslation": "الملابس",
+          "germanDefinition": "Alles, was Menschen am Körper tragen.",
+          "arabicDefinition": "الثياب التي نرتديها يومياً",
+          "exampleSentence": "Ich kaufe warme Kleidung für den Winter.",
+          "exampleArabic": "أشتري ملابس دافئة لفصل الشتاء."
+        },
+        {
+          "id": 1102,
+          "word": "die Jacke",
+          "article": "die",
+          "targetWord": "Jacke",
+          "arabicTranslation": "السترة / الجاكيت",
+          "germanDefinition": "Ein Kleidungsstück für oben, wenn es kühl ist.",
+          "arabicDefinition": "رداء خارجي نرتديه في الجو البارد",
+          "exampleSentence": "Nimm deine Jacke mit, es ist windig.",
+          "exampleArabic": "خذ سترتك معك، الجو عاصف."
+        },
+        {
+          "id": 1103,
+          "word": "das Hemd",
+          "article": "das",
+          "targetWord": "Hemd",
+          "arabicTranslation": "القميص",
+          "germanDefinition": "Ein Kleidungsstück mit Knöpfen für den Oberkörper.",
+          "arabicDefinition": "قميص رسمي أو يومي بأزرار",
+          "exampleSentence": "Er trägt heute ein weißes Hemd.",
+          "exampleArabic": "هو يرتدي اليوم قميصاً أبيض."
+        },
+        {
+          "id": 1104,
+          "word": "die Hose",
+          "article": "die",
+          "targetWord": "Hose",
+          "arabicTranslation": "السروال / البنطال",
+          "germanDefinition": "Ein Kleidungsstück für beide Beine.",
+          "arabicDefinition": "ملبس يغطي الساقين",
+          "exampleSentence": "Diese blaue Hose passt mir sehr gut.",
+          "exampleArabic": "هذا البنطال الأزرق يناسبني جداً."
+        },
+        {
+          "id": 1105,
+          "word": "das Kleid",
+          "article": "das",
+          "targetWord": "Kleid",
+          "arabicTranslation": "الفستان",
+          "germanDefinition": "Ein langes Kleidungsstück für Frauen.",
+          "arabicDefinition": "رداء أنيق ترتديه النساء",
+          "exampleSentence": "Das rote Kleid sieht festlich aus.",
+          "exampleArabic": "الفستان الأحمر يبدو أنيقاً ومناسباً للحفل."
+        },
+        {
+          "id": 1106,
+          "word": "der Schuh",
+          "article": "der",
+          "targetWord": "Schuh",
+          "arabicTranslation": "الحذاء",
+          "germanDefinition": "Man trägt ihn am Fuß, um draußen zu gehen.",
+          "arabicDefinition": "ما نلبسه في القدم للمشي خارجاً",
+          "exampleSentence": "Wo ist mein linker Schuh?",
+          "exampleArabic": "أين حذائي الأيسر؟"
+        },
+        {
+          "id": 1107,
+          "word": "der Mantel",
+          "article": "der",
+          "targetWord": "Mantel",
+          "arabicTranslation": "المعطف",
+          "germanDefinition": "Eine lange, dicke Jacke für kalte Tage.",
+          "arabicDefinition": "رداء طويل ودافئ لفصل الشتاء",
+          "exampleSentence": "Im Dezember brauche ich einen warmen Mantel.",
+          "exampleArabic": "في ديسمبر أحتاج إلى معطف دافئ."
+        },
+        {
+          "id": 1108,
+          "word": "die Brille",
+          "article": "die",
+          "targetWord": "Brille",
+          "arabicTranslation": "النظارة",
+          "germanDefinition": "Zwei Gläser vor den Augen, um besser zu sehen.",
+          "arabicDefinition": "عدسات طبية أو شمسية توضع على العينين",
+          "exampleSentence": "Ohne meine Brille kann ich nicht lesen.",
+          "exampleArabic": "بدون نظارتي لا أستطيع القراءة."
+        },
+        {
+          "id": 1109,
+          "word": "die Farbe",
+          "article": "die",
+          "targetWord": "Farbe",
+          "arabicTranslation": "اللون",
+          "germanDefinition": "Wie etwas für unsere Augen aussieht, zum Beispiel Blau oder Rot.",
+          "arabicDefinition": "الصفة البصرية للأشياء مثل الأزرق والأحمر",
+          "exampleSentence": "Welche Farbe gefällt dir am besten?",
+          "exampleArabic": "ما هو اللون الذي يعجبك أكثر؟"
+        },
+        {
+          "id": 1110,
+          "word": "rot",
+          "article": "",
+          "targetWord": "rot",
+          "arabicTranslation": "أحمر",
+          "germanDefinition": "Die Farbe von Tomaten oder Erdbeeren.",
+          "arabicDefinition": "لون الطماطم والفراولة",
+          "exampleSentence": "Die Ampel ist jetzt rot, wir warten.",
+          "exampleArabic": "إشارة المرور حمراء الآن، نحن ننتظر."
+        },
+        {
+          "id": 1111,
+          "word": "blau",
+          "article": "",
+          "targetWord": "blau",
+          "arabicTranslation": "أزرق",
+          "germanDefinition": "Die Farbe des Himmels am sonnigen Tag.",
+          "arabicDefinition": "لون السماء الصافية والبحر",
+          "exampleSentence": "Der Himmel ist heute klar und blau.",
+          "exampleArabic": "السماء اليوم صافية وزرقاء."
+        },
+        {
+          "id": 1112,
+          "word": "grün",
+          "article": "",
+          "targetWord": "grün",
+          "arabicTranslation": "أخضر",
+          "germanDefinition": "Die Farbe von Bäumen, Gras und Blättern.",
+          "arabicDefinition": "لون الأشجار والعشب والأوراق",
+          "exampleSentence": "Im Park sind alle Bäume grün.",
+          "exampleArabic": "في المنتزه جميع الأشجار خضراء."
+        },
+        {
+          "id": 1113,
+          "word": "gelb",
+          "article": "",
+          "targetWord": "gelb",
+          "arabicTranslation": "أصفر",
+          "germanDefinition": "Die Farbe der Sonne und der Zitrone.",
+          "arabicDefinition": "لون الشمس والليمون",
+          "exampleSentence": "Die Post in Deutschland ist oft gelb.",
+          "exampleArabic": "صناديق البريد في ألمانيا غالباً صفراء."
+        },
+        {
+          "id": 1114,
+          "word": "schwarz",
+          "article": "",
+          "targetWord": "schwarz",
+          "arabicTranslation": "أسود",
+          "germanDefinition": "Die dunkelste Farbe, wie die Nacht.",
+          "arabicDefinition": "اللون الداكن مثل الليل",
+          "exampleSentence": "Ich trage heute schwarze Schuhe.",
+          "exampleArabic": "أرتدي اليوم حذاءً أسود."
+        },
+        {
+          "id": 1115,
+          "word": "weiß",
+          "article": "",
+          "targetWord": "weiß",
+          "arabicTranslation": "أبيض",
+          "germanDefinition": "Die hellste Farbe, wie frischer Schnee oder Milch.",
+          "arabicDefinition": "اللون الفاتح مثل الحليب والثلج",
+          "exampleSentence": "Die Wände im Zimmer sind weiß.",
+          "exampleArabic": "جدران الغرفة بيضاء اللون."
+        },
+        {
+          "id": 1116,
+          "word": "der Preis",
+          "article": "der",
+          "targetWord": "Preis",
+          "arabicTranslation": "السعر",
+          "germanDefinition": "Wie viel Geld eine Sache im Laden kostet.",
+          "arabicDefinition": "قيمة السلعة بالمال",
+          "exampleSentence": "Der Preis für diese Jacke ist fair.",
+          "exampleArabic": "سعر هذه السترة مناسب جداً."
+        },
+        {
+          "id": 1117,
+          "word": "teuer",
+          "article": "",
+          "targetWord": "teuer",
+          "arabicTranslation": "غالٍ / مكلف",
+          "germanDefinition": "Wenn etwas sehr viel Geld kostet.",
+          "arabicDefinition": "ثمنه مرتفع جداً",
+          "exampleSentence": "Dieser Mantel ist leider zu teuer.",
+          "exampleArabic": "هذا المعطف غالٍ جداً للأسف."
+        },
+        {
+          "id": 1118,
+          "word": "billig",
+          "article": "",
+          "targetWord": "billig",
+          "arabicTranslation": "رخيص",
+          "germanDefinition": "Wenn etwas nur wenig Geld kostet.",
+          "arabicDefinition": "سعره منخفض وغير مكلف",
+          "exampleSentence": "Die T-Shirts sind heute sehr billig.",
+          "exampleArabic": "القمصان رخيصة جداً اليوم."
+        },
+        {
+          "id": 1119,
+          "word": "die Größe",
+          "article": "die",
+          "targetWord": "Größe",
+          "arabicTranslation": "المقاس / الحجم",
+          "germanDefinition": "Eine Zahl für die Passform von Kleidung oder Schuhen.",
+          "arabicDefinition": "قياس الملابس أو الأحذية المناسب للجسم",
+          "exampleSentence": "Welche Größe tragen Sie bei Schuhen?",
+          "exampleArabic": "ما هو مقاس حذائك؟"
+        },
+        {
+          "id": 1120,
+          "word": "tragen",
+          "article": "",
+          "targetWord": "tragen",
+          "arabicTranslation": "يرتدي / يحمل",
+          "germanDefinition": "Kleidung anhaben oder eine Tasche in der Hand halten.",
+          "arabicDefinition": "لبس الثياب أو حمل الأشياء",
+          "exampleSentence": "Im Sommer trage ich leichte Kleidung.",
+          "exampleArabic": "في الصيف أرتدي ملابس خفيفة."
+        }
+      ],
+      "dialogue": {
+        "title": "Im Kleidergeschäft",
+        "titleArabic": "في متجر الملابس",
+        "turns": [
+          {
+            "speaker": "Verkäuferin",
+            "german": "Guten Tag! Kann ich Ihnen helfen?",
+            "arabic": "نهاركم سعيد! هل يمكنني مساعدتكم؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, bitte. Ich suche eine blaue Jacke in Größe M.",
+            "arabic": "نعم، من فضلك. أبحث عن سترة زرقاء بمقاس M.",
+            "isUserTurn": true,
+            "options": [
+              "Ja, bitte. Ich suche eine blaue Jacke in Größe M.",
+              "Die Straße trinkt ein Hemd.",
+              "Mein Frühstück ist rot."
+            ]
+          },
+          {
+            "speaker": "Verkäuferin",
+            "german": "Hier bitte, diese Jacke passt sehr gut und ist im Angebot.",
+            "arabic": "تفضل هنا، هذه السترة مناسبة جداً وعليها عرض خاص.",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Wunderbar! Der Preis ist super, ich nehme sie.",
+            "arabic": "رائع! السعر ممتاز، سآخذها.",
+            "isUserTurn": true,
+            "options": [
+              "Wunderbar! Der Preis ist super, ich nehme sie.",
+              "Ich wohne in der Brille.",
+              "Der Schuh liest ein Buch."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 8,
+      "titleGerman": "Wetter & Freizeit",
+      "titleEnglish": "Weather & Hobbies",
+      "titleArabic": "الطقس والهوايات",
+      "dailySpeechPercent": 9,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 1201,
+          "word": "das Wetter",
+          "article": "das",
+          "targetWord": "Wetter",
+          "arabicTranslation": "الطقس",
+          "germanDefinition": "Ob draußen die Sonne scheint oder ob es regnet.",
+          "arabicDefinition": "حالة الجو من حرارة أو مطر أو رياح",
+          "exampleSentence": "Das Wetter ist heute angenehm warm.",
+          "exampleArabic": "الطقس اليوم دافئ وممتع."
+        },
+        {
+          "id": 1202,
+          "word": "die Sonne",
+          "article": "die",
+          "targetWord": "Sonne",
+          "arabicTranslation": "الشمس",
+          "germanDefinition": "Der helle Stern am Himmel, der Licht und Wärme gibt.",
+          "arabicDefinition": "النجم المضيء الذي يمنحنا الدفء والضوء",
+          "exampleSentence": "Heute scheint die Sonne den ganzen Tag.",
+          "exampleArabic": "اليوم تشرق الشمس طوال النهار."
+        },
+        {
+          "id": 1203,
+          "word": "der Regen",
+          "article": "der",
+          "targetWord": "Regen",
+          "arabicTranslation": "المطر",
+          "germanDefinition": "Wassertropfen, die aus den Wolken fallen.",
+          "arabicDefinition": "قطرات الماء التي تنزل من السحاب",
+          "exampleSentence": "Bei starkem Regen nehme ich den Bus.",
+          "exampleArabic": "عند المطر الغزير أركب الحافلة."
+        },
+        {
+          "id": 1204,
+          "word": "der Schnee",
+          "article": "der",
+          "targetWord": "Schnee",
+          "arabicTranslation": "الثلج",
+          "germanDefinition": "Weiße, kalte Flocken im Winter.",
+          "arabicDefinition": "بلورات بيضاء باردة تتساقط في الشتاء",
+          "exampleSentence": "Im Januar liegt oft Schnee auf den Bergen.",
+          "exampleArabic": "في يناير غالباً ما يغطي الثلج الجبال."
+        },
+        {
+          "id": 1205,
+          "word": "der Wind",
+          "article": "der",
+          "targetWord": "Wind",
+          "arabicTranslation": "الرياح",
+          "germanDefinition": "Bewegte Luft draußen, mal sanft, mal stark.",
+          "arabicDefinition": "حركة الهواء في الجو",
+          "exampleSentence": "Am Meer weht ein frischer Wind.",
+          "exampleArabic": "عند البحر تهب رياح منعشة."
+        },
+        {
+          "id": 1206,
+          "word": "warm",
+          "article": "",
+          "targetWord": "warm",
+          "arabicTranslation": "دافئ",
+          "germanDefinition": "Angenehm hohe Temperatur, nicht kalt.",
+          "arabicDefinition": "معتدل الحرارة ومريح",
+          "exampleSentence": "Im Frühling wird es langsam warm.",
+          "exampleArabic": "في الربيع يصبح الجو دافئاً تدريجياً."
+        },
+        {
+          "id": 1207,
+          "word": "kalt",
+          "article": "",
+          "targetWord": "kalt",
+          "arabicTranslation": "بارد",
+          "germanDefinition": "Niedrige Temperatur, man braucht eine Jacke.",
+          "arabicDefinition": "درجة حرارة منخفضة",
+          "exampleSentence": "Heute Morgen ist es sehr kalt.",
+          "exampleArabic": "هذا الصباح الجو بارد جداً."
+        },
+        {
+          "id": 1208,
+          "word": "der Sommer",
+          "article": "der",
+          "targetWord": "Sommer",
+          "arabicTranslation": "الصيف",
+          "germanDefinition": "Die wärmste Jahreszeit mit langen Tagen.",
+          "arabicDefinition": "أدفأ فصول السنة حيث النهار طويل",
+          "exampleSentence": "Im Sommer fahren wir ans Meer.",
+          "exampleArabic": "في الصيف نسافر إلى البحر."
+        },
+        {
+          "id": 1209,
+          "word": "der Winter",
+          "article": "der",
+          "targetWord": "Winter",
+          "arabicTranslation": "الشتاء",
+          "germanDefinition": "Die kälteste Jahreszeit mit kurzen Tagen.",
+          "arabicDefinition": "أبرد فصول السنة حيث النهار قصير",
+          "exampleSentence": "Im Winter trinken wir viel heißen Tee.",
+          "exampleArabic": "في الشتاء نشرب الكثير من الشاي الساخن."
+        },
+        {
+          "id": 1210,
+          "word": "die Freizeit",
+          "article": "die",
+          "targetWord": "Freizeit",
+          "arabicTranslation": "وقت الفراغ",
+          "germanDefinition": "Die Stunden, in denen man nicht arbeitet oder lernt.",
+          "arabicDefinition": "الوقت الذي لا نعمل فيه ونمارس هواياتنا",
+          "exampleSentence": "In meiner Freizeit lese ich gern.",
+          "exampleArabic": "في وقت فراغي أحب القراءة."
+        },
+        {
+          "id": 1211,
+          "word": "das Hobby",
+          "article": "das",
+          "targetWord": "Hobby",
+          "arabicTranslation": "الهواية",
+          "germanDefinition": "Eine Aktivität, die man zum Spaß macht.",
+          "arabicDefinition": "نشاط محبب نمارسه للاستمتاع",
+          "exampleSentence": "Mein liebstes Hobby ist Fotografie.",
+          "exampleArabic": "هوايتي المفضلة هي التصوير الفوتوغرافي."
+        },
+        {
+          "id": 1212,
+          "word": "der Sport",
+          "article": "der",
+          "targetWord": "Sport",
+          "arabicTranslation": "الرياضة",
+          "germanDefinition": "Bewegung für Körper und Gesundheit, wie Laufen oder Fußball.",
+          "arabicDefinition": "تمارين وأنشطة بدنية لصحة الجسم",
+          "exampleSentence": "Dreimal pro Woche mache ich Sport.",
+          "exampleArabic": "أمارس الرياضة ثلاث مرات في الأسبوع."
+        },
+        {
+          "id": 1213,
+          "word": "die Musik",
+          "article": "die",
+          "targetWord": "Musik",
+          "arabicTranslation": "الموسيقى",
+          "germanDefinition": "Schöne Töne von Instrumenten oder Gesang.",
+          "arabicDefinition": "ألحان وأصوات جميلة نسمعها",
+          "exampleSentence": "Beim Kochen höre ich ruhige Musik.",
+          "exampleArabic": "أثناء الطبخ أستمع إلى موسيقى هادئة."
+        },
+        {
+          "id": 1214,
+          "word": "der Film",
+          "article": "der",
+          "targetWord": "Film",
+          "arabicTranslation": "الفيلم",
+          "germanDefinition": "Eine Geschichte in bewegten Bildern im Kino oder Fernsehen.",
+          "arabicDefinition": "عمل مرئي نتابعه في السينما أو التلفاز",
+          "exampleSentence": "Wir schauen heute Abend einen deutschen Film.",
+          "exampleArabic": "سنشاهد الليلة فيلماً ألمانياً."
+        },
+        {
+          "id": 1215,
+          "word": "der Park",
+          "article": "der",
+          "targetWord": "Park",
+          "arabicTranslation": "المنتزه / الحديقة العامة",
+          "germanDefinition": "Ein grüner Ort in der Stadt zum Spazieren.",
+          "arabicDefinition": "مساحة خضراء عامة في المدينة للتنزه",
+          "exampleSentence": "Am Nachmittag gehen wir im Park spazieren.",
+          "exampleArabic": "بعد الظهر نتمشى في المنتزه."
+        },
+        {
+          "id": 1216,
+          "word": "das Meer",
+          "article": "das",
+          "targetWord": "Meer",
+          "arabicTranslation": "البحر",
+          "germanDefinition": "Sehr viel Salzwasser zwischen den Ländern.",
+          "arabicDefinition": "مسطح مائي كبير ومالح",
+          "exampleSentence": "Das Meer ist heute ganz ruhig.",
+          "exampleArabic": "البحر هادئ تماماً اليوم."
+        },
+        {
+          "id": 1217,
+          "word": "schwimmen",
+          "article": "",
+          "targetWord": "schwimmen",
+          "arabicTranslation": "يسبح",
+          "germanDefinition": "Sich im Wasser mit Armen und Beinen bewegen.",
+          "arabicDefinition": "الحركة في الماء باليدين والقدمين",
+          "exampleSentence": "Kannst du gut schwimmen?",
+          "exampleArabic": "هل تجيد السباحة؟"
+        },
+        {
+          "id": 1218,
+          "word": "reisen",
+          "article": "",
+          "targetWord": "reisen",
+          "arabicTranslation": "يسافر",
+          "germanDefinition": "Andere Städte oder Länder besuchen.",
+          "arabicDefinition": "الانتقال لزيارة مدن أو دول أخرى",
+          "exampleSentence": "Ich reise sehr gern mit dem Zug.",
+          "exampleArabic": "أحب السفر بالقطار كثيراً."
+        },
+        {
+          "id": 1219,
+          "word": "kochen",
+          "article": "",
+          "targetWord": "kochen",
+          "arabicTranslation": "يطهو / يطبخ",
+          "germanDefinition": "Warme Gerichte zu Hause zubereiten.",
+          "arabicDefinition": "إعداد الوجبات الساخنة في البيت",
+          "exampleSentence": "Am Sonntag kochen wir zusammen Tajine.",
+          "exampleArabic": "يوم الأحد نطبخ الطاجين معاً."
+        },
+        {
+          "id": 1220,
+          "word": "spazieren",
+          "article": "",
+          "targetWord": "spazieren",
+          "arabicTranslation": "يتنزه مشياً",
+          "germanDefinition": "Langsam und entspannt zu Fuß draußen gehen.",
+          "arabicDefinition": "المشي بهدوء في الهواء الطلق للاستمتاع",
+          "exampleSentence": "Nach dem Essen gehen wir spazieren.",
+          "exampleArabic": "بعد الأكل نذهب في نزهة مشياً."
+        }
+      ],
+      "dialogue": {
+        "title": "Pläne für das Wochenende",
+        "titleArabic": "خطط عطلة نهاية الأسبوع",
+        "turns": [
+          {
+            "speaker": "Leila",
+            "german": "Wie wird das Wetter morgen? Regnet es?",
+            "arabic": "كيف سيكون الطقس غداً؟ هل ستمطر؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Nein, morgen scheint die Sonne und es bleibt warm.",
+            "arabic": "لا، غداً ستشرق الشمس وسيبقى الجو دافئاً.",
+            "isUserTurn": true,
+            "options": [
+              "Nein, morgen scheint die Sonne und es bleibt warm.",
+              "Der Park hat heute keinen Namen.",
+              "Ich koche einen Winter."
+            ]
+          },
+          {
+            "speaker": "Leila",
+            "german": "Perfekt! Was machst du dann in deiner Freizeit?",
+            "arabic": "ممتاز! ماذا ستفعل إذن في وقت فراغك؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ich gehe zuerst im Park spazieren und abends schaue ich einen Film.",
+            "arabic": "سأتمشى أولاً في المنتزه وفي المساء سأشاهد فيلماً.",
+            "isUserTurn": true,
+            "options": [
+              "Ich gehe zuerst im Park spazieren und abends schaue ich einen Film.",
+              "Mein Hobby ist eine Banane.",
+              "Der Schnee schwimmt im Bus."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

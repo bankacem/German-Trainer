@@ -1,0 +1,61 @@
+name: Publish Offline Audio & Speech Packs
+
+on:
+  push:
+    paths:
+      - 'app/src/main/assets/german_audio.pak'
+      - 'app/src/main/assets/german_audio.idx'
+      - 'app/src/main/assets/model-de/**'
+      - '.github/workflows/publish-offline-packs.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-packs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check bundled offline packs
+        id: check
+        run: |
+          if [ -f "app/src/main/assets/german_audio.pak" ] && [ -f "app/src/main/assets/german_audio.idx" ] && [ -d "app/src/main/assets/model-de" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "Offline packs already externalized from app/src/main/assets; skipping release upload."
+          fi
+
+      - name: Package offline packs
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          mkdir -p dist
+          OUT_DIR="$(pwd)/dist"
+          cp app/src/main/assets/german_audio.pak "$OUT_DIR/german_audio.pak"
+          cp app/src/main/assets/german_audio.idx "$OUT_DIR/german_audio.idx"
+          (cd app/src/main/assets && zip -r -9 "$OUT_DIR/model-de.zip" model-de)
+          ls -lh "$OUT_DIR"
+
+      - name: Create or update GitHub Release
+        if: steps.check.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="offline-packs-v1"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" \
+              dist/german_audio.pak \
+              dist/german_audio.idx \
+              dist/model-de.zip \
+              --clobber
+          else
+            gh release create "$TAG" \
+              dist/german_audio.pak \
+              dist/german_audio.idx \
+              dist/model-de.zip \
+              --title "Offline German Audio & Speech Packs (v1)" \
+              --notes "Automatically published offline female German audio pack and Vosk speech model."
+          fi

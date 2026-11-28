@@ -1,0 +1,2182 @@
+{
+  "level": "B1+",
+  "totalTargetWords": 160,
+  "units": [
+    {
+      "unitNumber": 1,
+      "titleGerman": "Bürokommunikation",
+      "titleEnglish": "Workplace Communication",
+      "titleArabic": "التواصل في بيئة العمل",
+      "dailySpeechPercent": 13,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4101,
+          "word": "die Abteilung",
+          "article": "die",
+          "targetWord": "Abteilung",
+          "arabicTranslation": "القسم / الإدارة",
+          "germanDefinition": "Ein spezialisierter Bereich innerhalb eines Unternehmens.",
+          "arabicDefinition": "قسم وظيفي متخصص داخل شركة أو مؤسسة",
+          "exampleSentence": "Unsere Abteilung koordiniert alle internationalen Lieferungen.",
+          "exampleArabic": "قسمنا ينسّق جميع الشحنات الدولية."
+        },
+        {
+          "id": 4102,
+          "word": "die Zuständigkeit",
+          "article": "die",
+          "targetWord": "Zuständigkeit",
+          "arabicTranslation": "الاختصاص / المسؤولية المباشرة",
+          "germanDefinition": "Der Bereich, für den eine Person offiziell verantwortlich ist.",
+          "arabicDefinition": "نطاق الصلاحيات والمسؤولية الموكلة للموظف",
+          "exampleSentence": "Die Rechnungsprüfung liegt in der Zuständigkeit der Finanzabteilung.",
+          "exampleArabic": "تدقيق الفواتير يدخل ضمن اختصاص قسم المالية."
+        },
+        {
+          "id": 4103,
+          "word": "die Rückmeldung",
+          "article": "die",
+          "targetWord": "Rückmeldung",
+          "arabicTranslation": "الرد / التغذية الراجعة",
+          "germanDefinition": "Eine Antwort oder Reaktion auf eine Anfrage oder Arbeit.",
+          "arabicDefinition": "تعقيب أو رد يوضح الرأي حول طلب أو مهمة",
+          "exampleSentence": "Vielen Dank für Ihre schnelle und hilfreiche Rückmeldung.",
+          "exampleArabic": "شكراً جزيلاً على ردكم السريع والمفيد."
+        },
+        {
+          "id": 4104,
+          "word": "die Frist",
+          "article": "die",
+          "targetWord": "Frist",
+          "arabicTranslation": "الموعد النهائي / المهلة",
+          "germanDefinition": "Ein genau festgelegter Zeitraum, bis zu dem etwas erledigt sein muss.",
+          "arabicDefinition": "الحد الزمني الأقصى لإنجاز معاملة أو مهمة",
+          "exampleSentence": "Wir müssen die Abgabefrist am Freitag unbedingt einhalten.",
+          "exampleArabic": "يجب علينا الالتزام حتماً بالمهلة النهائية للتسليم يوم الجمعة."
+        },
+        {
+          "id": 4105,
+          "word": "der Ablauf",
+          "article": "der",
+          "targetWord": "Ablauf",
+          "arabicTranslation": "سير العمل / التسلسل",
+          "germanDefinition": "Die geordnete Reihenfolge aller Schritte eines Vorgangs.",
+          "arabicDefinition": "الترتيب الزمني والعملي لمراحل العمل",
+          "exampleSentence": "Der neue Ablauf spart dem gesamten Team wertvolle Zeit.",
+          "exampleArabic": "آلية العمل الجديدة توفر للفريق بأكمله وقتاً ثميناً."
+        },
+        {
+          "id": 4106,
+          "word": "weiterleiten",
+          "article": "",
+          "targetWord": "weiterleiten",
+          "arabicTranslation": "يحيل / يمرر (رسالة أو مكالمة)",
+          "germanDefinition": "Eine E-Mail oder einen Anruf an die richtige Person schicken.",
+          "arabicDefinition": "إعادة توجيه رسالة أو اتصال إلى الجهة المختصة",
+          "exampleSentence": "Ich leite Ihre Anfrage sofort an den zuständigen Kollegen weiter.",
+          "exampleArabic": "سأحيل طلبك فوراً إلى الزميل المختص."
+        },
+        {
+          "id": 4107,
+          "word": "beantragen",
+          "article": "",
+          "targetWord": "beantragen",
+          "arabicTranslation": "يقدم طلباً رسمياً",
+          "germanDefinition": "Etwas offiziell schriftlich anfordern, zum Beispiel Urlaub oder ein Visum.",
+          "arabicDefinition": "رفع طلب إداري رسمي للحصول على حق أو خدمة",
+          "exampleSentence": "Ich möchte meinen Jahresurlaub frühzeitig im System beantragen.",
+          "exampleArabic": "أود تقديم طلب إجازتي السنوية مبكراً في النظام."
+        },
+        {
+          "id": 4108,
+          "word": "bestätigen",
+          "article": "",
+          "targetWord": "bestätigen",
+          "arabicTranslation": "يؤكد",
+          "germanDefinition": "Verbindlich mitteilen, dass ein Termin oder Eingang stimmt.",
+          "arabicDefinition": "تثبيت صحة موعد أو استلام وثيقة رسمياً",
+          "exampleSentence": "Können Sie den Empfang der Unterlagen bitte kurz bestätigen?",
+          "exampleArabic": "هل يمكنك تأكيد استلام الوثائق باختصار من فضلك؟"
+        },
+        {
+          "id": 4109,
+          "word": "vertreten",
+          "article": "",
+          "targetWord": "vertreten",
+          "arabicTranslation": "ينوب عن / يمثل",
+          "germanDefinition": "Die Aufgaben eines abwesenden Kollegen vorübergehend übernehmen.",
+          "arabicDefinition": "القيام بمهام زميل غائب أو تمثيل جهة ما",
+          "exampleSentence": "Während meines Urlaubs vertritt mich Frau Weber im Büro.",
+          "exampleArabic": "خلال إجازتي تنوب عني السيدة فيبر في المكتب."
+        },
+        {
+          "id": 4110,
+          "word": "das Protokoll",
+          "article": "das",
+          "targetWord": "Protokoll",
+          "arabicTranslation": "محضر الاجتماع",
+          "germanDefinition": "Die schriftliche Zusammenfassung aller Beschlüsse einer Sitzung.",
+          "arabicDefinition": "توثيق رسمي لما نوقش واتُفق عليه في الاجتماع",
+          "exampleSentence": "Wer schreibt heute das Protokoll für die Teambesprechung?",
+          "exampleArabic": "من سيكتب اليوم محضر اجتماع الفريق؟"
+        },
+        {
+          "id": 4111,
+          "word": "der Betreff",
+          "article": "der",
+          "targetWord": "Betreff",
+          "arabicTranslation": "موضوع الرسالة",
+          "germanDefinition": "Die kurze Überschrift einer E-Mail oder eines Geschäftsbriefs.",
+          "arabicDefinition": "عنوان مختصر يوضح محتوى البريد أو الخطاب",
+          "exampleSentence": "Bitte schreiben Sie Ihre Kundennummer direkt in den Betreff.",
+          "exampleArabic": "يرجى كتابة رقم العميل مباشرة في خانة الموضوع."
+        },
+        {
+          "id": 4112,
+          "word": "der Anhang",
+          "article": "der",
+          "targetWord": "Anhang",
+          "arabicTranslation": "المرفق (في البريد)",
+          "germanDefinition": "Eine Datei, die einer E-Mail beigefügt wird.",
+          "arabicDefinition": "ملف أو مستند مرفق مع رسالة إلكترونية",
+          "exampleSentence": "Im Anhang finden Sie den unterschriebenen Vertrag als PDF.",
+          "exampleArabic": "في المرفقات تجدون العقد الموقّع بصيغة PDF."
+        },
+        {
+          "id": 4113,
+          "word": "dringend",
+          "article": "",
+          "targetWord": "dringend",
+          "arabicTranslation": "عاجل / طارئ",
+          "germanDefinition": "So wichtig, dass es sofort erledigt werden muss.",
+          "arabicDefinition": "يتطلب معالجة فورية دون تأخير",
+          "exampleSentence": "Diese Lieferung ist dringend und muss noch heute raus.",
+          "exampleArabic": "هذه الشحنة عاجلة ويجب أن تنطلق اليوم."
+        },
+        {
+          "id": 4114,
+          "word": "höflich",
+          "article": "",
+          "targetWord": "höflich",
+          "arabicTranslation": "مهذب / لبق",
+          "germanDefinition": "Mit freundlichen und respektvollen Worten im Umgang.",
+          "arabicDefinition": "يتحدث بلباقة واحترام مع الآخرين",
+          "exampleSentence": "Ein höflicher Ton erleichtert jedes schwierige Kundengespräch.",
+          "exampleArabic": "الأسلوب المهذب يسهّل أي محادثة صعبة مع العملاء."
+        },
+        {
+          "id": 4115,
+          "word": "sich erkundigen",
+          "article": "",
+          "targetWord": "erkundigen",
+          "arabicTranslation": "يستفسر",
+          "germanDefinition": "Höflich nach einer genauen Information fragen.",
+          "arabicDefinition": "السؤال للاستيضاح حول حالة طلب أو موعد",
+          "exampleSentence": "Ich möchte mich nach dem Stand meiner Bestellung erkundigen.",
+          "exampleArabic": "أود الاستفسار عن حالة طلبي."
+        },
+        {
+          "id": 4116,
+          "word": "klären",
+          "article": "",
+          "targetWord": "klären",
+          "arabicTranslation": "يوضّح / يحسم مسألة",
+          "germanDefinition": "Ein offenes Problem oder Missverständnis gemeinsam lösen.",
+          "arabicDefinition": "إزالة الغموض وحل المسألة العالقة",
+          "exampleSentence": "Lassen Sie uns dieses Detail direkt am Telefon klären.",
+          "exampleArabic": "دعنا نوضح هذه النقطة مباشرة عبر الهاتف."
+        },
+        {
+          "id": 4117,
+          "word": "die Anfrage",
+          "article": "die",
+          "targetWord": "Anfrage",
+          "arabicTranslation": "الاستفسار / طلب المعلومات",
+          "germanDefinition": "Eine schriftliche oder mündliche Bitte um Auskunft.",
+          "arabicDefinition": "رسالة موجهة لطلب عرض سعر أو معلومة",
+          "exampleSentence": "Wir beantworten jede Kundenanfrage innerhalb von vierundzwanzig Stunden.",
+          "exampleArabic": "نجيب على كل استفسار عميل خلال أربع وعشرين ساعة."
+        },
+        {
+          "id": 4118,
+          "word": "der Ansprechpartner",
+          "article": "der",
+          "targetWord": "Ansprechpartner",
+          "arabicTranslation": "الشخص المسؤول للتواصل",
+          "germanDefinition": "Die genaue Person, an die man sich bei Fragen wendet.",
+          "arabicDefinition": "الموظف المعني بالتواصل والمتابعة معك",
+          "exampleSentence": "Bei technischen Fragen bin ich Ihr direkter Ansprechpartner.",
+          "exampleArabic": "في الأسئلة التقنية أنا مسؤول التواصل المباشر معكم."
+        },
+        {
+          "id": 4119,
+          "word": "verbindlich",
+          "article": "",
+          "targetWord": "verbindlich",
+          "arabicTranslation": "ملزم / نهائي",
+          "germanDefinition": "Fest gültig und nicht einfach änderbar.",
+          "arabicDefinition": "اتفاق رسمي يجب الالتزام به",
+          "exampleSentence": "Nach der Bestätigung ist die Buchung für beide Seiten verbindlich.",
+          "exampleArabic": "بعد التأكيد يصبح الحجز ملزماً للطرفين."
+        },
+        {
+          "id": 4120,
+          "word": "effizient",
+          "article": "",
+          "targetWord": "effizient",
+          "arabicTranslation": "فعّال / كفؤ",
+          "germanDefinition": "Mit wenig Zeit und Aufwand ein sehr gutes Ergebnis erzielen.",
+          "arabicDefinition": "تحقيق أفضل النتائج بأقل جهد ووقت",
+          "exampleSentence": "Klare Checklisten machen unsere tägliche Arbeit deutlich effizienter.",
+          "exampleArabic": "قوائم التحقق الواضحة تجعل عملنا اليومي أكثر كفاءة بكثير."
+        }
+      ],
+      "dialogue": {
+        "title": "Abstimmung im Team",
+        "titleArabic": "التنسيق مع الفريق",
+        "turns": [
+          {
+            "speaker": "Kollege",
+            "german": "Haben Sie schon eine Rückmeldung zu unserer dringenden Anfrage erhalten?",
+            "arabic": "هل تلقيتم رداً على استفسارنا العاجل بالفعل؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, der Ansprechpartner hat die Frist bis Mittwoch schriftlich bestätigt.",
+            "arabic": "نعم، أكد مسؤول التواصل المهلة حتى يوم الأربعاء كتابياً.",
+            "isUserTurn": true,
+            "options": [
+              "Ja, der Ansprechpartner hat die Frist bis Mittwoch schriftlich bestätigt.",
+              "Der Anhang trinkt gerne Tee.",
+              "Mein Betreff fährt Bus."
+            ]
+          },
+          {
+            "speaker": "Kollege",
+            "german": "Wunderbar! Soll ich das Protokoll direkt an die Abteilung weiterleiten?",
+            "arabic": "رائع! هل أحيل المحضر مباشرة إلى القسم؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Bitte ja, so bleibt der Ablauf für alle transparent und effizient.",
+            "arabic": "نعم من فضلك، هكذا يبقى سير العمل واضحاً وفعالاً للجميع.",
+            "isUserTurn": true,
+            "options": [
+              "Bitte ja, so bleibt der Ablauf für alle transparent und effizient.",
+              "Die Abteilung schläft am Meer.",
+              "Ich beantrage heute Käse."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 2,
+      "titleGerman": "Briefe & Beschwerden",
+      "titleEnglish": "Formal Letters & Complaints",
+      "titleArabic": "الرسائل الرسمية والشكاوى",
+      "dailySpeechPercent": 12,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4201,
+          "word": "die Beschwerde",
+          "article": "die",
+          "targetWord": "Beschwerde",
+          "arabicTranslation": "الشكوى",
+          "germanDefinition": "Eine Mitteilung, wenn ein Produkt oder Service mangelhaft war.",
+          "arabicDefinition": "تظلم رسمي بسبب خلل في سلعة أو خدمة",
+          "exampleSentence": "Er schrieb eine sachliche Beschwerde an den Kundenservice.",
+          "exampleArabic": "كتب شكوى موضوعية إلى خدمة العملاء."
+        },
+        {
+          "id": 4202,
+          "word": "die Reklamation",
+          "article": "die",
+          "targetWord": "Reklamation",
+          "arabicTranslation": "الاعتراض / المطالبة باستبدال سلعة معيبة",
+          "germanDefinition": "Die offizielle Rückgabe oder Beanstandung einer defekten Ware.",
+          "arabicDefinition": "طلب إصلاح أو تعويض عن منتج به عيب",
+          "exampleSentence": "Für eine schnelle Reklamation legen Sie bitte den Kassenbon bei.",
+          "exampleArabic": "للمعالجة السريعة للاعتراض يرجى إرفاق فاتورة الشراء."
+        },
+        {
+          "id": 4203,
+          "word": "der Mangel",
+          "article": "der",
+          "targetWord": "Mangel",
+          "arabicTranslation": "العيب / النقص",
+          "germanDefinition": "Ein Fehler oder Schaden an einer gekauften Sache.",
+          "arabicDefinition": "خلل تقني أو نقص في المواصفات المتفق عليها",
+          "exampleSentence": "Das neue Gerät hatte leider von Anfang an einen technischen Mangel.",
+          "exampleArabic": "الجهاز الجديد كان به للأسف عيب تقني منذ البداية."
+        },
+        {
+          "id": 4204,
+          "word": "die Garantie",
+          "article": "die",
+          "targetWord": "Garantie",
+          "arabicTranslation": "الضمان",
+          "germanDefinition": "Das Versprechen des Herstellers, Fehler kostenlos zu beheben.",
+          "arabicDefinition": "تعهد البائع بإصلاح أو استبدال المنتج خلال مدة معينة",
+          "exampleSentence": "Auf diesen Laptop gibt es zwei Jahre volle Garantie.",
+          "exampleArabic": "على هذا الحاسوب المحمول يوجد ضمان كامل لمدة سنتين."
+        },
+        {
+          "id": 4205,
+          "word": "die Erstattung",
+          "article": "die",
+          "targetWord": "Erstattung",
+          "arabicTranslation": "استرداد المبلغ المالي",
+          "germanDefinition": "Die Rückzahlung von Geld nach einer Reklamation oder Stornierung.",
+          "arabicDefinition": "إعادة المال المدفوع إلى حساب العميل",
+          "exampleSentence": "Ich bitte um eine vollständige Erstattung des Kaufpreises.",
+          "exampleArabic": "أرجو استرداد كامل مبلغ الشراء."
+        },
+        {
+          "id": 4206,
+          "word": "der Ersatz",
+          "article": "der",
+          "targetWord": "Ersatz",
+          "arabicTranslation": "البديل / التعويض",
+          "germanDefinition": "Ein neues oder anderes Teil anstelle eines kaputten Gegenstands.",
+          "arabicDefinition": "منتج سليم يحل محل القطعة التالفة",
+          "exampleSentence": "Die Firma schickt uns bis Freitag kostenlosen Ersatz.",
+          "exampleArabic": "سترسل لنا الشركة بديلاً مجانياً بحلول يوم الجمعة."
+        },
+        {
+          "id": 4207,
+          "word": "reklamieren",
+          "article": "",
+          "targetWord": "reklamieren",
+          "arabicTranslation": "يعترض رسمياً على منتج",
+          "germanDefinition": "Einen Fehler beim Verkäufer offiziell melden.",
+          "arabicDefinition": "الإبلاغ عن عيب في السلعة والمطالبة بحقك",
+          "exampleSentence": "Wenn die Lieferung beschädigt ankommt, muss man sofort reklamieren.",
+          "exampleArabic": "إذا وصلت الشحنة تالفة يجب الاعتراض فوراً."
+        },
+        {
+          "id": 4208,
+          "word": "zurückschicken",
+          "article": "",
+          "targetWord": "zurückschicken",
+          "arabicTranslation": "يعيد إرسال الطرد",
+          "germanDefinition": "Ein Paket wieder an den Händler senden.",
+          "arabicDefinition": "إرجاع المنتج بالبريد إلى المتجر",
+          "exampleSentence": "Die falsche Größe können Sie kostenlos zurückschicken.",
+          "exampleArabic": "المقاس الخاطئ يمكنك إعادته مجاناً."
+        },
+        {
+          "id": 4209,
+          "word": "entschädigen",
+          "article": "",
+          "targetWord": "entschädigen",
+          "arabicTranslation": "يعوّض",
+          "germanDefinition": "Einen erlittenen Schaden finanziell ausgleichen.",
+          "arabicDefinition": "دفع تعويض عادل عن خسارة أو ضرر",
+          "exampleSentence": "Bei großer Verspätung muss die Bahn die Reisenden entschädigen.",
+          "exampleArabic": "عند التأخير الكبير يجب على شركة القطارات تعويض المسافرين."
+        },
+        {
+          "id": 4210,
+          "word": "die Anrede",
+          "article": "die",
+          "targetWord": "Anrede",
+          "arabicTranslation": "عبارة المخاطبة (في الرسالة)",
+          "germanDefinition": "Die Begrüßung am Anfang eines Briefes, wie 'Sehr geehrte Damen und Herren'.",
+          "arabicDefinition": "صيغة التحية الرسمية في بداية الخطاب",
+          "exampleSentence": "In formellen Briefen achtet man besonders auf die richtige Anrede.",
+          "exampleArabic": "في الرسائل الرسمية نحرص بشكل خاص على صيغة المخاطبة الصحيحة."
+        },
+        {
+          "id": 4211,
+          "word": "die Grußformel",
+          "article": "die",
+          "targetWord": "Grußformel",
+          "arabicTranslation": "عبارة الختام الرسمية",
+          "germanDefinition": "Der höfliche Schluss eines Briefes wie 'Mit freundlichen Grüßen'.",
+          "arabicDefinition": "جملة التوديع المهذبة في نهاية الرسالة",
+          "exampleSentence": "Vergessen Sie am Ende die höfliche Grußformel nicht.",
+          "exampleArabic": "لا تنسَ عبارة الختام المهذبة في النهاية."
+        },
+        {
+          "id": 4212,
+          "word": "der Absender",
+          "article": "der",
+          "targetWord": "Absender",
+          "arabicTranslation": "المرسِل",
+          "germanDefinition": "Die Person oder Firma, die einen Brief oder ein Paket schickt.",
+          "arabicDefinition": "الشخص الذي قام بإرسال الرسالة أو الطرد",
+          "exampleSentence": "Bitte schreiben Sie Ihre Adresse als Absender auf den Umschlag.",
+          "exampleArabic": "يرجى كتابة عنوانك كمرسل على المظروف."
+        },
+        {
+          "id": 4213,
+          "word": "der Empfänger",
+          "article": "der",
+          "targetWord": "Empfänger",
+          "arabicTranslation": "المستلِم / المرسل إليه",
+          "germanDefinition": "Die Person, für die ein Brief oder Paket bestimmt ist.",
+          "arabicDefinition": "الشخص الذي تصل إليه الرسالة أو الشحنة",
+          "exampleSentence": "Der Name des Empfängers muss gut lesbar sein.",
+          "exampleArabic": "اسم المستلم يجب أن يكون واضح القراءة."
+        },
+        {
+          "id": 4214,
+          "word": "sachlich",
+          "article": "",
+          "targetWord": "sachlich",
+          "arabicTranslation": "موضوعي / رصين",
+          "germanDefinition": "Ruhig, fair und auf Fakten bezogen, nicht emotional.",
+          "arabicDefinition": "يعتمد على الحقائق والهدوء بعيداً عن الانفعال",
+          "exampleSentence": "Bleiben Sie bei einer schriftlichen Beschwerde immer ruhig und sachlich.",
+          "exampleArabic": "ابقَ دائماً هادئاً وموضوعياً عند كتابة شكوى."
+        },
+        {
+          "id": 4215,
+          "word": "unzufrieden",
+          "article": "",
+          "targetWord": "unzufrieden",
+          "arabicTranslation": "غير راضٍ / مستاء",
+          "germanDefinition": "Enttäuscht, weil eine Leistung nicht den Erwartungen entspricht.",
+          "arabicDefinition": "يشعر بعدم الرضا عن الخدمة أو الجودة",
+          "exampleSentence": "Mit der langen Lieferzeit waren viele Kunden unzufrieden.",
+          "exampleArabic": "كان الكثير من العملاء غير راضين عن مدة التوصيل الطويلة."
+        },
+        {
+          "id": 4216,
+          "word": "beschädigt",
+          "article": "",
+          "targetWord": "beschädigt",
+          "arabicTranslation": "تالف / متضرر",
+          "germanDefinition": "Kaputt oder mit Kratzern versehen.",
+          "arabicDefinition": "أصابه تلف أو كسر أثناء النقل",
+          "exampleSentence": "Der Karton war beim Transport leicht beschädigt.",
+          "exampleArabic": "كان الصندوق متضرراً قليلاً أثناء النقل."
+        },
+        {
+          "id": 4217,
+          "word": "beanstanden",
+          "article": "",
+          "targetWord": "beanstanden",
+          "arabicTranslation": "يبدي ملاحظة / يحتج على",
+          "germanDefinition": "Auf einen Fehler oder eine Abweichung hinweisen.",
+          "arabicDefinition": "الاعتراض المهذب على نقص في الخدمة",
+          "exampleSentence": "Die Gäste mussten leider den Lärm im Zimmer beanstanden.",
+          "exampleArabic": "اضطر الضيوف للأسف للاعتراض على الضجيج في الغرفة."
+        },
+        {
+          "id": 4218,
+          "word": "die Lösungsvorschlag",
+          "article": "der",
+          "targetWord": "Lösungsvorschlag",
+          "arabicTranslation": "مقترح الحل",
+          "germanDefinition": "Ein konstruktiver Vorschlag, wie ein Problem behoben wird.",
+          "arabicDefinition": "فكرة عملية لمعالجة الشكوى وإرضاء الطرفين",
+          "exampleSentence": "Der Kundenservice bot sofort einen fairen Lösungsvorschlag an.",
+          "exampleArabic": "قدمت خدمة العملاء فوراً مقترح حل عادل."
+        },
+        {
+          "id": 4219,
+          "word": "bedauern",
+          "article": "",
+          "targetWord": "bedauern",
+          "arabicTranslation": "يأسف لـ",
+          "germanDefinition": "Höflich ausdrücken, dass ein Fehler einem leid tut.",
+          "arabicDefinition": "التعبير عن الأسف لوقوع خطأ غير مقصود",
+          "exampleSentence": "Wir bedauern die entstandenen Unannehmlichkeiten sehr.",
+          "exampleArabic": "نأسف بشدة للإزعاج الذي حدث."
+        },
+        {
+          "id": 4220,
+          "word": "kulant",
+          "article": "",
+          "targetWord": "kulant",
+          "arabicTranslation": "متعاون / مرن تجارياً",
+          "germanDefinition": "Entgegenkommend und hilfsbereit bei Kundenwünschen.",
+          "arabicDefinition": "يتعامل بمرونة وسخاء لحل مشكلة العميل",
+          "exampleSentence": "Das Geschäft zeigte sich sehr kulant und tauschte die Ware sofort um.",
+          "exampleArabic": "أظهر المتجر مرونة كبيرة واستبدل البضاعة فوراً."
+        }
+      ],
+      "dialogue": {
+        "title": "Eine Reklamation klären",
+        "titleArabic": "معالجة اعتراض على منتج",
+        "turns": [
+          {
+            "speaker": "Kundenservice",
+            "german": "Guten Tag! Wie kann ich Ihnen bei Ihrer Bestellung helfen?",
+            "arabic": "نهاركم سعيد! كيف يمكنني مساعدتكم بخصوص طلبكم؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Das Paket kam beschädigt an und das Gerät hat leider einen Mangel.",
+            "arabic": "وصل الطرد متضرراً والجهاز به عيب للأسف.",
+            "isUserTurn": true,
+            "options": [
+              "Das Paket kam beschädigt an und das Gerät hat leider einen Mangel.",
+              "Die Anrede kocht heute Reis.",
+              "Mein Absender hat Verspätung."
+            ]
+          },
+          {
+            "speaker": "Kundenservice",
+            "german": "Das bedauern wir sehr! Möchten Sie lieber Ersatz oder eine Erstattung?",
+            "arabic": "نأسف لذلك بشدة! هل تفضلون الحصول على بديل أم استرداد المبلغ؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ein schneller Ersatz wäre mir recht, vielen Dank für die kulante Hilfe.",
+            "arabic": "بديل سريع يناسبني، شكراً جزيلاً على تعاونكم المرن.",
+            "isUserTurn": true,
+            "options": [
+              "Ein schneller Ersatz wäre mir recht, vielen Dank für die kulante Hilfe.",
+              "Die Garantie trinkt Wasser.",
+              "Ich bedaure das Frühstück."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 3,
+      "titleGerman": "Behörden & Alltag",
+      "titleEnglish": "Civic Life & Administration",
+      "titleArabic": "المعاملات الرسمية والإدارة",
+      "dailySpeechPercent": 12,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4301,
+          "word": "die Behörde",
+          "article": "die",
+          "targetWord": "Behörde",
+          "arabicTranslation": "الإدارة الحكومية / المصلحة",
+          "germanDefinition": "Ein öffentliches Amt der Stadt oder des Staates.",
+          "arabicDefinition": "مؤسسة عمومية لتسيير شؤون المواطنين الإدارية",
+          "exampleSentence": "Für die Anmeldung muss man persönlich zur Behörde gehen.",
+          "exampleArabic": "لتسجيل السكن يجب التوجه شخصياً إلى الإدارة."
+        },
+        {
+          "id": 4302,
+          "word": "das Rathaus",
+          "article": "das",
+          "targetWord": "Rathaus",
+          "arabicTranslation": "مبنى البلدية",
+          "germanDefinition": "Das zentrale Verwaltungsgebäude einer Stadt oder Gemeinde.",
+          "arabicDefinition": "المقر الرئيسي لإدارة المدينة أو البلدية",
+          "exampleSentence": "Das Bürgerbüro befindet sich direkt im historischen Rathaus.",
+          "exampleArabic": "مكتب خدمات المواطنين يقع مباشرة في مبنى البلدية التاريخي."
+        },
+        {
+          "id": 4303,
+          "word": "das Formular",
+          "article": "das",
+          "targetWord": "Formular",
+          "arabicTranslation": "الاستمارة / النموذج الرسمي",
+          "germanDefinition": "Ein Papier oder Online-Dokument zum Ausfüllen von Daten.",
+          "arabicDefinition": "وثيقة تتضمن خانات لتعبئة البيانات الشخصية",
+          "exampleSentence": "Bitte füllen Sie dieses Formular vollständig in Druckbuchstaben aus.",
+          "exampleArabic": "يرجى تعبئة هذه الاستمارة بالكامل وبخط واضح."
+        },
+        {
+          "id": 4304,
+          "word": "die Bescheinigung",
+          "article": "die",
+          "targetWord": "Bescheinigung",
+          "arabicTranslation": "الشهادة الإدارية / الإفادة",
+          "germanDefinition": "Ein offizielles Schreiben als Nachweis für eine Tatsache.",
+          "arabicDefinition": "وثيقة رسمية تثبت وضعاً دراسياً أو سكنياً أو مهنياً",
+          "exampleSentence": "Für den Rabatt brauchen Sie eine aktuelle Studienbescheinigung.",
+          "exampleArabic": "للحصول على الخصم تحتاج إلى شهادة قيد جامعي حديثة."
+        },
+        {
+          "id": 4305,
+          "word": "der Aufenthalt",
+          "article": "der",
+          "targetWord": "Aufenthalt",
+          "arabicTranslation": "الإقامة",
+          "germanDefinition": "Die legale Erlaubnis und Zeit, in einem Land zu leben.",
+          "arabicDefinition": "التصريح القانوني والمدة للعيش في بلد معين",
+          "exampleSentence": "Er verlängert rechtzeitig seinen Aufenthaltstitel beim Amt.",
+          "exampleArabic": "هو يمدد تصريح إقامته في الوقت المناسب لدى الإدارة."
+        },
+        {
+          "id": 4306,
+          "word": "die Anmeldung",
+          "article": "die",
+          "targetWord": "Anmeldung",
+          "arabicTranslation": "تسجيل العنوان / التسجيل",
+          "germanDefinition": "Die offizielle Meldung des Wohnorts oder für einen Kurs.",
+          "arabicDefinition": "إشعار رسمي بعنوان السكن الجديد أو التسجيل في دورة",
+          "exampleSentence": "Nach dem Umzug hat man zwei Wochen Zeit für die Anmeldung.",
+          "exampleArabic": "بعد الانتقال للسكن يكون أمام الشخص أسبوعان لتسجيل العنوان."
+        },
+        {
+          "id": 4307,
+          "word": "die Gebühr",
+          "article": "die",
+          "targetWord": "Gebühr",
+          "arabicTranslation": "الرسوم الإدارية",
+          "germanDefinition": "Ein fester Geldbetrag für eine staatliche Leistung.",
+          "arabicDefinition": "مبلغ مالي يُدفع مقابل استخراج وثيقة أو خدمة رسمية",
+          "exampleSentence": "Die Gebühr für den neuen Ausweis beträgt etwa dreißig Euro.",
+          "exampleArabic": "رسوم البطاقة الجديدة تبلغ حوالي ثلاثين يورو."
+        },
+        {
+          "id": 4308,
+          "word": "der Nachweis",
+          "article": "der",
+          "targetWord": "Nachweis",
+          "arabicTranslation": "الإثبات / الوثيقة المؤيدة",
+          "germanDefinition": "Ein Dokument, das zeigt, dass eine Angabe wahr ist.",
+          "arabicDefinition": "مستند رسمي يثبت المعلومة المقدمة",
+          "exampleSentence": "Bitte bringen Sie einen Nachweis über Ihr aktuelles Einkommen mit.",
+          "exampleArabic": "يرجى إحضار إثبات لدخلك الحالي معك."
+        },
+        {
+          "id": 4309,
+          "word": "die Fristverlängerung",
+          "article": "die",
+          "targetWord": "Fristverlängerung",
+          "arabicTranslation": "تمديد المهلة",
+          "germanDefinition": "Mehr Zeit bekommen, um Dokumente nachzureichen.",
+          "arabicDefinition": "طلب وقت إضافي لاستكمال الأوراق المطلوبة",
+          "exampleSentence": "Bei fehlenden Papieren kann man eine Fristverlängerung beantragen.",
+          "exampleArabic": "عند نقص الأوراق يمكن طلب تمديد المهلة."
+        },
+        {
+          "id": 4310,
+          "word": "einreichen",
+          "article": "",
+          "targetWord": "einreichen",
+          "arabicTranslation": "يودع / يسلم ملفاً",
+          "germanDefinition": "Wichtige Unterlagen bei einem Amt abgeben.",
+          "arabicDefinition": "تقديم الوثائق الرسمية لدى الجهة المعنية",
+          "exampleSentence": "Sie können alle Papiere bequem digital einreichen.",
+          "exampleArabic": "يمكنكم تقديم جميع الأوراق إلكترونياً بكل سهولة."
+        },
+        {
+          "id": 4311,
+          "word": "ausfüllen",
+          "article": "",
+          "targetWord": "ausfüllen",
+          "arabicTranslation": "يعبئ (استمارة)",
+          "germanDefinition": "Alle Felder eines Formulars mit den nötigen Infos beschriften.",
+          "arabicDefinition": "ملء خانات الطلب بالبيانات المطلوبة",
+          "exampleSentence": "Gemeinsam füllen wir den Antrag Schritt für Schritt aus.",
+          "exampleArabic": "نعبئ الطلب معاً خطوة بخطوة."
+        },
+        {
+          "id": 4312,
+          "word": "beglaubigen",
+          "article": "",
+          "targetWord": "beglaubigen",
+          "arabicTranslation": "يصادق على وثيقة",
+          "germanDefinition": "Mit Stempel und Unterschrift bestätigen, dass eine Kopie echt ist.",
+          "arabicDefinition": "ختم نسخة من شهادة لإثبات مطابقتها للأصل",
+          "exampleSentence": "Für die Universität müssen Sie Ihr Zeugnis amtlich beglaubigen lassen.",
+          "exampleArabic": "للجامعة يجب المصادقة رسمياً على نسختك من الشهادة."
+        },
+        {
+          "id": 4313,
+          "word": "verlängern",
+          "article": "",
+          "targetWord": "verlängern",
+          "arabicTranslation": "يمدّد / يجدد",
+          "germanDefinition": "Die Gültigkeitsdauer eines Dokuments oder Vertrags erweitern.",
+          "arabicDefinition": "تمديد صلاحية بطاقة أو عقد لفترة جديدة",
+          "exampleSentence": "Mein Reisepass läuft bald ab, ich muss ihn verlängern.",
+          "exampleArabic": "جواز سفري سينتهي قريباً، يجب أن أجدده."
+        },
+        {
+          "id": 4314,
+          "word": "gültig",
+          "article": "",
+          "targetWord": "gültig",
+          "arabicTranslation": "صالح / ساري المفعول",
+          "germanDefinition": "Rechtlich wirksam und noch nicht abgelaufen.",
+          "arabicDefinition": "لا يزال قيد العمل ومقبولاً قانونياً",
+          "exampleSentence": "Dieses Monatsticket ist bis zum Ende des Monats gültig.",
+          "exampleArabic": "هذه التذكرة الشهرية سارية المفعول حتى نهاية الشهر."
+        },
+        {
+          "id": 4315,
+          "word": "vollständig",
+          "article": "",
+          "targetWord": "vollständig",
+          "arabicTranslation": "مكتمل / بالكامل",
+          "germanDefinition": "Komplett vorhanden, ohne dass etwas fehlt.",
+          "arabicDefinition": "كامل الأركان ولا ينقصه أي مستند",
+          "exampleSentence": "Nur vollständige Unterlagen können schnell bearbeitet werden.",
+          "exampleArabic": "الملفات المكتملة فقط يمكن معالجتها بسرعة."
+        },
+        {
+          "id": 4316,
+          "word": "die Warteschlange",
+          "article": "die",
+          "targetWord": "Warteschlange",
+          "arabicTranslation": "طابور الانتظار",
+          "germanDefinition": "Viele Menschen, die ordentlich hintereinander warten.",
+          "arabicDefinition": "صف من المراجعين بانتظار دورهم",
+          "exampleSentence": "Mit einem Online-Termin vermeidet man eine lange Warteschlange.",
+          "exampleArabic": "بحجز موعد عبر الإنترنت تتجنب طابور الانتظار الطويل."
+        },
+        {
+          "id": 4317,
+          "word": "der Schalter",
+          "article": "der",
+          "targetWord": "Schalter",
+          "arabicTranslation": "شباك المعاملات",
+          "germanDefinition": "Der Platz am Fenster oder Tisch, wo Mitarbeiter bedienen.",
+          "arabicDefinition": "مكتب استقبال المراجعين في الإدارة أو المحطة",
+          "exampleSentence": "Bitte gehen Sie mit Ihrer Nummer zu Schalter drei.",
+          "exampleArabic": "من فضلك توجه برقمك إلى الشباك رقم ثلاثة."
+        },
+        {
+          "id": 4318,
+          "word": "die Wartezeit",
+          "article": "die",
+          "targetWord": "Wartezeit",
+          "arabicTranslation": "مدة الانتظار",
+          "germanDefinition": "Die Minuten oder Tage, die man auf eine Bearbeitung wartet.",
+          "arabicDefinition": "الوقت المستغرق لحين تلقي الخدمة أو الرد",
+          "exampleSentence": "Die durchschnittliche Wartezeit beträgt heute nur zehn Minuten.",
+          "exampleArabic": "متوسط مدة الانتظار اليوم يبلغ عشر دقائق فقط."
+        },
+        {
+          "id": 4319,
+          "word": "der Datenschutz",
+          "article": "der",
+          "targetWord": "Datenschutz",
+          "arabicTranslation": "حماية البيانات الشخصية",
+          "germanDefinition": "Strenge Regeln zum Schutz persönlicher Informationen.",
+          "arabicDefinition": "صون سرية المعلومات الخاصة للمواطنين",
+          "exampleSentence": "Beim Ausfüllen achten alle Behörden streng auf den Datenschutz.",
+          "exampleArabic": "عند التعبئة تلتزم جميع الإدارات بصرامة بحماية البيانات."
+        },
+        {
+          "id": 4320,
+          "word": "zuständig",
+          "article": "",
+          "targetWord": "zuständig",
+          "arabicTranslation": "مختص / معني بالأمر",
+          "germanDefinition": "Offiziell verantwortlich für eine bestimmte Aufgabe.",
+          "arabicDefinition": "المسؤول المباشر عن معالجة هذا النوع من الملفات",
+          "exampleSentence": "Welches Amt ist für meinen Stadtteil zuständig?",
+          "exampleArabic": "أي مكتب إداري مختص بالحي الذي أسكن فيه؟"
+        }
+      ],
+      "dialogue": {
+        "title": "Im Bürgerbüro",
+        "titleArabic": "في مكتب خدمات المواطنين",
+        "turns": [
+          {
+            "speaker": "Sachbearbeiterin",
+            "german": "Guten Morgen! Haben Sie alle Unterlagen für die Anmeldung dabei?",
+            "arabic": "صباح الخير! هل معك جميع الوثائق لتسجيل السكن؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja, mein Reisepass ist gültig und das Formular habe ich vollständig ausgefüllt.",
+            "arabic": "نعم، جواز سفري ساري المفعول وقد عبأت الاستمارة بالكامل.",
+            "isUserTurn": true,
+            "options": [
+              "Ja, mein Reisepass ist gültig und das Formular habe ich vollständig ausgefüllt.",
+              "Die Gebühr wohnt im Rathaus.",
+              "Mein Datenschutz spielt Fußball."
+            ]
+          },
+          {
+            "speaker": "Sachbearbeiterin",
+            "german": "Sehr gut! Möchten Sie die Bescheinigung sofort mitnehmen?",
+            "arabic": "ممتاز! هل تريد أخذ شهادة التسجيل معك فوراً؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ja gern, ich brauche den Nachweis noch diese Woche für mein Konto.",
+            "arabic": "نعم بكل سرور، أحتاج هذا الإثبات هذا الأسبوع لحسابي البنكي.",
+            "isUserTurn": true,
+            "options": [
+              "Ja gern, ich brauche den Nachweis noch diese Woche für mein Konto.",
+              "Der Schalter trinkt Tee mit Milch.",
+              "Wir beglaubigen das Wetter."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 4,
+      "titleGerman": "Digitalisierung & Innovation",
+      "titleEnglish": "Digital Work & Tech",
+      "titleArabic": "الرقمنة والابتكار",
+      "dailySpeechPercent": 13,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4401,
+          "word": "die Digitalisierung",
+          "article": "die",
+          "targetWord": "Digitalisierung",
+          "arabicTranslation": "التحول الرقمي",
+          "germanDefinition": "Die Umstellung analoger Prozesse auf moderne digitale Technik.",
+          "arabicDefinition": "تحويل المعاملات الورقية والخدمات إلى أنظمة رقمية",
+          "exampleSentence": "Die Digitalisierung beschleunigt viele Abläufe in Unternehmen.",
+          "exampleArabic": "التحول الرقمي يسرّع العديد من العمليات في الشركات."
+        },
+        {
+          "id": 4402,
+          "word": "die Innovation",
+          "article": "die",
+          "targetWord": "Innovation",
+          "arabicTranslation": "الابتكار",
+          "germanDefinition": "Eine neue, nützliche Idee oder technische Erfindung.",
+          "arabicDefinition": "إبداع فكرة أو تقنية جديدة تحسن جودة العمل",
+          "exampleSentence": "Ohne Innovation bleibt keine Branche langfristig wettbewerbsfähig.",
+          "exampleArabic": "بدون ابتكار لا يبقى أي قطاع قادراً على المنافسة على المدى الطويل."
+        },
+        {
+          "id": 4403,
+          "word": "die Software",
+          "article": "die",
+          "targetWord": "Software",
+          "arabicTranslation": "البرمجيات",
+          "germanDefinition": "Programme und Anwendungen für Computer und Smartphones.",
+          "arabicDefinition": "البرامج الرقمية التي تدير الأجهزة والبيانات",
+          "exampleSentence": "Unsere Firma entwickelt benutzerfreundliche Software für Schulen.",
+          "exampleArabic": "تطور شركتنا برمجيات سهلة الاستخدام للمدارس."
+        },
+        {
+          "id": 4404,
+          "word": "das Netzwerk",
+          "article": "das",
+          "targetWord": "Netzwerk",
+          "arabicTranslation": "الشبكة",
+          "germanDefinition": "Eine Verbindung vieler Computer oder beruflicher Kontakte.",
+          "arabicDefinition": "منظومة ربط تقنية أو شبكة علاقات مهنية",
+          "exampleSentence": "Ein starkes berufliches Netzwerk öffnet oft neue Türen.",
+          "exampleArabic": "شبكة العلاقات المهنية القوية تفتح غالباً أبواباً جديدة."
+        },
+        {
+          "id": 4405,
+          "word": "die Datensicherheit",
+          "article": "die",
+          "targetWord": "Datensicherheit",
+          "arabicTranslation": "أمن البيانات",
+          "germanDefinition": "Technischer Schutz vor Verlust oder Diebstahl digitaler Daten.",
+          "arabicDefinition": "حماية المعلومات الرقمية من الاختراق أو الضياع",
+          "exampleSentence": "Regelmäßige Updates sind wichtig für die Datensicherheit.",
+          "exampleArabic": "التحديثات المنتظمة مهمة لأمن البيانات."
+        },
+        {
+          "id": 4406,
+          "word": "die künstliche Intelligenz",
+          "article": "die",
+          "targetWord": "Intelligenz",
+          "arabicTranslation": "الذكاء الاصطناعي",
+          "germanDefinition": "Systeme, die Texte verstehen, lernen und Probleme lösen.",
+          "arabicDefinition": "أنظمة حاسوبية ذكية تحاكي الفهم والتحليل البشري",
+          "exampleSentence": "Künstliche Intelligenz unterstützt heute auch Übersetzer und Ärzte.",
+          "exampleArabic": "الذكاء الاصطناعي يدعم اليوم أيضاً المترجمين والأطباء."
+        },
+        {
+          "id": 4407,
+          "word": "automatisieren",
+          "article": "",
+          "targetWord": "automatisieren",
+          "arabicTranslation": "يؤتمت / يجعل العمل آلياً",
+          "germanDefinition": "Wiederkehrende Aufgaben von Maschinen oder Programmen erledigen lassen.",
+          "arabicDefinition": "تشغيل المهام المتكررة تلقائياً عبر البرمجيات",
+          "exampleSentence": "Einfache Rechnungen lassen sich problemlos automatisieren.",
+          "exampleArabic": "يمكن أتمتة الفواتير البسيطة دون أي مشاكل."
+        },
+        {
+          "id": 4408,
+          "word": "vernetzen",
+          "article": "",
+          "targetWord": "vernetzen",
+          "arabicTranslation": "يربط / يتشابك",
+          "germanDefinition": "Geräte oder Menschen effektiv miteinander verbinden.",
+          "arabicDefinition": "إنشاء اتصال وتكامل بين الأنظمة أو الأشخاص",
+          "exampleSentence": "Auf der Konferenz konnten sich junge Entwickler gut vernetzen.",
+          "exampleArabic": "في المؤتمر استطاع المطورون الشباب بناء شبكة تواصل جيدة."
+        },
+        {
+          "id": 4409,
+          "word": "aktualisieren",
+          "article": "",
+          "targetWord": "aktualisieren",
+          "arabicTranslation": "يحدّث",
+          "germanDefinition": "Ein System oder eine Info auf den neuesten Stand bringen.",
+          "arabicDefinition": "تطوير البرنامج أو البيانات لأحدث نسخة",
+          "exampleSentence": "Bitte aktualisieren Sie die App vor der Reise.",
+          "exampleArabic": "من فضلك حدّث التطبيق قبل السفر."
+        },
+        {
+          "id": 4410,
+          "word": "die Plattform",
+          "article": "die",
+          "targetWord": "Plattform",
+          "arabicTranslation": "المنصة الرقمية",
+          "germanDefinition": "Ein digitales Portal für Lernen, Handel oder Kommunikation.",
+          "arabicDefinition": "بيئة إلكترونية تجمع المستخدمين والخدمات",
+          "exampleSentence": "Über diese Plattform tauschen Lernende jeden Tag Tipps aus.",
+          "exampleArabic": "عبر هذه المنصة يتبادل المتعلمون النصائح كل يوم."
+        },
+        {
+          "id": 4411,
+          "word": "die Cloud",
+          "article": "die",
+          "targetWord": "Cloud",
+          "arabicTranslation": "الحوسبة السحابية",
+          "germanDefinition": "Speicherplatz auf sicheren Servern im Internet.",
+          "arabicDefinition": "مساحة تخزين ومزامنة للملفات عبر الإنترنت",
+          "exampleSentence": "Alle Notizen werden sicher in der Cloud gespeichert.",
+          "exampleArabic": "يتم حفظ جميع الملاحظات بأمان في السحابة."
+        },
+        {
+          "id": 4412,
+          "word": "der Algorithmus",
+          "article": "der",
+          "targetWord": "Algorithmus",
+          "arabicTranslation": "الخوارزمية",
+          "germanDefinition": "Eine klare Schritt-für-Schritt-Regel für einen Computer.",
+          "arabicDefinition": "سلسلة خطوات منطقية يعتمدها الحاسوب لحل مسألة",
+          "exampleSentence": "Ein kluger Algorithmus findet passende Übungen in Sekunden.",
+          "exampleArabic": "خوارزمية ذكية تجد التمارين المناسبة في ثوانٍ."
+        },
+        {
+          "id": 4413,
+          "word": "flexibel",
+          "article": "",
+          "targetWord": "flexibel",
+          "arabicTranslation": "مرن",
+          "germanDefinition": "Leicht anpassbar an neue Situationen oder Zeiten.",
+          "arabicDefinition": "قابل للتكيف السريع مع المتغيرات والمواعيد",
+          "exampleSentence": "Mobiles Lernen macht unsere Zeiteinteilung sehr flexibel.",
+          "exampleArabic": "التعلم عبر الهاتف يجعل تقسيم وقتنا مرناً جداً."
+        },
+        {
+          "id": 4414,
+          "word": "zuverlässig",
+          "article": "",
+          "targetWord": "zuverlässig",
+          "arabicTranslation": "موثوق / مستقر الأداء",
+          "germanDefinition": "Ohne Ausfälle funktionierend, genau wie erwartet.",
+          "arabicDefinition": "يعمل باستقرار ودقة دون أعطال مفاجئة",
+          "exampleSentence": "Eine schnelle und zuverlässige Internetleitung spart viel Ärger.",
+          "exampleArabic": "خط إنترنت سريع ومستقر يوفر الكثير من المتاعب."
+        },
+        {
+          "id": 4415,
+          "word": "die Herausforderung",
+          "article": "die",
+          "targetWord": "Herausforderung",
+          "arabicTranslation": "التحدي",
+          "germanDefinition": "Eine anspruchsvolle Aufgabe, die Mut und Können fordert.",
+          "arabicDefinition": "موقف صعب يدفع الإنسان لتطوير قدراته",
+          "exampleSentence": "Der Schutz persönlicher Daten bleibt eine zentrale Herausforderung.",
+          "exampleArabic": "حماية البيانات الشخصية تظل تحدياً محورياً."
+        },
+        {
+          "id": 4416,
+          "word": "der Fortschritt",
+          "article": "der",
+          "targetWord": "Fortschritt",
+          "arabicTranslation": "التقدم التقني",
+          "germanDefinition": "Die Weiterentwicklung zu besseren Lösungen.",
+          "arabicDefinition": "الارتقاء العلمي والتكنولوجي المستمر",
+          "exampleSentence": "Medizinischer Fortschritt rettet weltweit Millionen Menschenleben.",
+          "exampleArabic": "التقدم الطبي ينقذ ملايين الأرواح حول العالم."
+        },
+        {
+          "id": 4417,
+          "word": "die Videokonferenz",
+          "article": "die",
+          "targetWord": "Videokonferenz",
+          "arabicTranslation": "الاجتماع المرئي عن بُعد",
+          "germanDefinition": "Ein digitales Meeting mit Kamera und Mikrofon.",
+          "arabicDefinition": "لقاء عمل عبر الإنترنت بالصوت والصورة",
+          "exampleSentence": "Unsere wöchentliche Videokonferenz dauert genau dreißig Minuten.",
+          "exampleArabic": "اجتماعنا المرئي الأسبوعي يستغرق ثلاثين دقيقة بالضبط."
+        },
+        {
+          "id": 4418,
+          "word": "der Zugriff",
+          "article": "der",
+          "targetWord": "Zugriff",
+          "arabicTranslation": "صلاحية الوصول",
+          "germanDefinition": "Die Erlaubnis, bestimmte Daten oder Dateien zu öffnen.",
+          "arabicDefinition": "إمكانية الدخول إلى ملفات أو نظام محدد",
+          "exampleSentence": "Nur berechtigte Personen haben Zugriff auf diese Daten.",
+          "exampleArabic": "الأشخاص المخولون فقط لديهم صلاحية الوصول إلى هذه البيانات."
+        },
+        {
+          "id": 4419,
+          "word": "benutzerfreundlich",
+          "article": "",
+          "targetWord": "benutzerfreundlich",
+          "arabicTranslation": "سهل الاستخدام",
+          "germanDefinition": "Klar aufgebaut, sodass jeder es sofort bedienen kann.",
+          "arabicDefinition": "مصمم ببساطة ووضوح لراحة المستخدم",
+          "exampleSentence": "Eine gute Lern-App sollte intuitiv und benutzerfreundlich sein.",
+          "exampleArabic": "التطبيق التعليمي الجيد ينبغي أن يكون بديهياً وسهل الاستخدام."
+        },
+        {
+          "id": 4420,
+          "word": "die Zukunft",
+          "article": "die",
+          "targetWord": "Zukunft",
+          "arabicTranslation": "المستقبل",
+          "germanDefinition": "Die kommende Zeit nach der Gegenwart.",
+          "arabicDefinition": "الزمن القادم وما يحمله من تطور",
+          "exampleSentence": "Wir gestalten unsere berufliche Zukunft schon heute aktiv mit.",
+          "exampleArabic": "نحن نصنع مستقبلنا المهني بنشاط منذ اليوم."
+        }
+      ],
+      "dialogue": {
+        "title": "Neues Tool im Büro",
+        "titleArabic": "أداة رقمية جديدة في المكتب",
+        "turns": [
+          {
+            "speaker": "Elena",
+            "german": "Wie findest du unsere neue Cloud-Plattform für die Teamarbeit?",
+            "arabic": "كيف تجد منصتنا السحابية الجديدة للعمل الجماعي؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Sie ist sehr benutzerfreundlich und macht unsere Abläufe deutlich flexibler.",
+            "arabic": "إنها سهلة الاستخدام جداً وتجعل خطوات عملنا أكثر مرونة بكثير.",
+            "isUserTurn": true,
+            "options": [
+              "Sie ist sehr benutzerfreundlich und macht unsere Abläufe deutlich flexibler.",
+              "Der Algorithmus trinkt kalte Milch.",
+              "Meine Software kocht heute Abend."
+            ]
+          },
+          {
+            "speaker": "Elena",
+            "german": "Und was hältst du von der Datensicherheit beim mobilen Zugriff?",
+            "arabic": "وما رأيك في أمن البيانات عند الدخول من الهاتف؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Mit starken Passwörtern und regelmäßigen Updates bleibt alles sehr zuverlässig.",
+            "arabic": "مع كلمات مرور قوية وتحديثات منتظمة يبقى كل شيء موثوقاً جداً.",
+            "isUserTurn": true,
+            "options": [
+              "Mit starken Passwörtern und regelmäßigen Updates bleibt alles sehr zuverlässig.",
+              "Die Zukunft liegt auf dem Teller.",
+              "Ich automatisiere den Garten."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 5,
+      "titleGerman": "Gesundheit & Psychologie",
+      "titleEnglish": "Wellness & Psychology",
+      "titleArabic": "الصحة النفسية والعافية",
+      "dailySpeechPercent": 12,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4501,
+          "word": "das Wohlbefinden",
+          "article": "das",
+          "targetWord": "Wohlbefinden",
+          "arabicTranslation": "العافية / الراحة النفسية والجسدية",
+          "germanDefinition": "Das angenehme Gefühl von Gesundheit und innerer Ruhe.",
+          "arabicDefinition": "حالة التوازن والارتياح البدني والذهني",
+          "exampleSentence": "Ausreichend Schlaf steigert unser tägliches Wohlbefinden.",
+          "exampleArabic": "النوم الكافي يعزز شعورنا اليومي بالعافية."
+        },
+        {
+          "id": 4502,
+          "word": "der Stress",
+          "article": "der",
+          "targetWord": "Stress",
+          "arabicTranslation": "التوتر / الضغط النفسي",
+          "germanDefinition": "Starke körperliche oder geistige Belastung durch Zeitdruck.",
+          "arabicDefinition": "إرهاق ذهني وعصبي نتيجة كثرة الضغوط",
+          "exampleSentence": "Sport an der frischen Luft baut Stress zuverlässig ab.",
+          "exampleArabic": "الرياضة في الهواء الطلق تزيل التوتر بفعالية."
+        },
+        {
+          "id": 4503,
+          "word": "die Erholung",
+          "article": "die",
+          "targetWord": "Erholung",
+          "arabicTranslation": "الاستجمام / استعادة النشاط",
+          "germanDefinition": "Zeit der Ruhe, um neue Kraft zu sammeln.",
+          "arabicDefinition": "فترة راحة لتجديد الحيوية والطاقة",
+          "exampleSentence": "Nach einer arbeitsreichen Woche braucht jeder echte Erholung.",
+          "exampleArabic": "بعد أسبوع حافل بالعمل يحتاج كل شخص إلى راحة حقيقية."
+        },
+        {
+          "id": 4504,
+          "word": "die Ernährung",
+          "article": "die",
+          "targetWord": "Ernährung",
+          "arabicTranslation": "التغذية",
+          "germanDefinition": "Alles, was ein Mensch regelmäßig isst und trinkt.",
+          "arabicDefinition": "النظام الغذائي وتوازن الوجبات اليومية",
+          "exampleSentence": "Eine ausgewogene Ernährung gibt Energie für den ganzen Tag.",
+          "exampleArabic": "التغذية المتوازنة تمنح طاقة طوال اليوم."
+        },
+        {
+          "id": 4505,
+          "word": "die Bewegung",
+          "article": "die",
+          "targetWord": "Bewegung",
+          "arabicTranslation": "الحركة / النشاط البدني",
+          "germanDefinition": "Körperliche Aktivität wie Gehen, Laufen oder Dehnen.",
+          "arabicDefinition": "ممارسة المشي أو التمارين لتحريك الجسم",
+          "exampleSentence": "Schon dreißig Minuten Bewegung pro Tag schützen die Gesundheit.",
+          "exampleArabic": "ثلاثون دقيقة فقط من الحركة يومياً تحمي الصحة."
+        },
+        {
+          "id": 4506,
+          "word": "das Gleichgewicht",
+          "article": "das",
+          "targetWord": "Gleichgewicht",
+          "arabicTranslation": "التوازن",
+          "germanDefinition": "Die gesunde Balance zwischen Arbeit, Familie und Freizeit.",
+          "arabicDefinition": "التناغم المتزن بين متطلبات العمل والحياة",
+          "exampleSentence": "Ein gutes Gleichgewicht zwischen Beruf und Freizeit beugt Erschöpfung vor.",
+          "exampleArabic": "التوازن الجيد بين العمل والراحة يقي من الإرهاق."
+        },
+        {
+          "id": 4507,
+          "word": "die Achtsamkeit",
+          "article": "die",
+          "targetWord": "Achtsamkeit",
+          "arabicTranslation": "اليقظة الذهنية / الانتباه للذات",
+          "germanDefinition": "Den gegenwärtigen Moment bewusst und ruhig wahrnehmen.",
+          "arabicDefinition": "الوعي باللحظة الراهنة والاهتمام بالصحة النفسية",
+          "exampleSentence": "Achtsamkeit hilft dabei, im hektischen Alltag ruhig zu bleiben.",
+          "exampleArabic": "اليقظة الذهنية تساعد على البقاء هادئاً في زحام اليوم."
+        },
+        {
+          "id": 4508,
+          "word": "die Gewohnheit",
+          "article": "die",
+          "targetWord": "Gewohnheit",
+          "arabicTranslation": "العادة",
+          "germanDefinition": "Etwas, das man regelmäßig und fast automatisch tut.",
+          "arabicDefinition": "سلوك متكرر يصبح جزءاً من الروتين اليومي",
+          "exampleSentence": "Gesunde Gewohnheiten entstehen durch kleine tägliche Schritte.",
+          "exampleArabic": "العادات الصحية تنشأ عبر خطوات يومية صغيرة."
+        },
+        {
+          "id": 4509,
+          "word": "sich entspannen",
+          "article": "",
+          "targetWord": "entspannen",
+          "arabicTranslation": "يسترخي",
+          "germanDefinition": "Nach Anstrengung zur Ruhe kommen und loslassen.",
+          "arabicDefinition": "تخفيف التوتر والشعور بالهدوء والراحة",
+          "exampleSentence": "Bei einer Tasse Pfefferminztee kann ich mich sofort entspannen.",
+          "exampleArabic": "مع كوب من شاي النعناع أستطيع الاسترخاء فوراً."
+        },
+        {
+          "id": 4510,
+          "word": "vorbeugen",
+          "article": "",
+          "targetWord": "vorbeugen",
+          "arabicTranslation": "يقي من / يمنع مسبقاً",
+          "germanDefinition": "Einer Krankheit durch gesundes Verhalten rechtzeitig zuvorkommen.",
+          "arabicDefinition": "اتخاذ تدابير وقائية لتفادي الأمراض",
+          "exampleSentence": "Mit regelmäßigem Training kann man Rückenschmerzen vorbeugen.",
+          "exampleArabic": "بالتمرين المنتظم يمكن الوقاية من آلام الظهر."
+        },
+        {
+          "id": 4511,
+          "word": "überlastet",
+          "article": "",
+          "targetWord": "überlastet",
+          "arabicTranslation": "مُرهَق / مثقَل بالأعباء",
+          "germanDefinition": "Mit zu vielen Aufgaben gleichzeitig überfordert.",
+          "arabicDefinition": "يتحمل أعباء تفوق طاقته ويحتاج للراحة",
+          "exampleSentence": "Wenn man sich überlastet fühlt, sollte man Aufgaben teilen.",
+          "exampleArabic": "عندما يشعر المرء بالإرهاق ينبغي تقسيم المهام."
+        },
+        {
+          "id": 4512,
+          "word": "die Schlafqualität",
+          "article": "die",
+          "targetWord": "Schlafqualität",
+          "arabicTranslation": "جودة النوم",
+          "germanDefinition": "Wie tief und erholsam man in der Nacht schläft.",
+          "arabicDefinition": "مدى عمق النوم وقدرته على إراحة الجسم",
+          "exampleSentence": "Weniger Bildschirmzeit am Abend verbessert die Schlafqualität.",
+          "exampleArabic": "تقليل استخدام الشاشات مساءً يحسّن جودة النوم."
+        },
+        {
+          "id": 4513,
+          "word": "die Konzentration",
+          "article": "die",
+          "targetWord": "Konzentration",
+          "arabicTranslation": "التركيز الذهني",
+          "germanDefinition": "Die geistige Kraft, bei einer Sache zu bleiben.",
+          "arabicDefinition": "قدرة الدماغ على الانتباه لفترة متواصلة",
+          "exampleSentence": "Kurze Pausen halten unsere Konzentration den ganzen Tag hoch.",
+          "exampleArabic": "الاستراحات القصيرة تحافظ على تركيزنا عالياً طوال اليوم."
+        },
+        {
+          "id": 4514,
+          "word": "das Selbstvertrauen",
+          "article": "das",
+          "targetWord": "Selbstvertrauen",
+          "arabicTranslation": "الثقة بالنفس",
+          "germanDefinition": "Der Glaube an die eigenen Fähigkeiten und Stärken.",
+          "arabicDefinition": "إيمان الشخص بقدرته على التعلم والنجاح",
+          "exampleSentence": "Jedes gemeisterte Gespräch stärkt dein Selbstvertrauen auf Deutsch.",
+          "exampleArabic": "كل محادثة تتقنها تقوّي ثقتك بنفسك بالألمانية."
+        },
+        {
+          "id": 4515,
+          "word": "die Dankbarkeit",
+          "article": "die",
+          "targetWord": "Dankbarkeit",
+          "arabicTranslation": "الامتنان / الشكر",
+          "germanDefinition": "Das positive Gefühl, gute Dinge im Leben wertzuschätzen.",
+          "arabicDefinition": "شعور قلبي بتقدير النعم ومساعدة الآخرين",
+          "exampleSentence": "Dankbarkeit lenkt den Blick auf die positiven Seiten des Tages.",
+          "exampleArabic": "الامتنان يوجه النظر نحو الجوانب الإيجابية في اليوم."
+        },
+        {
+          "id": 4516,
+          "word": "ausgeglichen",
+          "article": "",
+          "targetWord": "ausgeglichen",
+          "arabicTranslation": "متوازن نفسياً / هادئ الطبع",
+          "germanDefinition": "Innerlich ruhig und schwer aus der Fassung zu bringen.",
+          "arabicDefinition": "يتمتع بهدوء الأعصاب والاستقرار العاطفي",
+          "exampleSentence": "Nach dem Urlaub wirkte er wieder völlig ausgeglichen.",
+          "exampleArabic": "بعد العطلة بدا متوازناً وهادئاً تماماً من جديد."
+        },
+        {
+          "id": 4517,
+          "word": "bewältigen",
+          "article": "",
+          "targetWord": "bewältigen",
+          "arabicTranslation": "يتغلب على / ينجز بنجاح",
+          "germanDefinition": "Eine schwierige Aufgabe oder Krise erfolgreich schaffen.",
+          "arabicDefinition": "تجاوز صعوبة أو إنجاز مسؤولية كبيرة",
+          "exampleSentence": "Mit guter Planung lässt sich auch viel Arbeit ruhig bewältigen.",
+          "exampleArabic": "مع التخطيط الجيد يمكن إنجاز العمل الكثير بهدوء."
+        },
+        {
+          "id": 4518,
+          "word": "die Therapie",
+          "article": "die",
+          "targetWord": "Therapie",
+          "arabicTranslation": "العلاج",
+          "germanDefinition": "Eine professionelle Behandlung zur Heilung von Körper oder Seele.",
+          "arabicDefinition": "برنامج طبي أو تأهيلي لاستعادة العافية",
+          "exampleSentence": "Nach der Verletzung half ihm eine gezielte Physiotherapie.",
+          "exampleArabic": "بعد الإصابة ساعده علاج طبيعي موجه."
+        },
+        {
+          "id": 4519,
+          "word": "die Vorsorge",
+          "article": "die",
+          "targetWord": "Vorsorge",
+          "arabicTranslation": "الفحص الوقائي / الرعاية المسبقة",
+          "germanDefinition": "Regelmäßige Kontrollen beim Arzt, bevor man krank wird.",
+          "arabicDefinition": "إجراءات طبية استباقية للاطمئنان على الصحة",
+          "exampleSentence": "Zur medizinischen Vorsorge geht sie einmal im Jahr zur Ärztin.",
+          "exampleArabic": "للفحص الوقائي تذهب إلى الطبيبة مرة واحدة في السنة."
+        },
+        {
+          "id": 4520,
+          "word": "ausgewogen",
+          "article": "",
+          "targetWord": "ausgewogen",
+          "arabicTranslation": "متوازن",
+          "germanDefinition": "Alle wichtigen Bestandteile stehen im richtigen Verhältnis.",
+          "arabicDefinition": "موزع باعتدال وتكامل بين العناصر",
+          "exampleSentence": "Obst, Gemüse und Vollkorn gehören zu einer ausgewogenen Mahlzeit.",
+          "exampleArabic": "الفواكه والخضار والحبوب الكاملة جزء من وجبة متوازنة."
+        }
+      ],
+      "dialogue": {
+        "title": "Tipps gegen Alltagsstress",
+        "titleArabic": "نصائح لمواجهة ضغوط اليوم",
+        "turns": [
+          {
+            "speaker": "Dr. Becker",
+            "german": "Wie schaffen Sie es, trotz langer Fahrten ruhig und gesund zu bleiben?",
+            "arabic": "كيف تنجح في البقاء هادئاً وبصحة جيدة رغم ساعات القيادة الطويلة؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ich achte auf regelmäßige Bewegung und eine ausgewogene Ernährung.",
+            "arabic": "أحرص على الحركة المنتظمة والتغذية المتوازنة.",
+            "isUserTurn": true,
+            "options": [
+              "Ich achte auf regelmäßige Bewegung und eine ausgewogene Ernährung.",
+              "Mein Wohlbefinden wohnt am Flughafen.",
+              "Der Stress kocht eine Suppe."
+            ]
+          },
+          {
+            "speaker": "Dr. Becker",
+            "german": "Sehr klug! Und was tun Sie abends für Ihre Schlafqualität?",
+            "arabic": "ذكي جداً! وماذا تفعل مساءً لتحسين جودة نومك؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ich lege das Handy früh weg, trinke Kräutertee und entspanne mich bewusst.",
+            "arabic": "أضع الهاتف جانباً مبكراً، أشرب شاي الأعشاب وأسترخي بوعي.",
+            "isUserTurn": true,
+            "options": [
+              "Ich lege das Handy früh weg, trinke Kräutertee und entspanne mich bewusst.",
+              "Die Dankbarkeit bestellt ein Formular.",
+              "Mein Rücken lernt Grammatik."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 6,
+      "titleGerman": "Wirtschaft & Konsum",
+      "titleEnglish": "Economy & Consumption",
+      "titleArabic": "الاقتصاد والاستهلاك",
+      "dailySpeechPercent": 12,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4601,
+          "word": "die Wirtschaft",
+          "article": "die",
+          "targetWord": "Wirtschaft",
+          "arabicTranslation": "الاقتصاد",
+          "germanDefinition": "Alle Firmen, Waren, Arbeit und Geldströme eines Landes.",
+          "arabicDefinition": "منظومة الإنتاج والتجارة والخدمات في الدولة",
+          "exampleSentence": "Eine stabile Wirtschaft schafft sichere Arbeitsplätze.",
+          "exampleArabic": "الاقتصاد المستقر يخلق فرص عمل آمنة."
+        },
+        {
+          "id": 4602,
+          "word": "der Konsum",
+          "article": "der",
+          "targetWord": "Konsum",
+          "arabicTranslation": "الاستهلاك",
+          "germanDefinition": "Der Kauf und Gebrauch von Waren und Dienstleistungen.",
+          "arabicDefinition": "شراء السلع والخدمات واستعمالها في الحياة اليومية",
+          "exampleSentence": "Bewusster Konsum schont sowohl den Geldbeutel als auch das Klima.",
+          "exampleArabic": "الاستهلاك الواعي يحفظ الميزانية والمناخ معاً."
+        },
+        {
+          "id": 4603,
+          "word": "die Nachfrage",
+          "article": "die",
+          "targetWord": "Nachfrage",
+          "arabicTranslation": "الطلب (في السوق)",
+          "germanDefinition": "Wie viele Menschen ein bestimmtes Produkt kaufen möchten.",
+          "arabicDefinition": "إقبال المستهلكين على شراء سلعة أو خدمة",
+          "exampleSentence": "Die Nachfrage nach Elektroautos steigt jedes Jahr deutlich.",
+          "exampleArabic": "الطلب على السيارات الكهربائية يرتفع بوضوح كل عام."
+        },
+        {
+          "id": 4604,
+          "word": "das Angebot",
+          "article": "das",
+          "targetWord": "Angebot",
+          "arabicTranslation": "العرض التجاري",
+          "germanDefinition": "Die Menge an Waren oder ein konkreter Preisvorschlag.",
+          "arabicDefinition": "المنتجات المتوفرة للبيع أو عرض سعر مقدم",
+          "exampleSentence": "Ein großes Angebot gibt Kunden viele Vergleichsmöglichkeiten.",
+          "exampleArabic": "العرض الكبير يمنح العملاء خيارات مقارنة كثيرة."
+        },
+        {
+          "id": 4605,
+          "word": "die Qualität",
+          "article": "die",
+          "targetWord": "Qualität",
+          "arabicTranslation": "الجودة",
+          "germanDefinition": "Wie gut, stabil und langlebig ein Produkt verarbeitet ist.",
+          "arabicDefinition": "درجة الإتقان والمتانة في تصنيع المنتج",
+          "exampleSentence": "Gute Qualität hält länger und lohnt sich langfristig.",
+          "exampleArabic": "الجودة الجيدة تدوم أطول وتستحق الاستثمار على المدى الطويل."
+        },
+        {
+          "id": 4606,
+          "word": "die Werbung",
+          "article": "die",
+          "targetWord": "Werbung",
+          "arabicTranslation": "الإعلان / الدعاية",
+          "germanDefinition": "Texte oder Videos, die Kunden zum Kaufen motivieren sollen.",
+          "arabicDefinition": "الترويج للمنتجات عبر التلفاز أو الإنترنت",
+          "exampleSentence": "Man sollte Werbung immer kritisch mit echten Fakten vergleichen.",
+          "exampleArabic": "ينبغي دائماً مقارنة الإعلانات نقدياً مع الحقائق الفعلية."
+        },
+        {
+          "id": 4607,
+          "word": "der Verbraucher",
+          "article": "der",
+          "targetWord": "Verbraucher",
+          "arabicTranslation": "المستهلك",
+          "germanDefinition": "Jemand, der Produkte für den privaten Alltag kauft.",
+          "arabicDefinition": "المواطن الذي يقتني السلع للاستعمال الشخصي",
+          "exampleSentence": "Verbraucher haben das Recht auf klare Preisangaben.",
+          "exampleArabic": "للمستهلكين الحق في معرفة الأسعار بوضوح."
+        },
+        {
+          "id": 4608,
+          "word": "die Kosten",
+          "article": "die",
+          "targetWord": "Kosten",
+          "arabicTranslation": "التكاليف / المصاريف",
+          "germanDefinition": "Alle Geldausgaben für eine Sache oder ein Projekt.",
+          "arabicDefinition": "مجموع النفقات المطلوبة لتنفيذ عمل أو خدمة",
+          "exampleSentence": "Vor dem Kauf berechnen wir genau alle laufenden Kosten.",
+          "exampleArabic": "قبل الشراء نحسب بدقة جميع التكاليف الجارية."
+        },
+        {
+          "id": 4609,
+          "word": "die Steuer",
+          "article": "die",
+          "targetWord": "Steuer",
+          "arabicTranslation": "الضريبة",
+          "germanDefinition": "Geld, das Bürger und Firmen für Schulen und Straßen an den Staat zahlen.",
+          "arabicDefinition": "مساهمة مالية قانونية لتمويل المرافق العامة",
+          "exampleSentence": "Auf der Rechnung wird die Mehrwertsteuer extra ausgewiesen.",
+          "exampleArabic": "في الفاتورة تُوضح ضريبة القيمة المضافة بشكل مستقل."
+        },
+        {
+          "id": 4610,
+          "word": "der Gewinn",
+          "article": "der",
+          "targetWord": "Gewinn",
+          "arabicTranslation": "الربح",
+          "germanDefinition": "Das Geld, das nach Abzug aller Kosten übrig bleibt.",
+          "arabicDefinition": "الفائض المالي المحقق بعد خصم المصاريف",
+          "exampleSentence": "Das kleine Café machte bereits im zweiten Jahr einen guten Gewinn.",
+          "exampleArabic": "المقهى الصغير حقق ربحاً جيداً منذ عامه الثاني."
+        },
+        {
+          "id": 4611,
+          "word": "investieren",
+          "article": "",
+          "targetWord": "investieren",
+          "arabicTranslation": "يستثمر",
+          "germanDefinition": "Geld oder Zeit einsetzen, um später einen Nutzen zu haben.",
+          "arabicDefinition": "توظيف المال أو الجهد لتحقيق عائد مستقبلي",
+          "exampleSentence": "In die eigene Bildung zu investieren zahlt sich immer aus.",
+          "exampleArabic": "الاستثمار في تعليمك الشخصي يؤتي ثماره دائماً."
+        },
+        {
+          "id": 4612,
+          "word": "produzieren",
+          "article": "",
+          "targetWord": "produzieren",
+          "arabicTranslation": "يُنتج / يصنّع",
+          "germanDefinition": "Waren in einer Fabrik oder Werkstatt herstellen.",
+          "arabicDefinition": "تصنيع السلع وتجهيزها للأسواق",
+          "exampleSentence": "Regionale Betriebe produzieren frische Lebensmittel ohne lange Wege.",
+          "exampleArabic": "المزارع والمصانع المحلية تنتج أغذية طازجة دون مسافات نقل طويلة."
+        },
+        {
+          "id": 4613,
+          "word": "liefern",
+          "article": "",
+          "targetWord": "liefern",
+          "arabicTranslation": "يُسلّم / يوصل البضاعة",
+          "germanDefinition": "Bestellte Waren bis zur Haustür oder ins Lager bringen.",
+          "arabicDefinition": "نقل الطلبيات وتسليمها للمشتري",
+          "exampleSentence": "Die Spedition liefert die Waren zuverlässig am Dienstagmorgen.",
+          "exampleArabic": "شركة النقل توصل البضائع بموثوقية صباح الثلاثاء."
+        },
+        {
+          "id": 4614,
+          "word": "die Herstellung",
+          "article": "die",
+          "targetWord": "Herstellung",
+          "arabicTranslation": "التصنيع / الإنتاج",
+          "germanDefinition": "Der gesamte Prozess, bis ein Produkt fertig ist.",
+          "arabicDefinition": "مراحل إعداد وصنع السلعة",
+          "exampleSentence": "Faire Bedingungen bei der Herstellung werden Kunden immer wichtiger.",
+          "exampleArabic": "الشروط العادلة أثناء التصنيع تزداد أهمية لدى العملاء."
+        },
+        {
+          "id": 4615,
+          "word": "die Lieferkette",
+          "article": "die",
+          "targetWord": "Lieferkette",
+          "arabicTranslation": "سلسلة التوريد",
+          "germanDefinition": "Alle Stationen vom Rohstoff bis zum fertigen Produkt im Laden.",
+          "arabicDefinition": "المسار اللوجستي الكامل لنقل المواد والسلع",
+          "exampleSentence": "Eine kurze Lieferkette spart Energie und Transportkosten.",
+          "exampleArabic": "سلسلة التوريد القصيرة توفر الطاقة وتكاليف النقل."
+        },
+        {
+          "id": 4616,
+          "word": "preiswert",
+          "article": "",
+          "targetWord": "preiswert",
+          "arabicTranslation": "مناسب القيمة مقابل السعر",
+          "germanDefinition": "Seinen Preis wirklich wert; gute Qualität für faires Geld.",
+          "arabicDefinition": "جودة مرضية بسعر عادل ومعقول",
+          "exampleSentence": "Das kleine Restaurant bietet ein sehr preiswertes Mittagsmenü an.",
+          "exampleArabic": "المطعم الصغير يقدم وجبة غداء بسعر ممتاز مقابل الجودة."
+        },
+        {
+          "id": 4617,
+          "word": "nachhaltig",
+          "article": "",
+          "targetWord": "nachhaltig",
+          "arabicTranslation": "مستدام اقتصادياً وبيئياً",
+          "germanDefinition": "Langlebig, reparierbar und ressourcenschonend.",
+          "arabicDefinition": "مصمم ليدوم طويلاً دون هدر للموارد",
+          "exampleSentence": "Reparierbare Geräte ermöglichen einen nachhaltigen Konsum.",
+          "exampleArabic": "الأجهزة القابلة للإصلاح تتيح استهلاكاً مستداماً."
+        },
+        {
+          "id": 4618,
+          "word": "die Gebrauchtware",
+          "article": "die",
+          "targetWord": "Gebrauchtware",
+          "arabicTranslation": "السلع المستعملة",
+          "germanDefinition": "Dinge, die schon jemand benutzt hat, aber noch gut funktionieren.",
+          "arabicDefinition": "أغراض سبق استخدامها وبحالة جيدة لإعادة البيع",
+          "exampleSentence": "Viele Studierende kaufen Bücher und Möbel gern als Gebrauchtware.",
+          "exampleArabic": "كثير من الطلاب يشترون الكتب والأثاث مستعملاً بكل سرور."
+        },
+        {
+          "id": 4619,
+          "word": "die Auswahl",
+          "article": "die",
+          "targetWord": "Auswahl",
+          "arabicTranslation": "التشكيلة / الخيارات المتاحة",
+          "germanDefinition": "Verschiedene Produkte oder Optionen zur Entscheidung.",
+          "arabicDefinition": "تنوع الأصناف الذي يتيح حرية الاختيار",
+          "exampleSentence": "Auf dem Wochenmarkt gibt es eine große Auswahl an frischem Obst.",
+          "exampleArabic": "في السوق الأسبوعي توجد تشكيلة واسعة من الفواكه الطازجة."
+        },
+        {
+          "id": 4620,
+          "word": "sich lohnen",
+          "article": "",
+          "targetWord": "lohnen",
+          "arabicTranslation": "يستحق الجهد أو المال",
+          "germanDefinition": "Einen guten Vorteil oder Gewinn bringen.",
+          "arabicDefinition": "يعود بفائدة مجزية تفوق التكلفة",
+          "exampleSentence": "Der Vergleich vor größeren Einkäufen lohnt sich fast immer.",
+          "exampleArabic": "المقارنة قبل المشتريات الكبيرة تستحق العناء دائماً تقريباً."
+        }
+      ],
+      "dialogue": {
+        "title": "Qualität statt Masse",
+        "titleArabic": "الجودة قبل الكمية",
+        "turns": [
+          {
+            "speaker": "Samira",
+            "german": "Worauf achtest du beim Einkaufen heute mehr als früher?",
+            "arabic": "على ماذا تركز عند التسوق اليوم أكثر من السابق؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Ich achte auf gute Qualität und regionale Herstellung, das lohnt sich langfristig.",
+            "arabic": "أهتم بالجودة الجيدة والإنتاج المحلي، فهذا مجدٍ على المدى الطويل.",
+            "isUserTurn": true,
+            "options": [
+              "Ich achte auf gute Qualität und regionale Herstellung, das lohnt sich langfristig.",
+              "Die Steuer isst ein Brötchen.",
+              "Mein Gewinn schläft im Bus."
+            ]
+          },
+          {
+            "speaker": "Samira",
+            "german": "Stimmt! Lässt du dich manchmal von Werbung beeinflussen?",
+            "arabic": "صحيح! هل تتأثر أحياناً بالإعلانات؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Selten, ich vergleiche als Verbraucher lieber Preise und echte Bewertungen.",
+            "arabic": "نادراً، فأنا كمستهلك أفضل مقارنة الأسعار والتقييمات الحقيقية.",
+            "isUserTurn": true,
+            "options": [
+              "Selten, ich vergleiche als Verbraucher lieber Preise und echte Bewertungen.",
+              "Die Nachfrage fährt mit dem Zug.",
+              "Wir produzieren den Montag."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 7,
+      "titleGerman": "Kultur & Integration",
+      "titleEnglish": "Intercultural Nuances",
+      "titleArabic": "الثقافة والتعايش بين الثقافات",
+      "dailySpeechPercent": 13,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4701,
+          "word": "die Vielfalt",
+          "article": "die",
+          "targetWord": "Vielfalt",
+          "arabicTranslation": "التنوع",
+          "germanDefinition": "Die bunte Mischung verschiedener Sprachen, Ideen und Kulturen.",
+          "arabicDefinition": "غنى المجتمع بتعدد الثقافات واللغات والخبرات",
+          "exampleSentence": "Kulturelle Vielfalt bereichert das Leben in jeder Großstadt.",
+          "exampleArabic": "التنوع الثقافي يثري الحياة في كل مدينة كبرى."
+        },
+        {
+          "id": 4702,
+          "word": "das Vorurteil",
+          "article": "das",
+          "targetWord": "Vorurteil",
+          "arabicTranslation": "الحكم المسبق",
+          "germanDefinition": "Eine feste Meinung über Menschen, bevor man sie wirklich kennt.",
+          "arabicDefinition": "انطباع غير موضوعي مسبق دون معرفة حقيقية",
+          "exampleSentence": "Persönliche Begegnungen helfen dabei, Vorurteile abzubauen.",
+          "exampleArabic": "اللقاءات الشخصية تساعد على إزالة الأحكام المسبقة."
+        },
+        {
+          "id": 4703,
+          "word": "das Missverständnis",
+          "article": "das",
+          "targetWord": "Missverständnis",
+          "arabicTranslation": "سوء الفهم",
+          "germanDefinition": "Wenn man ein Wort oder eine Geste anders versteht als gemeint.",
+          "arabicDefinition": "تفسير غير صحيح لكلام أو تصرف الآخر",
+          "exampleSentence": "Durch eine kurze Nachfrage lässt sich jedes Missverständnis klären.",
+          "exampleArabic": "بسؤال بسيط للاستيضاح يمكن حل أي سوء فهم."
+        },
+        {
+          "id": 4704,
+          "word": "die Gastfreundschaft",
+          "article": "die",
+          "targetWord": "Gastfreundschaft",
+          "arabicTranslation": "كرم الضيافة",
+          "germanDefinition": "Die herzliche Art, Besucher zu empfangen und zu bewirten.",
+          "arabicDefinition": "حسن استقبال الضيوف وإكرامهم بمحبة",
+          "exampleSentence": "Die marokkanische Gastfreundschaft begeistert Reisende aus aller Welt.",
+          "exampleArabic": "كرم الضيافة المغربي يبهر المسافرين من كل أنحاء العالم."
+        },
+        {
+          "id": 4705,
+          "word": "die Mentalität",
+          "article": "die",
+          "targetWord": "Mentalität",
+          "arabicTranslation": "العقلية / أسلوب التفكير",
+          "germanDefinition": "Die typische Art zu denken und im Alltag zu handeln.",
+          "arabicDefinition": "طريقة التفكير والسلوك السائدة في بيئة ثقافية",
+          "exampleSentence": "Mit der Zeit versteht man die lokale Mentalität immer besser.",
+          "exampleArabic": "مع مرور الوقت يفهم المرء العقلية المحلية بشكل أفضل."
+        },
+        {
+          "id": 4706,
+          "word": "sich anpassen",
+          "article": "",
+          "targetWord": "anpassen",
+          "arabicTranslation": "يتكيّف مع",
+          "germanDefinition": "Sich auf neue Regeln oder eine neue Umgebung einstellen.",
+          "arabicDefinition": "التأقلم بمرونة مع محيط أو ظروف جديدة",
+          "exampleSentence": "In einem neuen Land lernt man schnell, sich flexibel anzupassen.",
+          "exampleArabic": "في بلد جديد يتعلم المرء بسرعة كيف يتكيف بمرونة."
+        },
+        {
+          "id": 4707,
+          "word": "respektieren",
+          "article": "",
+          "targetWord": "respektieren",
+          "arabicTranslation": "يحترم",
+          "germanDefinition": "Die Werte, Zeit und Grenzen anderer Menschen achten.",
+          "arabicDefinition": "مراعاة مشاعر وثقافة وحقوق الآخرين",
+          "exampleSentence": "Wir respektieren verschiedene Traditionen und lernen voneinander.",
+          "exampleArabic": "نحن نحترم التقاليد المختلفة ونتعلم من بعضنا البعض."
+        },
+        {
+          "id": 4708,
+          "word": "der Austausch",
+          "article": "der",
+          "targetWord": "Austausch",
+          "arabicTranslation": "التبادل (الثقافي أو الحواري)",
+          "germanDefinition": "Ein offenes Gespräch, bei dem beide Seiten Erfahrungen teilen.",
+          "arabicDefinition": "تبادل الخبرات والأفكار بين الثقافات والأشخاص",
+          "exampleSentence": "Der tägliche Austausch mit Muttersprachlern macht das Lernen lebendig.",
+          "exampleArabic": "التبادل اليومي مع متحدثين أصليين يجعل التعلم حيوياً."
+        },
+        {
+          "id": 4709,
+          "word": "die Höflichkeit",
+          "article": "die",
+          "targetWord": "Höflichkeit",
+          "arabicTranslation": "اللباقة / الأدب",
+          "germanDefinition": "Freundliche Umgangsformen wie 'Sie', 'Bitte' und 'Danke'.",
+          "arabicDefinition": "التعامل الراقي واستخدام عبارات الاحترام",
+          "exampleSentence": "Im Berufsleben öffnet Höflichkeit viele Türen.",
+          "exampleArabic": "في الحياة المهنية تفتح اللباقة أبواباً كثيرة."
+        },
+        {
+          "id": 4710,
+          "word": "die Direktheit",
+          "article": "die",
+          "targetWord": "Direktheit",
+          "arabicTranslation": "الصراحة المباشرة",
+          "germanDefinition": "Ohne Umwege klar sagen, was man denkt oder braucht.",
+          "arabicDefinition": "التعبير الواضح والمباشر عن الفكرة أو الموقف",
+          "exampleSentence": "Die deutsche Direktheit meint selten etwas Böses, sondern spart Zeit.",
+          "exampleArabic": "الصراحة المباشرة الألمانية نادراً ما تقصد سوءاً، بل توفر الوقت."
+        },
+        {
+          "id": 4711,
+          "word": "die Muttersprache",
+          "article": "die",
+          "targetWord": "Muttersprache",
+          "arabicTranslation": "اللغة الأم",
+          "germanDefinition": "Die erste Sprache, die man als Kind zu Hause lernt.",
+          "arabicDefinition": "اللغة الأولى التي ينشأ عليها الإنسان في طفولته",
+          "exampleSentence": "Meine Muttersprache ist Arabisch, dazu spreche ich Deutsch und Französisch.",
+          "exampleArabic": "لغتي الأم هي العربية، وإلى جانبها أتحدث الألمانية والفرنسية."
+        },
+        {
+          "id": 4712,
+          "word": "die Fremdsprache",
+          "article": "die",
+          "targetWord": "Fremdsprache",
+          "arabicTranslation": "اللغة الأجنبية",
+          "germanDefinition": "Eine Sprache, die man zusätzlich in der Schule oder später lernt.",
+          "arabicDefinition": "لغة أخرى يتعلمها الإنسان بجانب لغته الأم",
+          "exampleSentence": "Jede neue Fremdsprache erweitert unseren persönlichen Horizont.",
+          "exampleArabic": "كل لغة أجنبية جديدة توسع أفقنا الشخصي."
+        },
+        {
+          "id": 4713,
+          "word": "fließend",
+          "article": "",
+          "targetWord": "fließend",
+          "arabicTranslation": "بطلاقة",
+          "germanDefinition": "Ohne lange Pausen sicher und natürlich sprechen.",
+          "arabicDefinition": "التحدث بسلاسة وثقة دون تعثر",
+          "exampleSentence": "Nach regelmäßigem Training spricht er fast fließend Deutsch.",
+          "exampleArabic": "بعد التدريب المنتظم أصبح يتحدث الألمانية بطلاقة تقريباً."
+        },
+        {
+          "id": 4714,
+          "word": "der Akzent",
+          "article": "der",
+          "targetWord": "Akzent",
+          "arabicTranslation": "اللكنة / النبرة",
+          "germanDefinition": "Die besondere Klangfärbung beim Sprechen einer Fremdsprache.",
+          "arabicDefinition": "الطريقة الصوتية المميزة عند نطق لغة مكتسبة",
+          "exampleSentence": "Ein leichter Akzent ist ganz normal, wichtig ist klare Verständlichkeit.",
+          "exampleArabic": "اللكنة الخفيفة طبيعية تماماً، المهم هو وضوح الفهم."
+        },
+        {
+          "id": 4715,
+          "word": "die Heimat",
+          "article": "die",
+          "targetWord": "Heimat",
+          "arabicTranslation": "الوطن / الموطن",
+          "germanDefinition": "Der Ort oder das Land, dem man sich besonders verbunden fühlt.",
+          "arabicDefinition": "المكان الذي ينتمي إليه القلب وتعيش فيه الجذور",
+          "exampleSentence": "Man kann auch an zwei Orten gleichzeitig ein Stück Heimat finden.",
+          "exampleArabic": "يمكن للمرء أن يجد جزءاً من الوطن في مكانين معاً."
+        },
+        {
+          "id": 4716,
+          "word": "die Perspektive",
+          "article": "die",
+          "targetWord": "Perspektive",
+          "arabicTranslation": "زاوية النظر / الأفق المستقبلي",
+          "germanDefinition": "Der Blickwinkel, aus dem man eine Situation betrachtet.",
+          "arabicDefinition": "المنظور الذي نفهم من خلاله الأمور أو التوقعات المستقبلية",
+          "exampleSentence": "Ein Gespräch zeigt uns oft eine ganz neue Perspektive.",
+          "exampleArabic": "الحوار يكشف لنا غالباً زاوية نظر جديدة تماماً."
+        },
+        {
+          "id": 4717,
+          "word": "verbinden",
+          "article": "",
+          "targetWord": "verbinden",
+          "arabicTranslation": "يربط / يجمع بين",
+          "germanDefinition": "Gemeinsamkeiten schaffen zwischen Menschen oder Ideen.",
+          "arabicDefinition": "بناء جسور التواصل والتلاقي بين الناس",
+          "exampleSentence": "Kochen und gemeinsame Musik verbinden Kulturen auf natürliche Weise.",
+          "exampleArabic": "الطبخ والموسيقى المشتركة يربطان بين الثقافات بشكل طبيعي."
+        },
+        {
+          "id": 4718,
+          "word": "neugierig",
+          "article": "",
+          "targetWord": "neugierig",
+          "arabicTranslation": "فضولي (بإيجابية) / محب للاستطلاع",
+          "germanDefinition": "Offen und interessiert daran, Neues kennenzulernen.",
+          "arabicDefinition": "يتوق لاكتشاف المعارف والثقافات الجديدة",
+          "exampleSentence": "Wer neugierig bleibt, lernt sein ganzes Leben lang.",
+          "exampleArabic": "من يبقى شغوفاً بالمعرفة يتعلم طوال حياته."
+        },
+        {
+          "id": 4719,
+          "word": "wertschätzen",
+          "article": "",
+          "targetWord": "wertschätzen",
+          "arabicTranslation": "يقدّر / يثمّن",
+          "germanDefinition": "Den besonderen Wert eines Menschen oder einer Geste anerkennen.",
+          "arabicDefinition": "الاعتراف بقيمة جهود الآخرين وإكرامها",
+          "exampleSentence": "Ich wertschätze jede freundliche Korrektur beim Deutschsprechen.",
+          "exampleArabic": "أقدّر كل تصحيح لطيف أثناء تحدثي بالألمانية."
+        },
+        {
+          "id": 4720,
+          "word": "offen",
+          "article": "",
+          "targetWord": "offen",
+          "arabicTranslation": "منفتح / صريح",
+          "germanDefinition": "Bereit für neue Begegnungen und ehrliche Gespräche.",
+          "arabicDefinition": "مستعد لاستقبال الآخرين والحوار بتفتح",
+          "exampleSentence": "Bleib offen für neue Erfahrungen im Kurs und im Beruf.",
+          "exampleArabic": "ابقَ منفتحاً على التجارب الجديدة في الدورة وفي العمل."
+        }
+      ],
+      "dialogue": {
+        "title": "Kulturen verstehen",
+        "titleArabic": "فهم الثقافات",
+        "turns": [
+          {
+            "speaker": "Paul",
+            "german": "Was hat dich an der deutschen Alltagskultur am meisten überrascht?",
+            "arabic": "ما الذي أدهشك أكثر في الثقافة اليومية الألمانية؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Am Anfang fand ich die Direktheit ungewohnt, heute schätze ich ihre Klarheit.",
+            "arabic": "في البداية وجدت الصراحة المباشرة غير معتادة، واليوم أقدّر وضوحها.",
+            "isUserTurn": true,
+            "options": [
+              "Am Anfang fand ich die Direktheit ungewohnt, heute schätze ich ihre Klarheit.",
+              "Die Vielfalt wohnt in der Küche.",
+              "Mein Akzent hat zwölf Minuten Verspätung."
+            ]
+          },
+          {
+            "speaker": "Paul",
+            "german": "Und was schätzt du besonders am kulturellen Austausch hier im Kurs?",
+            "arabic": "وما الذي تقدّره بشكل خاص في التبادل الثقافي هنا في الصف؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Wir bauen Vorurteile ab, lernen voneinander und respektieren unsere Vielfalt.",
+            "arabic": "نزيل الأحكام المسبقة، ونتعلم من بعضنا ونحترم تنوعنا.",
+            "isUserTurn": true,
+            "options": [
+              "Wir bauen Vorurteile ab, lernen voneinander und respektieren unsere Vielfalt.",
+              "Die Heimat schläft auf Gleis eins.",
+              "Ich bestelle ein Missverständnis."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "unitNumber": 8,
+      "titleGerman": "Diskussion & Struktur",
+      "titleEnglish": "Debate & Connectors",
+      "titleArabic": "المناقشة والروابط المنطقية",
+      "dailySpeechPercent": 13,
+      "tag": "Type & Speak",
+      "words": [
+        {
+          "id": 4801,
+          "word": "allerdings",
+          "article": "",
+          "targetWord": "allerdings",
+          "arabicTranslation": "غير أن / إلا أن",
+          "germanDefinition": "Zeigt eine wichtige Einschränkung oder einen leichten Gegensatz.",
+          "arabicDefinition": "أداة استدراك توضح قيداً أو ملاحظة مقابلة",
+          "exampleSentence": "Der Kurs ist intensiv, allerdings macht er großen Spaß.",
+          "exampleArabic": "الدورة مكثفة، إلا أنها ممتعة للغاية."
+        },
+        {
+          "id": 4802,
+          "word": "außerdem",
+          "article": "",
+          "targetWord": "außerdem",
+          "arabicTranslation": "بالإضافة إلى ذلك",
+          "germanDefinition": "Fügt ein weiteres Argument oder eine Zusatzinformation hinzu.",
+          "arabicDefinition": "رابط لإضافة نقطة جديدة تدعم الفكرة",
+          "exampleSentence": "Das Hotel liegt zentral, außerdem ist das Frühstück inklusive.",
+          "exampleArabic": "الفندق يقع في المركز، وبالإضافة إلى ذلك فالإفطار مشمول."
+        },
+        {
+          "id": 4803,
+          "word": "folglich",
+          "article": "",
+          "targetWord": "folglich",
+          "arabicTranslation": "وبالتالي / ومن ثمّ",
+          "germanDefinition": "Nennt die logische Konsequenz aus dem vorherigen Satz.",
+          "arabicDefinition": "أداة ربط تدل على النتيجة المنطقية المباشرة",
+          "exampleSentence": "Die Bahn hatte Verspätung, folglich kam ich zehn Minuten später an.",
+          "exampleArabic": "تأخر القطار، وبالتالي وصلت متأخراً عشر دقائق."
+        },
+        {
+          "id": 4804,
+          "word": "hingegen",
+          "article": "",
+          "targetWord": "hingegen",
+          "arabicTranslation": "في المقابل / على العكس",
+          "germanDefinition": "Stellt zwei Fakten oder Meinungen direkt gegenüber.",
+          "arabicDefinition": "رابط للمقارنة وإبراز الاختلاف بين طرفين",
+          "exampleSentence": "Im Sommer reisen viele ans Meer, im Winter hingegen in die Berge.",
+          "exampleArabic": "في الصيف يسافر كثيرون إلى البحر، وفي الشتاء في المقابل إلى الجبال."
+        },
+        {
+          "id": 4805,
+          "word": "dennoch",
+          "article": "",
+          "targetWord": "dennoch",
+          "arabicTranslation": "ورغم ذلك",
+          "germanDefinition": "Etwas geschieht trotz eines klaren Hindernisses.",
+          "arabicDefinition": "أداة ربط تفيد الإصرار والاستمرار رغم الصعوبة",
+          "exampleSentence": "Die Aufgabe war anspruchsvoll, dennoch haben alle sie gelöst.",
+          "exampleArabic": "المهمة كانت صعبة، ورغم ذلك حلها الجميع."
+        },
+        {
+          "id": 4806,
+          "word": "indem",
+          "article": "",
+          "targetWord": "indem",
+          "arabicTranslation": "من خلال / عن طريق",
+          "germanDefinition": "Erklärt die genaue Methode, wie man ein Ziel erreicht.",
+          "arabicDefinition": "رابط يوضح الوسيلة أو الطريقة التي يتم بها الفعل",
+          "exampleSentence": "Man lernt am schnellsten, indem man jeden Tag laut spricht.",
+          "exampleArabic": "يتعلم المرء بأسرع ما يمكن من خلال التحدث بصوت عالٍ كل يوم."
+        },
+        {
+          "id": 4807,
+          "word": "sofern",
+          "article": "",
+          "targetWord": "sofern",
+          "arabicTranslation": "بشرط أن / طالما أن",
+          "germanDefinition": "Nennt eine klare Bedingung für eine Handlung.",
+          "arabicDefinition": "أداة شرط تعني توقف الأمر على تحقق شرط معين",
+          "exampleSentence": "Wir fahren morgen los, sofern das Wetter stabil bleibt.",
+          "exampleArabic": "سننطلق غداً بشرط أن يبقى الطقس مستقراً."
+        },
+        {
+          "id": 4808,
+          "word": "während",
+          "article": "",
+          "targetWord": "während",
+          "arabicTranslation": "بينما / أثناء",
+          "germanDefinition": "Zeigt zwei gleichzeitige Vorgänge oder einen Gegensatz.",
+          "arabicDefinition": "رابط يدل على التزامن أو المقابلة بين حدثين",
+          "exampleSentence": "Während ich koche, hört mein Bruder einen deutschen Podcast.",
+          "exampleArabic": "بينما أطبخ، يستمع أخي إلى بودكاست ألماني."
+        },
+        {
+          "id": 4809,
+          "word": "sowohl",
+          "article": "",
+          "targetWord": "sowohl",
+          "arabicTranslation": "كلا من ... و ...",
+          "germanDefinition": "Verbindet zwei Dinge gleichwertig mit 'als auch'.",
+          "arabicDefinition": "أداة ربط للجمع والتأكيد على شمول أمرين معاً",
+          "exampleSentence": "Wir üben sowohl das genaue Hören als auch das freie Sprechen.",
+          "exampleArabic": "نتدرب على كلٍ من الاستماع الدقيق والتحدث الحر."
+        },
+        {
+          "id": 4810,
+          "word": "entweder",
+          "article": "",
+          "targetWord": "entweder",
+          "arabicTranslation": "إما ... أو ...",
+          "germanDefinition": "Zeigt zwei klare Alternativen in Verbindung mit 'oder'.",
+          "arabicDefinition": "أداة تخيير بين خيارين محددين",
+          "exampleSentence": "Entweder nehmen wir die Bahn um acht oder wir fahren mit dem Bus.",
+          "exampleArabic": "إما أن نستقل القطار في الثامنة أو نذهب بالحافلة."
+        },
+        {
+          "id": 4811,
+          "word": "weder",
+          "article": "",
+          "targetWord": "weder",
+          "arabicTranslation": "لا ... ولا ...",
+          "germanDefinition": "Verneint zwei Dinge gleichzeitig mit 'noch'.",
+          "arabicDefinition": "أداة نفي مزدوج تستبعد الخيارين معاً",
+          "exampleSentence": "In meinem Kaffee möchte ich weder Zucker noch Milch.",
+          "exampleArabic": "في قهوتي لا أريد لا سكراً ولا حليباً."
+        },
+        {
+          "id": 4812,
+          "word": "die Schlussfolgerung",
+          "article": "die",
+          "targetWord": "Schlussfolgerung",
+          "arabicTranslation": "الاستنتاج / الخلاصة",
+          "germanDefinition": "Das logische Ergebnis am Ende einer Argumentation.",
+          "arabicDefinition": "النتيجة النهائية التي نخلص إليها بعد عرض الأدلة",
+          "exampleSentence": "Meine Schlussfolgerung lautet, dass Qualität vor Tempo geht.",
+          "exampleArabic": "استنتاجي هو أن الجودة تأتي قبل السرعة."
+        },
+        {
+          "id": 4813,
+          "word": "betonen",
+          "article": "",
+          "targetWord": "betonen",
+          "arabicTranslation": "يؤكد على / يشدد على",
+          "germanDefinition": "Einen wichtigen Punkt im Gespräch besonders hervorheben.",
+          "arabicDefinition": "إبراز فكرة محورية والتأكيد على أهميتها",
+          "exampleSentence": "Ich möchte betonen, wie wertvoll tägliche Wiederholung ist.",
+          "exampleArabic": "أود أن أؤكد كم هو قيّم التكرار اليومي."
+        },
+        {
+          "id": 4814,
+          "word": "ergänzen",
+          "article": "",
+          "targetWord": "ergänzen",
+          "arabicTranslation": "يضيف / يكمل الفكرة",
+          "germanDefinition": "Etwas Fehlendes oder Passendes hinzufügen.",
+          "arabicDefinition": "استكمال الحديث بإضافة معلومة متممة",
+          "exampleSentence": "Darf ich zu diesem Thema noch einen kurzen Punkt ergänzen?",
+          "exampleArabic": "هل يسمح لي بإضافة نقطة قصيرة أخرى حول هذا الموضوع؟"
+        },
+        {
+          "id": 4815,
+          "word": "widersprechen",
+          "article": "",
+          "targetWord": "widersprechen",
+          "arabicTranslation": "يعارض / يختلف في الرأي",
+          "germanDefinition": "Höflich sagen, dass man eine andere Ansicht vertritt.",
+          "arabicDefinition": "التعبير عن رأي مخالف بأسلوب مهذب",
+          "exampleSentence": "In diesem einen Punkt muss ich Ihnen freundlich widersprechen.",
+          "exampleArabic": "في هذه النقطة الواحدة عليَّ أن أخالفك الرأي بلطف."
+        },
+        {
+          "id": 4816,
+          "word": "verdeutlichen",
+          "article": "",
+          "targetWord": "verdeutlichen",
+          "arabicTranslation": "يجلي / يوضّح بمثال",
+          "germanDefinition": "Einen Gedanken durch ein konkretes Beispiel klarer machen.",
+          "arabicDefinition": "تقريب المعنى عبر الشرح والأمثلة الحية",
+          "exampleSentence": "Ein praktisches Beispiel hilft, diese Regel zu verdeutlichen.",
+          "exampleArabic": "مثال عملي يساعد على توضيح هذه القاعدة."
+        },
+        {
+          "id": 4817,
+          "word": "beziehen auf",
+          "article": "",
+          "targetWord": "beziehen",
+          "arabicTranslation": "يشير إلى / يستند إلى",
+          "germanDefinition": "Anknüpfen an das, was zuvor gesagt wurde.",
+          "arabicDefinition": "الربط بما سبق ذكره في النقاش أو النص",
+          "exampleSentence": "Ich beziehe mich auf Ihren interessanten Vorschlag vom Anfang.",
+          "exampleArabic": "أشير إلى اقتراحك المثير للاهتمام في البداية."
+        },
+        {
+          "id": 4818,
+          "word": "die Übersicht",
+          "article": "die",
+          "targetWord": "Übersicht",
+          "arabicTranslation": "النظرة الشاملة / الملخص المنظم",
+          "germanDefinition": "Eine klare Darstellung, um ein Thema schnell zu erfassen.",
+          "arabicDefinition": "عرض منظم يعطي صورة واضحة وسريعة عن المحتوى",
+          "exampleSentence": "Zu Beginn gebe ich eine kurze Übersicht über drei Hauptpunkte.",
+          "exampleArabic": "في البداية أقدم نظرة شاملة قصيرة عن ثلاث نقاط رئيسية."
+        },
+        {
+          "id": 4819,
+          "word": "zusammenhängend",
+          "article": "",
+          "targetWord": "zusammenhängend",
+          "arabicTranslation": "مترابط / متماسك",
+          "germanDefinition": "Logisch verbunden, ohne Brüche im Text.",
+          "arabicDefinition": "تسلسل متناسق في الأفكار والجمل",
+          "exampleSentence": "Gute Konnektoren machen deine Sätze flüssig und zusammenhängend.",
+          "exampleArabic": "أدوات الربط الجيدة تجعل جملك سلسة ومترابطة."
+        },
+        {
+          "id": 4820,
+          "word": "abschließend",
+          "article": "",
+          "targetWord": "abschließend",
+          "arabicTranslation": "ختاماً / في الختام",
+          "germanDefinition": "Am Ende eines Vortrags oder einer Diskussion.",
+          "arabicDefinition": "عبارة تُستخدم لتقديم الكلمة الأخيرة",
+          "exampleSentence": "Abschließend lässt sich sagen, dass Übung den Meister macht.",
+          "exampleArabic": "ختاماً يمكن القول إن التدريب المستمر يصنع الإتقان."
+        }
+      ],
+      "dialogue": {
+        "title": "Strukturiert argumentieren",
+        "titleArabic": "بناء حجة منظمة",
+        "turns": [
+          {
+            "speaker": "Moderatorin",
+            "german": "Wie kann man ein kurzes Gespräch im Beruf möglichst klar strukturieren?",
+            "arabic": "كيف يمكن تنظيم حديث قصير في العمل بأكبر قدر من الوضوح؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Indem man zuerst eine kurze Übersicht gibt und dann konkrete Beispiele nennt.",
+            "arabic": "من خلال إعطاء نظرة عامة أولاً ثم ذكر أمثلة ملموسة.",
+            "isUserTurn": true,
+            "options": [
+              "Indem man zuerst eine kurze Übersicht gibt und dann konkrete Beispiele nennt.",
+              "Weder mein Kaffee noch mein Zug spricht.",
+              "Die Schlussfolgerung isst einen Apfel."
+            ]
+          },
+          {
+            "speaker": "Moderatorin",
+            "german": "Und was hilft, wenn jemand einen wichtigen Einwand ergänzt?",
+            "arabic": "وما الذي يساعد إذا أضاف شخص اعتراضاً مهماً؟",
+            "isUserTurn": false,
+            "options": []
+          },
+          {
+            "speaker": "Du",
+            "german": "Man sollte ruhig darauf eingehen, wichtige Punkte betonen und abschließend zusammenfassen.",
+            "arabic": "ينبغي التفاعل معه بهدوء والتأكيد على النقاط المهمة ثم التلخيص ختاماً.",
+            "isUserTurn": true,
+            "options": [
+              "Man sollte ruhig darauf eingehen, wichtige Punkte betonen und abschließend zusammenfassen.",
+              "Hingegen wohnt die Uhr im Garten.",
+              "Sofern mein Buch Auto fährt."
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

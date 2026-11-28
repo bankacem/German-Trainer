@@ -1,0 +1,143 @@
+{
+  "entities": {
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "Stores a German learner's profile metadata, XP, daily streak, completed curriculum word IDs, completed units count, and quiz statistics.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID matching request.auth.uid"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Learner display name from Google profile or default name"
+        },
+        "email": {
+          "type": "string",
+          "description": "Optional Google account email (restricted to owner reads)"
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Optional Google profile photo URL"
+        },
+        "xp": {
+          "type": "integer",
+          "description": "Total accumulated experience points"
+        },
+        "streakDays": {
+          "type": "integer",
+          "description": "Consecutive active learning days"
+        },
+        "lastActiveDate": {
+          "type": "string",
+          "description": "Last active calendar date in YYYY-MM-DD format"
+        },
+        "completedWordIds": {
+          "type": "array",
+          "description": "Bounded list of completed curriculum word IDs"
+        },
+        "completedUnitsCount": {
+          "type": "integer",
+          "description": "Number of fully completed curriculum units"
+        },
+        "totalQuizzesTaken": {
+          "type": "integer",
+          "description": "Total completed practice quizzes"
+        },
+        "bestQuizScore": {
+          "type": "integer",
+          "description": "Highest quiz score out of 10"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Document creation server timestamp (FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update server timestamp (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "xp",
+        "streakDays",
+        "lastActiveDate",
+        "completedWordIds",
+        "completedUnitsCount",
+        "totalQuizzesTaken",
+        "bestQuizScore",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PrivateDailySentence": {
+      "title": "PrivateDailySentence",
+      "description": "Owner-exclusive daily German practice sentence with Arabic translation, focus phrase, stable completion ID, and order index.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Owner Firebase UID matching request.auth.uid"
+        },
+        "germanText": {
+          "type": "string",
+          "description": "Full German sentence to practice"
+        },
+        "arabicTranslation": {
+          "type": "string",
+          "description": "Arabic translation for the sentence"
+        },
+        "focusWord": {
+          "type": "string",
+          "description": "Key German phrase practiced in Step 1"
+        },
+        "stableWordId": {
+          "type": "integer",
+          "description": "Unique completion ID in the reserved 900001..999999 range"
+        },
+        "orderIndex": {
+          "type": "integer",
+          "description": "Display ordering index in My Daily List"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Document creation server timestamp (FieldValue.serverTimestamp())"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Last update server timestamp (FieldValue.serverTimestamp())"
+        }
+      },
+      "required": [
+        "userId",
+        "germanText",
+        "arabicTranslation",
+        "focusWord",
+        "stableWordId",
+        "orderIndex",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProgress"
+      },
+      "description": "Owner-only user learning profile and progress synced across devices."
+    },
+    "/users/{userId}/privateDailySentences/{sentenceId}": {
+      "schema": {
+        "$ref": "#/entities/PrivateDailySentence"
+      },
+      "description": "Private daily German sentences accessible exclusively by the verified owner Google account (dhaichione@gmail.com)."
+    }
+  }
+}
