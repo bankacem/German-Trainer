@@ -16,16 +16,12 @@
 -keepattributes SourceFile,LineNumberTable
 -renamesourcefileattribute SourceFile
 
-# Preserve Kotlin metadata and runtime annotations required by Moshi KotlinJsonAdapterFactory & Room
+# Keep R8 shrinking & resource shrinking enabled while skipping slow whole-program optimization passes (prevents publish 504 timeouts)
+-dontoptimize
+
+# Preserve Kotlin metadata and runtime annotations required by Room & Firebase
 -keepattributes RuntimeVisibleAnnotations,RuntimeVisibleParameterAnnotations,Signature,InnerClasses,EnclosingMethod
 -keep class kotlin.Metadata { *; }
-
-# Moshi reflection DTOs and adapters
--keep class com.squareup.moshi.** { *; }
--keep class com.example.data.CurriculumLoader$* { *; }
--keepclassmembers class com.example.data.CurriculumLoader$* { *; }
--keep class com.example.ai.LukasResponseParser$* { *; }
--keepclassmembers class com.example.ai.LukasResponseParser$* { *; }
 
 # Firebase Firestore @Keep / @IgnoreExtraProperties models and remote repositories
 -keep class com.example.data.remote.** { *; }
@@ -42,7 +38,13 @@
 # Vosk & JNA native bindings
 -keep class org.vosk.** { *; }
 -keep class com.sun.jna.** { *; }
+-keepclassmembers class com.sun.jna.** { *; }
+-keep class * extends com.sun.jna.Structure { *; }
 -keepclassmembers class * extends com.sun.jna.Structure { *; }
+-keep class * extends com.sun.jna.PointerType { *; }
+-keepclassmembers class * extends com.sun.jna.PointerType { *; }
+-keep class * extends com.sun.jna.Callback { *; }
+-keepclassmembers class * extends com.sun.jna.Callback { *; }
 -dontwarn com.sun.jna.**
 -dontwarn org.vosk.**
 -dontwarn java.awt.**

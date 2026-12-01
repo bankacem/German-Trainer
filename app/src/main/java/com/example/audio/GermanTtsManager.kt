@@ -15,6 +15,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import java.io.File
 import java.io.FileInputStream
+import java.io.FileOutputStream
+import java.io.RandomAccessFile
 import java.util.Locale
 import java.util.UUID
 import java.util.concurrent.atomic.AtomicLong
@@ -67,6 +69,12 @@ class GermanTtsManager(private val context: Context) {
     private var localTtsReady = false
     private var localTtsInitializing = false
     private var pendingLocalSpeech: Pair<String, Float>? = null
+
+    @Volatile
+    var packStateProvider: (() -> PackDownloadState)? = null
+
+    @Volatile
+    var onRequestAudioPackDownload: (() -> Unit)? = null
 
     private val prefs by lazy {
         appContext.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
@@ -149,8 +157,9 @@ class GermanTtsManager(private val context: Context) {
 
             val key = bundledAssetKey(speechText)
 
-            // 1) Bundled single-file pre-recorded studio audio pack (.pak)
-            val packSlice = getPackIndex()[key]
+            // 1) Bundled or downloaded single-file studio audio pack (.pak)
+            val currentIndex = getPackIndex()
+            val packSlice = currentIndex[key]
             if (packSlice != null) {
                 playBundledPackSlice(key, packSlice.first, packSlice.second, targetRate)
                 return
@@ -170,7 +179,31 @@ class GermanTtsManager(private val context: Context) {
                 return
             }
 
-            // 3) Free on-device Android TextToSpeech (de-DE) fallback for dynamic custom/chat texts
+            // 3) Do NOT silently fall back to robotic phone TTS if the Seraphina offline pack isn't ready yet
+            if (currentIndex.isEmpty()) {
+                stopPlaybackEngines()
+                _isSpeaking.value = false
+                when (val packState = packStateProvider?.invoke()) {
+                    is PackDownloadState.Downloading -> {
+                        _audioError.value =
+                            "جاري تحميل الصوت النسائي الاحترافي (${packState.progressPercent}%)... انتظر لحظة."
+                    }
+                    is PackDownloadState.NeedsDownload,
+                    is PackDownloadState.Error -> {
+                        onRequestAudioPackDownload?.invoke()
+                        _audioError.value =
+                            "جاري تحميل الصوت النسائي الاحترافي (22 MB) لأول مرة... تحقق من الإنترنت."
+                    }
+                    else -> {
+                        onRequestAudioPackDownload?.invoke()
+                        _audioError.value =
+                            "حزمة الصوت الاحترافي قيد التجهيز، يرجى الانتظار قليلاً."
+                    }
+                }
+                return
+            }
+
+            // 4) Free on-device Android TextToSpeech (de-DE) ONLY for dynamic custom/chat texts once studio pack is ready
             speakWithLocalAndroidTts(speechText, targetRate)
         } catch (t: Throwable) {
             _isSynthesizing.value = false
@@ -265,24 +298,22 @@ class GermanTtsManager(private val context: Context) {
     ) {
         stopPlaybackEngines()
         val localPak = localPackPakFile()
-        if (hasValidDownloadedAudioPack() && offset + length <= localPak.length()) {
+        if (hasValidDownloadedAudioPack() && offset >= 0L && length > 0L && offset + length <= localPak.length()) {
             try {
-                val player = MediaPlayer().apply {
-                    setAudioAttributes(
-                        AudioAttributes.Builder()
-                            .setUsage(AudioAttributes.USAGE_MEDIA)
-                            .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
-                            .build()
-                    )
-                    FileInputStream(localPak).use { fis ->
-                        setDataSource(fis.fd, offset, length)
+                val clipFile = File(appContext.cacheDir, "clip_$key.ogg")
+                val ready = if (clipFile.isFile && clipFile.length() == length && hasOggHeader(clipFile)) {
+                    true
+                } else {
+                    extractPackSliceToFile(localPak, offset, length, clipFile).also { ok ->
+                        if (ok) trimClipCacheIfNeeded()
                     }
                 }
-                startConfiguredPlayer(player, rate)
-                return
+                if (ready) {
+                    playAudioFile(clipFile, rate)
+                    return
+                }
             } catch (localErr: Throwable) {
-                Log.w(TAG, "Local pack slice failed for '$key', checking fallback: ${localErr.message}")
-                releaseMediaPlayer()
+                Log.w(TAG, "Local pack slice extraction failed for '$key': ${localErr.message}")
             }
         }
 
@@ -333,8 +364,23 @@ class GermanTtsManager(private val context: Context) {
             } catch (t: Throwable) {
                 Log.e(TAG, "Failed playing pack audio '$key': ${t.message}", t)
                 _isSpeaking.value = false
+                _audioError.value = "تعذر تشغيل المقطع الصوتي."
                 releaseMediaPlayer()
             }
+        }
+    }
+
+    private fun trimClipCacheIfNeeded() {
+        try {
+            val clips = appContext.cacheDir.listFiles { _, name ->
+                name.startsWith("clip_") && name.endsWith(".ogg")
+            } ?: return
+            if (clips.size > 600) {
+                clips.sortedBy { it.lastModified() }
+                    .take(clips.size - 450)
+                    .forEach { it.delete() }
+            }
+        } catch (_: Throwable) {
         }
     }
 
@@ -653,5 +699,65 @@ class GermanTtsManager(private val context: Context) {
             text.trim()
         }
         return trimmed.replace(Regex("\\s+"), " ")
+    }
+
+    companion object {
+        private const val MAX_CLIP_BYTES = 5_000_000L
+
+        internal fun hasOggHeader(file: File): Boolean {
+            if (!file.isFile || file.length() < 4L) return false
+            return try {
+                FileInputStream(file).use { fis ->
+                    val hdr = ByteArray(4)
+                    fis.read(hdr) == 4 &&
+                        hdr[0] == 'O'.code.toByte() &&
+                        hdr[1] == 'g'.code.toByte() &&
+                        hdr[2] == 'g'.code.toByte() &&
+                        hdr[3] == 'S'.code.toByte()
+                }
+            } catch (_: Throwable) {
+                false
+            }
+        }
+
+        internal fun extractPackSliceToFile(
+            pakFile: File,
+            offset: Long,
+            length: Long,
+            destFile: File
+        ): Boolean {
+            if (!pakFile.isFile || offset < 0L || length !in 4L..MAX_CLIP_BYTES) return false
+            if (offset + length > pakFile.length()) return false
+            val byteLength = length.toInt()
+            val bytes = ByteArray(byteLength)
+            RandomAccessFile(pakFile, "r").use { raf ->
+                raf.seek(offset)
+                raf.readFully(bytes)
+            }
+            if (bytes[0] != 'O'.code.toByte() ||
+                bytes[1] != 'g'.code.toByte() ||
+                bytes[2] != 'g'.code.toByte() ||
+                bytes[3] != 'S'.code.toByte()
+            ) {
+                return false
+            }
+            destFile.parentFile?.mkdirs()
+            val tmp = File(destFile.parentFile, "${destFile.name}.${System.nanoTime()}.tmp")
+            return try {
+                FileOutputStream(tmp).use { out ->
+                    out.write(bytes)
+                    out.flush()
+                }
+                if (destFile.exists()) destFile.delete()
+                if (!tmp.renameTo(destFile)) {
+                    tmp.copyTo(destFile, overwrite = true)
+                    tmp.delete()
+                }
+                destFile.isFile && destFile.length() == length
+            } catch (_: Throwable) {
+                tmp.delete()
+                false
+            }
+        }
     }
 }

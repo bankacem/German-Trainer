@@ -214,6 +214,7 @@ fun GermanTrainerRoot(viewModel: MainViewModel) {
     }
 
     val activeUser = firebaseUser
+    val rootPackState by viewModel.offlinePackState.collectAsStateWithLifecycle()
     if (activeUser == null && !isGuestSession) {
         AuthScreen(
             onGoogleSignInSuccess = {
@@ -225,6 +226,12 @@ fun GermanTrainerRoot(viewModel: MainViewModel) {
             },
             onContinueAsGuest = {
                 viewModel.enterGuestMode()
+            },
+            topBanner = {
+                OfflinePackDownloadBanner(
+                    state = rootPackState,
+                    onRetry = { viewModel.retryOfflinePackDownload() }
+                )
             }
         )
     } else {
@@ -380,6 +387,7 @@ fun GermanTrainerApp(
     val showAddDialog by viewModel.showAddWordDialog.collectAsStateWithLifecycle()
     val showAddSentenceDialog by viewModel.showAddSentenceDialog.collectAsStateWithLifecycle()
     val offlinePackState by viewModel.offlinePackState.collectAsStateWithLifecycle()
+    val audioError by viewModel.audioError.collectAsStateWithLifecycle()
 
     BoxWithConstraints(
         modifier = Modifier
@@ -464,6 +472,12 @@ fun GermanTrainerApp(
                                 state = offlinePackState,
                                 onRetry = { viewModel.retryOfflinePackDownload() }
                             )
+                            if (!isLessonFlowActive && !audioError.isNullOrBlank()) {
+                                AudioStatusNoticeBanner(
+                                    message = audioError!!,
+                                    onDismiss = { viewModel.clearAudioError() }
+                                )
+                            }
 
                             Box(modifier = Modifier.weight(1f)) {
                                 TabContentSwitch(
@@ -593,6 +607,12 @@ fun GermanTrainerApp(
                         state = offlinePackState,
                         onRetry = { viewModel.retryOfflinePackDownload() }
                     )
+                    if (!isLessonFlowActive && !audioError.isNullOrBlank()) {
+                        AudioStatusNoticeBanner(
+                            message = audioError!!,
+                            onDismiss = { viewModel.clearAudioError() }
+                        )
+                    }
 
                     Box(modifier = Modifier.weight(1f)) {
                         TabContentSwitch(
@@ -989,6 +1009,56 @@ private fun OfflinePackDownloadBanner(
                         )
                     }
                 }
+            }
+        }
+    }
+}
+
+@Composable
+private fun AudioStatusNoticeBanner(
+    message: String,
+    onDismiss: () -> Unit
+) {
+    Surface(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 16.dp, vertical = 4.dp)
+            .testTag("audio_status_notice_banner"),
+        shape = RoundedCornerShape(12.dp),
+        color = CatlanguBlueLight
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 12.dp, vertical = 6.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            Icon(
+                imageVector = Icons.Filled.CloudDownload,
+                contentDescription = "Audio status",
+                tint = CatlanguBlue,
+                modifier = Modifier.size(18.dp)
+            )
+            Text(
+                text = message,
+                color = SlateTextPrimary,
+                fontSize = 12.sp,
+                fontWeight = FontWeight.SemiBold,
+                modifier = Modifier.weight(1f),
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis
+            )
+            TextButton(
+                onClick = onDismiss,
+                modifier = Modifier.heightIn(min = 48.dp)
+            ) {
+                Text(
+                    text = "إخفاء",
+                    color = CatlanguBlue,
+                    fontWeight = FontWeight.Bold,
+                    fontSize = 12.sp
+                )
             }
         }
     }

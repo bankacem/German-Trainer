@@ -107,6 +107,7 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     val ttsManager = GermanTtsManager(application)
     private val offlineAssetPackManager = OfflineAssetPackManager(application) {
         ttsManager.reloadPackIndex()
+        ttsManager.clearAudioError()
     }
     val offlinePackState: StateFlow<PackDownloadState> = offlineAssetPackManager.state
 
@@ -449,6 +450,8 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
             }
         }
 
+        ttsManager.packStateProvider = { offlineAssetPackManager.state.value }
+        ttsManager.onRequestAudioPackDownload = { retryOfflinePackDownload() }
         ensureOfflinePacks()
     }
 

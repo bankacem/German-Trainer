@@ -1,8 +1,8 @@
 package com.example.data
 
 import android.content.Context
-import com.squareup.moshi.Moshi
-import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
+import com.squareup.moshi.JsonReader
+import okio.Buffer
 
 enum class CefrLevel(val code: String, val isLocked: Boolean, val subtitle: String) {
     A1("A1", false, "Beginner Basics • المستوى التأسيسي"),
@@ -98,45 +98,228 @@ object CurriculumLoader {
         }
     }
 
-    private data class JsonUnitsRoot(val units: List<JsonUnitDto> = emptyList())
-    private data class JsonUnitDto(
-        val unitNumber: Int = 1,
-        val titleGerman: String = "",
-        val titleEnglish: String = "",
-        val titleArabic: String = "",
-        val dailySpeechPercent: Int = 0,
-        val tag: String = "Type & Speak",
-        val words: List<JsonWordDto> = emptyList(),
-        val dialogue: JsonDialogueDto? = null
-    )
-    private data class JsonWordDto(
-        val id: Int = 0,
-        val word: String = "",
-        val article: String = "",
-        val targetWord: String = "",
-        val arabicTranslation: String = "",
-        val germanDefinition: String = "",
-        val arabicDefinition: String = "",
-        val exampleSentence: String = "",
-        val exampleArabic: String = ""
-    )
-    private data class JsonDialogueDto(
-        val title: String = "",
-        val titleArabic: String = "",
-        val turns: List<JsonTurnDto> = emptyList()
-    )
-    private data class JsonTurnDto(
-        val speaker: String = "",
-        val german: String = "",
-        val arabic: String = "",
-        val isUserTurn: Boolean = false,
-        val options: List<String> = emptyList()
-    )
+    private fun readStringOrDefault(reader: JsonReader, default: String = ""): String {
+        return if (reader.peek() == JsonReader.Token.NULL) {
+            reader.nextNull<Any>()
+            default
+        } else {
+            reader.nextString()
+        }
+    }
 
-    private val moshi by lazy {
-        Moshi.Builder()
-            .addLast(KotlinJsonAdapterFactory())
-            .build()
+    private fun readIntOrDefault(reader: JsonReader, default: Int = 0): Int {
+        return if (reader.peek() == JsonReader.Token.NULL) {
+            reader.nextNull<Any>()
+            default
+        } else {
+            reader.nextInt()
+        }
+    }
+
+    private fun readBooleanOrDefault(reader: JsonReader, default: Boolean = false): Boolean {
+        return if (reader.peek() == JsonReader.Token.NULL) {
+            reader.nextNull<Any>()
+            default
+        } else {
+            reader.nextBoolean()
+        }
+    }
+
+    private fun readStringList(reader: JsonReader): List<String> {
+        if (reader.peek() == JsonReader.Token.NULL) {
+            reader.nextNull<Any>()
+            return emptyList()
+        }
+        val items = mutableListOf<String>()
+        reader.beginArray()
+        while (reader.hasNext()) {
+            if (reader.peek() == JsonReader.Token.NULL) {
+                reader.nextNull<Any>()
+            } else {
+                items.add(reader.nextString())
+            }
+        }
+        reader.endArray()
+        return items
+    }
+
+    private fun readWordObject(reader: JsonReader, unitNumber: Int): CurriculumWord {
+        var id = 0
+        var word = ""
+        var article = ""
+        var targetWord = ""
+        var arabicTranslation = ""
+        var germanDefinition = ""
+        var arabicDefinition = ""
+        var exampleSentence = ""
+        var exampleArabic = ""
+
+        reader.beginObject()
+        while (reader.hasNext()) {
+            when (reader.nextName()) {
+                "id" -> id = readIntOrDefault(reader, 0)
+                "word" -> word = readStringOrDefault(reader)
+                "article" -> article = readStringOrDefault(reader)
+                "targetWord" -> targetWord = readStringOrDefault(reader)
+                "arabicTranslation" -> arabicTranslation = readStringOrDefault(reader)
+                "germanDefinition" -> germanDefinition = readStringOrDefault(reader)
+                "arabicDefinition" -> arabicDefinition = readStringOrDefault(reader)
+                "exampleSentence" -> exampleSentence = readStringOrDefault(reader)
+                "exampleArabic" -> exampleArabic = readStringOrDefault(reader)
+                else -> reader.skipValue()
+            }
+        }
+        reader.endObject()
+
+        return CurriculumWord(
+            id = id,
+            unitNumber = unitNumber,
+            word = word,
+            article = article,
+            targetWord = targetWord,
+            arabicTranslation = arabicTranslation,
+            germanDefinition = germanDefinition,
+            arabicDefinition = arabicDefinition,
+            exampleSentence = exampleSentence,
+            exampleArabic = exampleArabic
+        )
+    }
+
+    private fun readDialogueObject(reader: JsonReader, unitNumber: Int): UnitDialogue? {
+        if (reader.peek() == JsonReader.Token.NULL) {
+            reader.nextNull<Any>()
+            return null
+        }
+        var title = ""
+        var titleArabic = ""
+        val turns = mutableListOf<DialogueTurn>()
+
+        reader.beginObject()
+        while (reader.hasNext()) {
+            when (reader.nextName()) {
+                "title" -> title = readStringOrDefault(reader)
+                "titleArabic" -> titleArabic = readStringOrDefault(reader)
+                "turns" -> {
+                    if (reader.peek() == JsonReader.Token.NULL) {
+                        reader.nextNull<Any>()
+                    } else {
+                        reader.beginArray()
+                        while (reader.hasNext()) {
+                            var speaker = ""
+                            var german = ""
+                            var arabic = ""
+                            var isUserTurn = false
+                            var options = emptyList<String>()
+                            reader.beginObject()
+                            while (reader.hasNext()) {
+                                when (reader.nextName()) {
+                                    "speaker" -> speaker = readStringOrDefault(reader)
+                                    "german" -> german = readStringOrDefault(reader)
+                                    "arabic" -> arabic = readStringOrDefault(reader)
+                                    "isUserTurn" -> isUserTurn = readBooleanOrDefault(reader, false)
+                                    "options" -> options = readStringList(reader)
+                                    else -> reader.skipValue()
+                                }
+                            }
+                            reader.endObject()
+                            turns.add(
+                                DialogueTurn(
+                                    speaker = speaker,
+                                    german = german,
+                                    arabic = arabic,
+                                    isUserTurn = isUserTurn,
+                                    options = options
+                                )
+                            )
+                        }
+                        reader.endArray()
+                    }
+                }
+                else -> reader.skipValue()
+            }
+        }
+        reader.endObject()
+
+        return UnitDialogue(
+            unitNumber = unitNumber,
+            title = title,
+            titleArabic = titleArabic,
+            turns = turns
+        )
+    }
+
+    private fun readUnitObject(
+        reader: JsonReader,
+        level: CefrLevel,
+        isCareerTrack: Boolean
+    ): CurriculumUnit {
+        var unitNumber = 1
+        var titleGerman = ""
+        var titleEnglish = ""
+        var titleArabic = ""
+        var dailySpeechPercent = 0
+        var tag = "Type & Speak"
+        val rawWords = mutableListOf<CurriculumWord>()
+        var rawDialogue: UnitDialogue? = null
+
+        reader.beginObject()
+        while (reader.hasNext()) {
+            when (reader.nextName()) {
+                "unitNumber" -> unitNumber = readIntOrDefault(reader, 1)
+                "titleGerman" -> titleGerman = readStringOrDefault(reader)
+                "titleEnglish" -> titleEnglish = readStringOrDefault(reader)
+                "titleArabic" -> titleArabic = readStringOrDefault(reader)
+                "dailySpeechPercent" -> dailySpeechPercent = readIntOrDefault(reader, 0)
+                "tag" -> tag = readStringOrDefault(reader, "Type & Speak")
+                "words" -> {
+                    if (reader.peek() == JsonReader.Token.NULL) {
+                        reader.nextNull<Any>()
+                    } else {
+                        reader.beginArray()
+                        while (reader.hasNext()) {
+                            rawWords.add(readWordObject(reader, unitNumber))
+                        }
+                        reader.endArray()
+                    }
+                }
+                "dialogue" -> rawDialogue = readDialogueObject(reader, unitNumber)
+                else -> reader.skipValue()
+            }
+        }
+        reader.endObject()
+
+        // Ensure unitNumber matches the resolved unitNumber even if "words" appeared before "unitNumber" in JSON
+        val normalizedWords = rawWords.map { w ->
+            if (w.unitNumber == unitNumber) w else w.copy(unitNumber = unitNumber)
+        }
+        val normalizedDialogue = rawDialogue?.let { d ->
+            if (d.unitNumber == unitNumber) d else d.copy(unitNumber = unitNumber)
+        }
+
+        val prefix = if (isCareerTrack) "CAREER" else level.code
+        val lessons = normalizedWords.chunked(5).mapIndexed { lessonIdx, chunk ->
+            CurriculumLesson(
+                lessonId = "${prefix}_u${unitNumber}_l${lessonIdx + 1}",
+                unitNumber = unitNumber,
+                lessonNumber = lessonIdx + 1,
+                title = "Lektion ${lessonIdx + 1}",
+                words = chunk
+            )
+        }
+
+        return CurriculumUnit(
+            level = level,
+            unitNumber = unitNumber,
+            titleGerman = titleGerman,
+            titleEnglish = titleEnglish,
+            titleArabic = titleArabic,
+            dailySpeechPercent = dailySpeechPercent,
+            tag = tag,
+            words = normalizedWords,
+            lessons = lessons,
+            dialogue = normalizedDialogue,
+            isCareerTrack = isCareerTrack
+        )
     }
 
     internal fun parseUnitsFromJson(
@@ -144,62 +327,29 @@ object CurriculumLoader {
         level: CefrLevel,
         isCareerTrack: Boolean = false
     ): List<CurriculumUnit> {
-        val root = moshi.adapter(JsonUnitsRoot::class.java).fromJson(jsonText) ?: return emptyList()
-        return root.units.map { u ->
-            val words = u.words.map { w ->
-                CurriculumWord(
-                    id = w.id,
-                    unitNumber = u.unitNumber,
-                    word = w.word,
-                    article = w.article,
-                    targetWord = w.targetWord,
-                    arabicTranslation = w.arabicTranslation,
-                    germanDefinition = w.germanDefinition,
-                    arabicDefinition = w.arabicDefinition,
-                    exampleSentence = w.exampleSentence,
-                    exampleArabic = w.exampleArabic
-                )
-            }
-            val prefix = if (isCareerTrack) "CAREER" else level.code
-            val lessons = words.chunked(5).mapIndexed { lessonIdx, chunk ->
-                CurriculumLesson(
-                    lessonId = "${prefix}_u${u.unitNumber}_l${lessonIdx + 1}",
-                    unitNumber = u.unitNumber,
-                    lessonNumber = lessonIdx + 1,
-                    title = "Lektion ${lessonIdx + 1}",
-                    words = chunk
-                )
-            }
-            val dialogue = u.dialogue?.let { d ->
-                UnitDialogue(
-                    unitNumber = u.unitNumber,
-                    title = d.title,
-                    titleArabic = d.titleArabic,
-                    turns = d.turns.map { t ->
-                        DialogueTurn(
-                            speaker = t.speaker,
-                            german = t.german,
-                            arabic = t.arabic,
-                            isUserTurn = t.isUserTurn,
-                            options = t.options
-                        )
+        if (jsonText.isBlank()) return emptyList()
+        val units = mutableListOf<CurriculumUnit>()
+        JsonReader.of(Buffer().writeUtf8(jsonText)).use { reader ->
+            reader.beginObject()
+            while (reader.hasNext()) {
+                when (reader.nextName()) {
+                    "units" -> {
+                        if (reader.peek() == JsonReader.Token.NULL) {
+                            reader.nextNull<Any>()
+                        } else {
+                            reader.beginArray()
+                            while (reader.hasNext()) {
+                                units.add(readUnitObject(reader, level, isCareerTrack))
+                            }
+                            reader.endArray()
+                        }
                     }
-                )
+                    else -> reader.skipValue()
+                }
             }
-            CurriculumUnit(
-                level = level,
-                unitNumber = u.unitNumber,
-                titleGerman = u.titleGerman,
-                titleEnglish = u.titleEnglish,
-                titleArabic = u.titleArabic,
-                dailySpeechPercent = u.dailySpeechPercent,
-                tag = u.tag,
-                words = words,
-                lessons = lessons,
-                dialogue = dialogue,
-                isCareerTrack = isCareerTrack
-            )
+            reader.endObject()
         }
+        return units
     }
 
     fun getA2PreviewUnits(): List<CurriculumUnit> {

@@ -67,7 +67,8 @@ import com.example.ui.theme.SuccessGreen
 fun AuthScreen(
     onGoogleSignInSuccess: () -> Unit,
     onContinueAsGuest: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    topBanner: @Composable () -> Unit = {}
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -93,6 +94,7 @@ fun AuthScreen(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
+            topBanner()
             // Hero Brand Mark
             Box(
                 modifier = Modifier

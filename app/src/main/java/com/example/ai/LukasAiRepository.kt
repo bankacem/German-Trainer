@@ -7,11 +7,12 @@ import com.google.firebase.ai.ai
 import com.google.firebase.ai.type.Schema
 import com.google.firebase.ai.type.content
 import com.google.firebase.ai.type.generationConfig
-import com.squareup.moshi.Moshi
-import com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory
+import com.squareup.moshi.JsonReader
+import com.squareup.moshi.JsonWriter
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.TimeoutCancellationException
 import kotlinx.coroutines.withTimeout
+import okio.Buffer
 
 private const val TAG = "LukasAiRepository"
 private const val MODEL_NAME = "gemini-3.8-flash"
@@ -143,91 +144,167 @@ data class GermanDraftCheckResult(
 
 object LukasResponseParser {
 
-    private data class TurnJsonDto(
-        val replyGerman: String = "",
-        val replyArabic: String = "",
-        val hasGrammarMistake: Boolean = false,
-        val correctedGerman: String = "",
-        val arabicTip: String = ""
-    )
+    private fun stripMarkdownFence(raw: String): String {
+        val trimmed = raw.trim()
+        if (!trimmed.startsWith("```")) return trimmed
+        val firstNewline = trimmed.indexOf('\n')
+        val withoutStart = if (firstNewline >= 0) trimmed.substring(firstNewline + 1) else trimmed.removePrefix("```")
+        return withoutStart.substringBeforeLast("```").trim()
+    }
 
-    private data class SubtitleLineDto(
-        val german: String = "",
-        val arabic: String = ""
-    )
+    private fun readStringOrEmpty(reader: JsonReader): String {
+        return if (reader.peek() == JsonReader.Token.NULL) {
+            reader.nextNull<Any>()
+            ""
+        } else {
+            reader.nextString()
+        }
+    }
 
-    private data class SubtitlesRootDto(
-        val lines: List<SubtitleLineDto> = emptyList()
-    )
-
-    private data class DraftCheckDto(
-        val isCorrect: Boolean = false,
-        val correctedGerman: String = "",
-        val arabicExplanation: String = ""
-    )
-
-    private val moshi by lazy {
-        Moshi.Builder()
-            .addLast(KotlinJsonAdapterFactory())
-            .build()
+    private fun readBooleanOrFalse(reader: JsonReader): Boolean {
+        return if (reader.peek() == JsonReader.Token.NULL) {
+            reader.nextNull<Any>()
+            false
+        } else {
+            reader.nextBoolean()
+        }
     }
 
     internal fun serializeTurnJson(msg: LukasChatMessage): String {
-        return moshi.adapter(TurnJsonDto::class.java).toJson(
-            TurnJsonDto(
-                replyGerman = msg.germanText,
-                replyArabic = msg.arabicTranslation,
-                hasGrammarMistake = msg.hasGrammarMistake,
-                correctedGerman = msg.correctedGerman,
-                arabicTip = msg.arabicTip
-            )
-        )
+        val buffer = Buffer()
+        JsonWriter.of(buffer).use { writer ->
+            writer.beginObject()
+            writer.name("replyGerman").value(msg.germanText)
+            writer.name("replyArabic").value(msg.arabicTranslation)
+            writer.name("hasGrammarMistake").value(msg.hasGrammarMistake)
+            writer.name("correctedGerman").value(msg.correctedGerman)
+            writer.name("arabicTip").value(msg.arabicTip)
+            writer.endObject()
+        }
+        return buffer.readUtf8()
     }
 
     fun parseTurnJson(jsonString: String): LukasTurnResponse {
-        val dto = moshi.adapter(TurnJsonDto::class.java).fromJson(jsonString)
-            ?: throw IllegalStateException("Empty replyGerman field in AI response.")
-        val replyGerman = dto.replyGerman.trim()
-        val replyArabic = dto.replyArabic.trim()
-        val corrected = dto.correctedGerman.trim()
-        val tip = dto.arabicTip.trim()
+        val cleaned = stripMarkdownFence(jsonString)
+        if (cleaned.isBlank()) {
+            throw IllegalStateException("Empty replyGerman field in AI response.")
+        }
 
-        if (replyGerman.isBlank()) {
+        var replyGerman = ""
+        var replyArabic = ""
+        var hasGrammarMistake = false
+        var correctedGerman = ""
+        var arabicTip = ""
+
+        JsonReader.of(Buffer().writeUtf8(cleaned)).apply { isLenient = true }.use { reader ->
+            reader.beginObject()
+            while (reader.hasNext()) {
+                when (reader.nextName()) {
+                    "replyGerman" -> replyGerman = readStringOrEmpty(reader)
+                    "replyArabic" -> replyArabic = readStringOrEmpty(reader)
+                    "hasGrammarMistake" -> hasGrammarMistake = readBooleanOrFalse(reader)
+                    "correctedGerman" -> correctedGerman = readStringOrEmpty(reader)
+                    "arabicTip" -> arabicTip = readStringOrEmpty(reader)
+                    else -> reader.skipValue()
+                }
+            }
+            reader.endObject()
+        }
+
+        val finalGerman = replyGerman.trim()
+        val finalArabic = replyArabic.trim()
+        val finalCorrected = correctedGerman.trim()
+        val finalTip = arabicTip.trim()
+
+        if (finalGerman.isBlank()) {
             throw IllegalStateException("Empty replyGerman field in AI response.")
         }
 
         return LukasTurnResponse(
-            replyGerman = replyGerman,
-            replyArabic = replyArabic,
-            hasGrammarMistake = dto.hasGrammarMistake && (corrected.isNotBlank() || tip.isNotBlank()),
-            correctedGerman = corrected,
-            arabicTip = tip
+            replyGerman = finalGerman,
+            replyArabic = finalArabic,
+            hasGrammarMistake = hasGrammarMistake && (finalCorrected.isNotBlank() || finalTip.isNotBlank()),
+            correctedGerman = finalCorrected,
+            arabicTip = finalTip
         )
     }
 
     fun parseTranslatedSubtitlesJson(jsonString: String): List<TranslatedSubtitlePair> {
-        val root = moshi.adapter(SubtitlesRootDto::class.java).fromJson(jsonString) ?: return emptyList()
-        return root.lines.mapNotNull { line ->
-            val german = line.german.trim()
-            if (german.isBlank()) null
-            else TranslatedSubtitlePair(germanText = german, arabicText = line.arabic.trim())
+        val cleaned = stripMarkdownFence(jsonString)
+        if (cleaned.isBlank()) return emptyList()
+        val result = mutableListOf<TranslatedSubtitlePair>()
+
+        JsonReader.of(Buffer().writeUtf8(cleaned)).apply { isLenient = true }.use { reader ->
+            reader.beginObject()
+            while (reader.hasNext()) {
+                when (reader.nextName()) {
+                    "lines" -> {
+                        if (reader.peek() == JsonReader.Token.NULL) {
+                            reader.nextNull<Any>()
+                        } else {
+                            reader.beginArray()
+                            while (reader.hasNext()) {
+                                var german = ""
+                                var arabic = ""
+                                reader.beginObject()
+                                while (reader.hasNext()) {
+                                    when (reader.nextName()) {
+                                        "german" -> german = readStringOrEmpty(reader)
+                                        "arabic" -> arabic = readStringOrEmpty(reader)
+                                        else -> reader.skipValue()
+                                    }
+                                }
+                                reader.endObject()
+                                val cleanGerman = german.trim()
+                                if (cleanGerman.isNotBlank()) {
+                                    result.add(TranslatedSubtitlePair(germanText = cleanGerman, arabicText = arabic.trim()))
+                                }
+                            }
+                            reader.endArray()
+                        }
+                    }
+                    else -> reader.skipValue()
+                }
+            }
+            reader.endObject()
         }
+        return result
     }
 
     fun parseDraftCheckJson(original: String, jsonString: String): GermanDraftCheckResult {
-        val dto = moshi.adapter(DraftCheckDto::class.java).fromJson(jsonString)
-            ?: return GermanDraftCheckResult(
+        val cleaned = stripMarkdownFence(jsonString)
+        if (cleaned.isBlank()) {
+            return GermanDraftCheckResult(
                 isCorrect = false,
                 originalGerman = original,
                 correctedGerman = original,
                 arabicExplanation = ""
             )
-        val corrected = dto.correctedGerman.trim()
+        }
+
+        var isCorrect = false
+        var correctedGerman = ""
+        var arabicExplanation = ""
+
+        JsonReader.of(Buffer().writeUtf8(cleaned)).apply { isLenient = true }.use { reader ->
+            reader.beginObject()
+            while (reader.hasNext()) {
+                when (reader.nextName()) {
+                    "isCorrect" -> isCorrect = readBooleanOrFalse(reader)
+                    "correctedGerman" -> correctedGerman = readStringOrEmpty(reader)
+                    "arabicExplanation" -> arabicExplanation = readStringOrEmpty(reader)
+                    else -> reader.skipValue()
+                }
+            }
+            reader.endObject()
+        }
+
+        val cleanCorrected = correctedGerman.trim()
         return GermanDraftCheckResult(
-            isCorrect = dto.isCorrect,
+            isCorrect = isCorrect,
             originalGerman = original,
-            correctedGerman = corrected.ifBlank { original },
-            arabicExplanation = dto.arabicExplanation.trim()
+            correctedGerman = cleanCorrected.ifBlank { original },
+            arabicExplanation = arabicExplanation.trim()
         )
     }
 }

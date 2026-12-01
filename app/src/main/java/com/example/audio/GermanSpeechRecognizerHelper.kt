@@ -94,10 +94,7 @@ internal object VoskGermanModelManager {
 
     fun hasDownloadedModel(context: Context): Boolean {
         val dir = File(context.applicationContext.filesDir, VOSK_TARGET_MODEL_DIR)
-        return dir.isDirectory &&
-            File(dir, "uuid").isFile &&
-            File(dir, "am").isDirectory &&
-            File(dir, "conf").isDirectory
+        return OfflineAssetPackManager.isVoskModelDirValid(dir)
     }
 
     fun hasBundledModelAssets(context: Context): Boolean {
@@ -405,13 +402,17 @@ class GermanSpeechRecognizerHelper(
         safeCallback { onListeningStateChange(false) }
     }
 
-    private fun startAndroidFallbackListening(activeSession: Long) {
+    private fun startAndroidFallbackListening(
+        activeSession: Long,
+        preferOfflineOnDevice: Boolean = true
+    ) {
         try {
-            val useOnDevice = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            val useOnDevice = preferOfflineOnDevice &&
+                Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
                 SpeechRecognizer.isOnDeviceRecognitionAvailable(appContext)
             if (!useOnDevice && !SpeechRecognizer.isRecognitionAvailable(appContext)) {
                 safeCallback { onListeningStateChange(false) }
-                safeCallback { onError("التعرف الصوتي غير مدعوم على هذا الجهاز.") }
+                safeCallback { onError("التعرف الصوتي غير متاح الآن. يرجى انتظار اكتمال تحميل محرك النطق أوفلاين.") }
                 return
             }
 
@@ -440,21 +441,51 @@ class GermanSpeechRecognizerHelper(
                 }
 
                 override fun onError(error: Int) {
-                    safeCallback { onListeningStateChange(false) }
-                    if (error == SpeechRecognizer.ERROR_CLIENT || sessionCounter.get() != activeSession) {
+                    if (sessionCounter.get() != activeSession || isDestroyed.get()) {
+                        safeCallback { onListeningStateChange(false) }
                         return
                     }
-                    val message = when (error) {
-                        SpeechRecognizer.ERROR_NO_MATCH ->
+                    if (error == SpeechRecognizer.ERROR_CLIENT) {
+                        safeCallback { onListeningStateChange(false) }
+                        return
+                    }
+
+                    // On Android 12+/13+, ERROR_LANGUAGE_UNAVAILABLE (13) or ERROR_LANGUAGE_NOT_SUPPORTED (12)
+                    // happens when the device's built-in on-device German pack isn't installed.
+                    // Automatically retry once using standard hybrid/online SpeechRecognizer without EXTRA_PREFER_OFFLINE.
+                    val isLanguagePackMissing = error == 12 || error == 13 ||
+                        error == SpeechRecognizer.ERROR_LANGUAGE_NOT_SUPPORTED ||
+                        (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S &&
+                            error == SpeechRecognizer.ERROR_LANGUAGE_UNAVAILABLE)
+
+                    if (preferOfflineOnDevice && isLanguagePackMissing && SpeechRecognizer.isRecognitionAvailable(appContext)) {
+                        Log.w(TAG, "On-device German SpeechRecognizer unavailable (code=$error), retrying standard recognizer")
+                        try {
+                            recognizer.cancel()
+                            recognizer.destroy()
+                        } catch (_: Throwable) {
+                        }
+                        if (fallbackSpeechRecognizer === recognizer) {
+                            fallbackSpeechRecognizer = null
+                        }
+                        startAndroidFallbackListening(activeSession, preferOfflineOnDevice = false)
+                        return
+                    }
+
+                    safeCallback { onListeningStateChange(false) }
+                    val message = when {
+                        error == SpeechRecognizer.ERROR_NO_MATCH ->
                             "لم يتطابق الكلام. اضغط الميكروفون وانطق بوضوح."
-                        SpeechRecognizer.ERROR_SPEECH_TIMEOUT ->
+                        error == SpeechRecognizer.ERROR_SPEECH_TIMEOUT ->
                             "لم يُسمع أي صوت. اضغط الميكروفون وحاول مجدداً."
-                        SpeechRecognizer.ERROR_AUDIO ->
+                        error == SpeechRecognizer.ERROR_AUDIO ->
                             "خطأ في الميكروفون."
-                        SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
+                        error == SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
                             "يرجى منح صلاحية الميكروفون."
-                        SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
+                        error == SpeechRecognizer.ERROR_NETWORK || error == SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
                             "الشبكة غير متوفرة حالياً لمحرك الجهاز الاحتياطي."
+                        isLanguagePackMissing ->
+                            "اللغة الألمانية غير مثبتة في إعدادات صوت الهاتف. تأكد من اكتمال تحميل نموذج النطق أوفلاين أو الاتصال بالإنترنت."
                         else ->
                             "تعذر التعرف على الصوت (رمز $error). حاول مجدداً."
                     }
@@ -494,7 +525,9 @@ class GermanSpeechRecognizerHelper(
                 putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM)
                 putExtra(RecognizerIntent.EXTRA_LANGUAGE, "de-DE")
                 putExtra(RecognizerIntent.EXTRA_LANGUAGE_PREFERENCE, "de-DE")
-                putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true)
+                if (preferOfflineOnDevice) {
+                    putExtra(RecognizerIntent.EXTRA_PREFER_OFFLINE, true)
+                }
                 putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true)
                 putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 3)
             }

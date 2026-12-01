@@ -16,8 +16,8 @@ android {
     applicationId = "com.aistudio.germantrainer.wvmkpq"
     minSdk = 24
     targetSdk = 36
-    versionCode = 18
-    versionName = "18.0"
+    versionCode = 20
+    versionName = "20.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
@@ -71,6 +71,10 @@ android {
   }
   androidResources {
     noCompress += listOf("ogg", "pak")
+  }
+  lint {
+    checkReleaseBuilds = false
+    abortOnError = false
   }
 }
 

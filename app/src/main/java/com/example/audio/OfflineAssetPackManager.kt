@@ -219,7 +219,13 @@ class OfflineAssetPackManager(
                 throw IOException("HTTP ${response.code} downloading $url")
             }
             val body = response.body ?: throw IOException("Empty response body for $url")
-            val totalBytes = body.contentLength().coerceAtLeast(1L)
+            val rawContentLength = body.contentLength()
+            val estimatedBytes = when {
+                rawContentLength > 0L -> rawContentLength
+                url.endsWith(VOSK_MODEL_ZIP) -> 39_000_000L
+                url.endsWith(AUDIO_PAK_FILE) -> 23_000_000L
+                else -> 120_000L
+            }
             var downloadedBytes = 0L
 
             body.byteStream().use { input ->
@@ -229,13 +235,13 @@ class OfflineAssetPackManager(
                     while (input.read(buffer).also { read = it } != -1) {
                         output.write(buffer, 0, read)
                         downloadedBytes += read
-                        val fraction = (downloadedBytes.toDouble() / totalBytes.toDouble()).coerceIn(0.0, 1.0)
+                        val fraction = (downloadedBytes.toDouble() / estimatedBytes.toDouble()).coerceIn(0.0, 0.99)
                         val pct = progressStart + ((progressEnd - progressStart) * fraction).toInt()
                         _state.value = PackDownloadState.Downloading(
                             progressPercent = pct.coerceIn(0, 100),
                             stageLabel = stageLabel,
                             downloadedMb = downloadedBytes / (1024f * 1024f),
-                            totalMb = totalBytes / (1024f * 1024f)
+                            totalMb = if (rawContentLength > 0L) rawContentLength / (1024f * 1024f) else 0f
                         )
                     }
                     output.flush()
@@ -271,10 +277,17 @@ class OfflineAssetPackManager(
         }
 
         internal fun isVoskModelDirValid(modelDir: File): Boolean {
-            return modelDir.isDirectory &&
-                File(modelDir, "uuid").isFile &&
-                File(modelDir, "am").isDirectory &&
-                File(modelDir, "conf").isDirectory
+            if (!modelDir.isDirectory) return false
+            val uuid = File(modelDir, "uuid")
+            val finalMdl = File(modelDir, "am/final.mdl")
+            val modelConf = File(modelDir, "conf/model.conf")
+            val grFst = File(modelDir, "graph/Gr.fst")
+            val finalIe = File(modelDir, "ivector/final.ie")
+            return uuid.isFile && uuid.length() > 0L &&
+                finalMdl.isFile && finalMdl.length() > 0L &&
+                modelConf.isFile && modelConf.length() > 0L &&
+                grFst.isFile && grFst.length() > 0L &&
+                finalIe.isFile && finalIe.length() > 0L
         }
 
         internal fun hasOggMagicHeader(file: File): Boolean {
@@ -332,12 +345,9 @@ class OfflineAssetPackManager(
                     }
                 }
 
-                if (!File(stagingDir, "uuid").isFile || !File(stagingDir, "am").isDirectory) {
+                if (!isVoskModelDirValid(stagingDir)) {
                     val children = stagingDir.listFiles()?.filter { it.isDirectory }.orEmpty()
-                    if (children.size == 1 &&
-                        File(children.first(), "uuid").isFile &&
-                        File(children.first(), "am").isDirectory
-                    ) {
+                    if (children.size == 1 && isVoskModelDirValid(children.first())) {
                         val nestedRoot = children.first()
                         if (targetDir.exists()) targetDir.deleteRecursively()
                         if (!nestedRoot.renameTo(targetDir)) {
