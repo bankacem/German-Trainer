@@ -105,6 +105,7 @@ import androidx.core.content.ContextCompat
 import java.text.Normalizer
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.audio.GermanSpeechRecognizerHelper
+import com.example.audio.PackDownloadState
 import com.example.audio.PronunciationEvaluator
 import com.example.audio.PronunciationWordState
 import com.example.audio.STUDIO_VOICE_OPTIONS
@@ -408,6 +409,7 @@ fun ListenTypeSayScreen(
     val currentWord = words.getOrNull(currentIndex)
     val isSynthesizingAudio by viewModel.isSynthesizingAudio.collectAsStateWithLifecycle()
     val audioError by viewModel.audioError.collectAsStateWithLifecycle()
+    val offlinePackState by viewModel.offlinePackState.collectAsStateWithLifecycle()
     val selectedStudioVoice by viewModel.selectedStudioVoice.collectAsStateWithLifecycle()
 
     fun openNativeKeyboardSafely() {
@@ -559,9 +561,24 @@ fun ListenTypeSayScreen(
     ) { isGranted ->
         if (isGranted) {
             speechStatusMessage = null
+            if (offlinePackState is PackDownloadState.NeedsDownload || offlinePackState is PackDownloadState.Error) {
+                viewModel.retryOfflinePackDownload()
+            }
             speechHelper.startListening()
         } else {
             showMicDeniedModal = true
+        }
+    }
+
+    LaunchedEffect(Unit) {
+        if (offlinePackState is PackDownloadState.NeedsDownload || offlinePackState is PackDownloadState.Error) {
+            viewModel.ensureOfflinePacks()
+        }
+    }
+
+    LaunchedEffect(offlinePackState) {
+        if (offlinePackState is PackDownloadState.Ready) {
+            speechStatusMessage = null
         }
     }
 
@@ -1283,6 +1300,63 @@ fun ListenTypeSayScreen(
                                         modifier = Modifier.padding(horizontal = 12.dp)
                                     )
                                 }
+
+                                when (val packState = offlinePackState) {
+                                    is PackDownloadState.Downloading -> {
+                                        Spacer(modifier = Modifier.height(12.dp))
+                                        Surface(
+                                            color = CatlanguBlueLight,
+                                            shape = RoundedCornerShape(12.dp),
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .padding(horizontal = 12.dp)
+                                        ) {
+                                            Column(
+                                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+                                                horizontalAlignment = Alignment.CenterHorizontally
+                                            ) {
+                                                Text(
+                                                    text = "${packState.stageLabel} (${packState.progressPercent}%)",
+                                                    fontSize = 12.sp,
+                                                    fontWeight = FontWeight.SemiBold,
+                                                    color = SlateTextPrimary,
+                                                    textAlign = TextAlign.Center
+                                                )
+                                                Spacer(modifier = Modifier.height(6.dp))
+                                                LinearProgressIndicator(
+                                                    progress = { (packState.progressPercent / 100f).coerceIn(0f, 1f) },
+                                                    modifier = Modifier
+                                                        .fillMaxWidth()
+                                                        .height(5.dp)
+                                                        .clip(RoundedCornerShape(4.dp)),
+                                                    color = CatlanguBlue,
+                                                    trackColor = Color.White
+                                                )
+                                            }
+                                        }
+                                    }
+                                    is PackDownloadState.Error -> {
+                                        Spacer(modifier = Modifier.height(12.dp))
+                                        Surface(
+                                            color = ErrorRedBg,
+                                            shape = RoundedCornerShape(12.dp),
+                                            modifier = Modifier
+                                                .padding(horizontal = 12.dp)
+                                                .clip(RoundedCornerShape(12.dp))
+                                                .clickable { viewModel.retryOfflinePackDownload() }
+                                        ) {
+                                            Text(
+                                                text = "تعذر تحميل محرك النطق أوفلاين • اضغط لإعادة المحاولة",
+                                                fontSize = 12.sp,
+                                                fontWeight = FontWeight.SemiBold,
+                                                color = ErrorRed,
+                                                textAlign = TextAlign.Center,
+                                                modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp)
+                                            )
+                                        }
+                                    }
+                                    else -> Unit
+                                }
                             }
                         }
                     }
@@ -1352,6 +1426,9 @@ fun ListenTypeSayScreen(
                                     ) == PackageManager.PERMISSION_GRANTED
                                     if (hasMicPerm) {
                                         speechStatusMessage = null
+                                        if (offlinePackState is PackDownloadState.NeedsDownload || offlinePackState is PackDownloadState.Error) {
+                                            viewModel.retryOfflinePackDownload()
+                                        }
                                         speechHelper.startListening()
                                     } else {
                                         micPermissionLauncher.launch(Manifest.permission.RECORD_AUDIO)

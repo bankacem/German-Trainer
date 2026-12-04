@@ -138,9 +138,13 @@ internal object VoskGermanModelManager {
         try {
             try {
                 LibVosk.setLogLevel(LogLevel.WARNINGS)
-            } catch (t: Throwable) {
+            } catch (t: LinkageError) {
                 Log.w(TAG, "LibVosk native init unavailable: ${t.message}")
                 markPermanentlyUnavailable()
+                return
+            } catch (t: Throwable) {
+                Log.w(TAG, "LibVosk setLogLevel failed safely: ${t.message}")
+                notifyWaiters(null)
                 return
             }
 
@@ -163,11 +167,19 @@ internal object VoskGermanModelManager {
                     try {
                         val model = Model(existingDir.absolutePath)
                         notifyWaiters(model)
+                    } catch (t: LinkageError) {
+                        Log.w(TAG, "Vosk native linkage error: ${t.message}")
+                        markPermanentlyUnavailable()
                     } catch (t: Throwable) {
                         Log.w(TAG, "Direct Vosk model load failed: ${t.message}")
                         if (hasBundled) {
                             unpackViaStorageService(appContext)
                         } else {
+                            // Remove corrupt extracted model directory so OfflineAssetPackManager can re-download cleanly
+                            try {
+                                existingDir.deleteRecursively()
+                            } catch (_: Throwable) {
+                            }
                             notifyWaiters(null)
                         }
                     }
@@ -177,9 +189,12 @@ internal object VoskGermanModelManager {
             } else {
                 notifyWaiters(null)
             }
+        } catch (t: LinkageError) {
+            Log.e(TAG, "Vosk native library error: ${t.message}", t)
+            markPermanentlyUnavailable()
         } catch (t: Throwable) {
             Log.e(TAG, "Vosk model initialization failed: ${t.message}", t)
-            markPermanentlyUnavailable()
+            notifyWaiters(null)
         }
     }
 
@@ -468,7 +483,11 @@ class GermanSpeechRecognizerHelper(
                         if (fallbackSpeechRecognizer === recognizer) {
                             fallbackSpeechRecognizer = null
                         }
-                        startAndroidFallbackListening(activeSession, preferOfflineOnDevice = false)
+                        mainHandler.post {
+                            if (!isDestroyed.get() && sessionCounter.get() == activeSession) {
+                                startAndroidFallbackListening(activeSession, preferOfflineOnDevice = false)
+                            }
+                        }
                         return
                     }
 
@@ -482,10 +501,19 @@ class GermanSpeechRecognizerHelper(
                             "خطأ في الميكروفون."
                         error == SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS ->
                             "يرجى منح صلاحية الميكروفون."
-                        error == SpeechRecognizer.ERROR_NETWORK || error == SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
-                            "الشبكة غير متوفرة حالياً لمحرك الجهاز الاحتياطي."
+                        error == SpeechRecognizer.ERROR_RECOGNIZER_BUSY ->
+                            "خدمة الصوت مشغولة الآن. انتظر لحظة وحاول مجدداً."
+                        error == SpeechRecognizer.ERROR_NETWORK ||
+                            error == SpeechRecognizer.ERROR_NETWORK_TIMEOUT ||
+                            error == SpeechRecognizer.ERROR_SERVER ||
+                            error == 11 ->
+                            "تعذر الاتصال بخدمة الصوت المؤقتة. تأكد من اكتمال تحميل نموذج النطق أوفلاين."
                         isLanguagePackMissing ->
-                            "اللغة الألمانية غير مثبتة في إعدادات صوت الهاتف. تأكد من اكتمال تحميل نموذج النطق أوفلاين أو الاتصال بالإنترنت."
+                            if (VoskGermanModelManager.hasDownloadedModel(appContext)) {
+                                "اللغة الألمانية غير مثبتة في إعدادات صوت الهاتف. أعد تشغيل الدرس لاستخدام نموذج النطق أوفلاين."
+                            } else {
+                                "يجري تجهيز محرك النطق الألماني أوفلاين. انتظر اكتمال التحميل بالأسفل ثم اضغط الميكروفون."
+                            }
                         else ->
                             "تعذر التعرف على الصوت (رمز $error). حاول مجدداً."
                     }

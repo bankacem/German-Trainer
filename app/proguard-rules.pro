@@ -37,6 +37,7 @@
 
 # Vosk & JNA native bindings
 -keep class org.vosk.** { *; }
+-keepclassmembers class org.vosk.** { *; }
 -keep class com.sun.jna.** { *; }
 -keepclassmembers class com.sun.jna.** { *; }
 -keep class * extends com.sun.jna.Structure { *; }
@@ -45,6 +46,8 @@
 -keepclassmembers class * extends com.sun.jna.PointerType { *; }
 -keep class * extends com.sun.jna.Callback { *; }
 -keepclassmembers class * extends com.sun.jna.Callback { *; }
+-keep class * extends com.sun.jna.NativeMapped { *; }
+-keepclassmembers class * extends com.sun.jna.NativeMapped { *; }
 -dontwarn com.sun.jna.**
 -dontwarn org.vosk.**
 -dontwarn java.awt.**
